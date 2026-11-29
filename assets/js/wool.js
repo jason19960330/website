@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-11-29T16:29:42.458Z",
+  "updatedAt": "2026-11-29T22:52:42.023Z",
   "items": [
     {
-      "id": "129370",
-      "title": "小豆邀请码，先到先得",
-      "summary": "小豆邀请码，先到先得",
-      "url": "https://t.me/s/nodeseekc/1043706",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "tg cn deals",
-      "publishedAt": "2026-11-29T16:19:30.000Z"
-    },
-    {
-      "id": "129354",
-      "title": "夜鹿：「盗作」演唱会 (2026)",
-      "summary": "名称：夜鹿：「盗作」演唱会 (2026) 描述：这是n-buna策划的概念演唱会，结合了朗诵和音乐表演，于2025年9月至10月举办。这部影片收录了夜鹿2025年巡回演唱会「盗作重演」的现场影像。 链接： https:…",
-      "url": "https://t.me/s/sharealiyun/101701",
+      "id": "130253",
+      "title": "慕课网 PHP工程师就业班-2019",
+      "summary": "名称：慕课网 PHP工程师就业班-2019 描述：这是一门集合多位BAT资深PHP工程师十几年工作经验的课程。以最新版PHP7构建你的PHP知识体系。 链接： https://www.alipan.com/s/PGke…",
+      "url": "https://t.me/s/sharealiyun/101736",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "tg pan yunpan",
-      "publishedAt": "2026-11-29T16:09:28.000Z"
+      "publishedAt": "2026-11-29T22:37:26.000Z"
     },
     {
-      "id": "129334",
-      "title": "限时免费 gpt-6.2-astra",
-      "summary": "自行生成密钥使用即可，同时测试一下TUXE系统，有bug及时工单反馈，反馈有奖（上游报错类不用反馈） https://idc-new.ulzix.com/svcaittokens/models 待修复问题：模型列表页面…",
-      "url": "https://www.nodeloc.com/t/119997",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "NodeLoc",
-      "publishedAt": "2026-11-29T16:03:45.000Z"
+      "id": "130252",
+      "title": "【NightTeam夜幕】JavaScript 逆向系列课 + 高阶课(SVIP完结)",
+      "summary": "名称：【NightTeam夜幕】JavaScript 逆向系列课 + 高阶课(SVIP完结) 描述：逆向系列课针对的是初级和刚刚踏入中级门槛的爬虫工程师，对于已经熟练掌握 JavaScript 逆向操作的朋友来说，这就…",
+      "url": "https://t.me/s/sharealiyun/101735",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "tg pan yunpan",
+      "publishedAt": "2026-11-29T22:34:23.000Z"
     },
     {
-      "id": "129287",
-      "title": "马克·罗伯的科学实验室 第六季 (2025)",
-      "summary": "名称：马克·罗伯的科学实验室 第六季 (2025) 描述：欢迎来到科学游乐场 CrunchLabs，曾为美国宇航局工程师的 YouTube 博主马克·罗伯在这里将创造力发挥到极致，应对一项项挑战。 链接： https:…",
-      "url": "https://t.me/s/sharealiyun/101700",
+      "id": "130190",
+      "title": "《醒来的森林》(azw3+epub+mobi+pdf)",
+      "summary": "名称：《醒来的森林》(azw3+epub+mobi+pdf) 描述：想听见森林真正醒来的声音吗？约翰·巴勒斯不做风景外的旁观者，他走进画中，观鸟、听鸟、写鸟。这部1871年的自然文学经典，把鸟鸣、晨光与荒野的呼吸送到你…",
+      "url": "https://t.me/s/sharealiyun/101731",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "tg pan yunpan",
-      "publishedAt": "2026-11-29T16:02:01.000Z"
+      "publishedAt": "2026-11-29T22:20:15.000Z"
     },
     {
-      "id": "129230",
-      "title": "送几个Team5席位0刀资格号 自取改2fa然后空间开完自己记得转移防止号商找回",
-      "summary": "送几个Team5席位0刀资格号自取改2fa然后空间开完自己记得转移防止号商找回rococo.bleak_8e+w@icloud.com----3iD$qq^m@fH%PA6B----X37VY4IB4YVTUYFEE3…",
-      "url": "https://www.nodeseek.com/post-1092456-1",
+      "id": "130132",
+      "title": "背靠背，脸对脸(1994)【1080p 原盘REMUX】【内封简中】【LPCM无损音轨】",
+      "summary": "名称：背靠背，脸对脸(1994)【1080p 原盘REMUX】【内封简中】【LPCM无损音轨】 描述：豆瓣9.4高分 王双立是当地文化馆的代主任，一心期盼转正为馆长。然而上级却从乡下调来老马空降担任正职，由此引发一连串…",
+      "url": "https://t.me/s/yunpanxunlei/40475",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "rss nodeseek",
-      "publishedAt": "2026-11-29T16:00:33.000Z"
+      "source": "tg pan yunpan",
+      "publishedAt": "2026-11-29T21:41:02.000Z"
+    },
+    {
+      "id": "130122",
+      "title": "误杀瞒天记3/误杀瞒天记 (2026)【NF.4K.高码率】【内封简繁英】【惊悚/犯罪】",
+      "summary": "名称：误杀瞒天记3/误杀瞒天记 (2026)【NF.4K.高码率】【内封简繁英】【惊悚/犯罪】 描述：多年过去，维杰一家安稳度日，当年的秘密却始终悬在头顶。心思缜密的新任警司盯上了他，不放过任何蛛丝马迹，誓要揭开尘封的…",
+      "url": "https://t.me/s/yunpanxunlei/40474",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "tg pan yunpan",
+      "publishedAt": "2026-11-29T21:32:14.000Z"
     }
   ]
 };
