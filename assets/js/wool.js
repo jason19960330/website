@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-01T07:16:05.397Z",
+  "updatedAt": "2026-12-02T04:58:21.917Z",
   "items": [
     {
-      "id": "141543",
-      "title": "有申请不到muse的吗，送一个",
-      "summary": "兑换过自己大号了，我自己的谷歌还要用，所以只能换绑，需要的人说一下好像接个验证码就行了 12 个帖子 - 12 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3280037",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-01T07:05:54.000Z"
+      "id": "148282",
+      "title": "QQ音乐3天*5",
+      "summary": "涵一不二赠送你免费3天豪华绿钻会员卡 畅听VIP会员曲库，享受无损音质https://c6.y.qq.com/base/fcgi-bin/u?__=dHQsqhm7qdwo",
+      "url": "https://keylol.com/t1056995-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-02T04:48:20.000Z"
     },
     {
-      "id": "141496",
-      "title": "👂🏻 【AI应用】搭建私人全网情报系统 (教程+源代码)",
-      "summary": "私人全网情报系统 (教程+源代码) ├── 网络问题/ │ ├── 20260521141706102-1536x1091.png │ ├── 20260521141747386.webp │ ├── 20260521…",
-      "url": "https://linux.do/t/topic/3279961",
+      "id": "148223",
+      "title": "宝可梦12月兑换码",
+      "summary": "12月份最新白嫖兑换码: 这部分内容登录后可见",
+      "url": "https://www.nodeloc.com/t/120362",
       "tag": "有条件领",
       "obtain": "conditional",
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-02T04:32:08.000Z"
+    },
+    {
+      "id": "148284",
+      "title": "《炉石传说》战网商城可领1包“黑暗帝国的统治”卡牌包(2026.12.2)",
+      "summary": "RT，领取时限为一周，链接如下👇 【国服】 https://shop.battlenet.com.cn/zh-cn/family/hearthstone/items/2151554 (直链) https://shop…",
+      "url": "https://keylol.com/t1056993-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-02T04:24:08.000Z"
+    },
+    {
+      "id": "148054",
+      "title": "美团单车7天卡*3，qq音乐绿钻3天*4",
+      "summary": "合集贴里没人领，再发一下 1 美团会员送您单车7天无限次骑行卡*1张，长按复制后打开 美团APP​ 领取→ http://💰2xNGFlNDA4ZmM💰 小丑面具赠送你免费3天豪华绿钻会员卡 畅听VIP会员曲库，享…",
+      "url": "https://linux.do/t/topic/3285698",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-02T04:15:09.000Z"
+    },
+    {
+      "id": "147987",
+      "title": "无伤跑姿有氧核心 从入门到高手跑步技巧教程 短跑、半马、全马、超马＋2000首跑步音乐",
+      "summary": "pan.quark.cn 夸克网盘分享 夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS…",
+      "url": "https://linux.do/t/topic/3285639",
+      "tag": "直接白嫖",
+      "obtain": "free",
       "source": "LINUX DO 资源",
-      "publishedAt": "2026-12-01T06:57:45.000Z"
-    },
-    {
-      "id": "141378",
-      "title": "【没有了】50份GPT,0.1X,每份5刀=50刀,总计2500刀，5积分可领",
-      "summary": "cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 领过的佬不要领了哦，用不了，把额度留给还没领过的佬吧 大家友善使用，不要破甲，蒸馏哦，不然会封号的…",
-      "url": "https://linux.do/t/topic/3279824",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-01T06:43:40.000Z"
-    },
-    {
-      "id": "141377",
-      "title": "死亡夜未眠 漫画 [更至 29 话]",
-      "summary": "名称：死亡夜未眠 漫画 [更至 29 话] 描述：出身于贫瘠北方王国的骑士亚玛利恩，每日与怪物厮杀度日。 某天，有「行走的死亡」之称的莫尔特大公，突然向她求婚。 对方提供的优渥嫁妆，足以养活自己的北方王国，因此她接受了…",
-      "url": "https://t.me/s/sharealiyun/101806",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "tg pan yunpan",
-      "publishedAt": "2026-12-01T06:40:34.000Z"
-    },
-    {
-      "id": "141376",
-      "title": "火焰锻造之女 小说",
-      "summary": "名称：火焰锻造之女 小说 描述：古代日本。少女沙耶是火锻冶名匠的女儿，梦想成为像父亲一样的火锻冶匠人。然而村里有一条规矩：女子不得锻铁。于是她女扮男装，在父亲病逝后仍继续锻造。就在这时，一个意外的委托找上门——为美貌王…",
-      "url": "https://t.me/s/sharealiyun/101805",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "tg pan yunpan",
-      "publishedAt": "2026-12-01T06:40:26.000Z"
+      "publishedAt": "2026-12-02T04:03:35.000Z"
     }
   ]
 };
