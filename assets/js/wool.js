@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-03T04:52:35.377Z",
+  "updatedAt": "2026-12-04T05:52:48.386Z",
   "items": [
     {
-      "id": "105301",
-      "title": "【即将免费】Strange Antiquities",
-      "summary": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. …",
-      "url": "https://store.epicgames.com/zh-CN/p/e87a7fa33e704dedb97a9927f0750857",
+      "id": "163369",
+      "title": "丝绸之路考古.第1-8辑.罗丰.科学出版社【378MB】",
+      "summary": "丝绸之路考古.第1-8辑.罗丰.科学出版社【378MB】 ├── 丝绸之路考古.第1辑.pdf ├── 丝绸之路考古.第2辑.pdf ├── 丝绸之路考古.第3辑.pdf ├── 丝绸之路考古.第4辑.pdf ├── …",
+      "url": "https://linux.do/t/topic/3299443",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "Epic Games",
-      "publishedAt": "2026-12-03T16:00:00.000Z"
+      "source": "LINUX DO 资源",
+      "publishedAt": "2026-12-04T04:14:53.000Z"
     },
     {
-      "id": "155948",
-      "title": "后会友期 (2026) [1080P] [国语中字] [更至1203第8期]",
-      "summary": "名称：后会友期 (2026) [1080P] [国语中字] [更至1203第8期] 描述：《后会友期》延续真实生活的叙事，针对当代人际疏离的普遍现象，拟邀请四组许久未见的朋友，进行集体旅行。在旅途中共同经历极致的美景，…",
-      "url": "https://t.me/s/yunpanxunlei/40740",
-      "tag": "有条件领",
-      "obtain": "conditional",
+      "id": "163278",
+      "title": "沧元图 (2023) 4K HQ 高码率 [更新106集]",
+      "summary": "名称：沧元图 (2023) 4K HQ 高码率 [更新106集] 描述：沧元界妖邪作乱，人族饱受摧残，主角孟川自小立下为母复仇的誓言，以镜湖道院为起点，凭借坚毅无畏的心志与利落果决的刀法身手，惩处奸恶，溃灭妖族，登顶四…",
+      "url": "https://t.me/s/sharealiyun/101911",
+      "tag": "直接白嫖",
+      "obtain": "free",
       "source": "tg pan yunpan",
-      "publishedAt": "2026-12-03T04:37:11.000Z"
+      "publishedAt": "2026-12-04T04:05:52.000Z"
     },
     {
-      "id": "155879",
-      "title": "NVIDIA NIM 免绑卡白嫖约 40 RPM 接口，DeepSeek/gpt-oss 都能调，限测试禁商用...",
-      "summary": "自取哈https://build.nvidia.com/",
-      "url": "https://www.nodeseek.com/post-1102608-1",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "rss nodeseek",
-      "publishedAt": "2026-12-03T04:18:41.000Z"
+      "id": "163277",
+      "title": "大主宰 (2023) 4K 高码率 [DV&HDR] [内封中字] [更新102集]",
+      "summary": "名称：大主宰 (2023) 4K 高码率 [DV&HDR] [内封中字] [更新102集] 描述：大千世界，位面交汇，万族林立，群英荟萃，一位位来自下位面的天之至尊，在这无尽世界，演绎者令人向往的传奇，追求着主宰之路。…",
+      "url": "https://t.me/s/sharealiyun/101910",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "tg pan yunpan",
+      "publishedAt": "2026-12-04T04:05:13.000Z"
     },
     {
-      "id": "155862",
-      "title": "千聊增高课【完结】",
-      "summary": "千聊增高课【完结】 ├── 赠送材料 │ ├── 体态矫正动作 │ │ ├── 1 探颈矫正动作——颈部后伸.mp4 │ │ ├── 2 含胸圆肩矫正动作——颈后高位下拉.mp4 │ │ ├── 3 含胸圆肩矫正动作—…",
-      "url": "https://linux.do/t/topic/3292088",
-      "tag": "有条件领",
-      "obtain": "conditional",
+      "id": "163276",
+      "title": "傲风 (2026) 1080P [内封中字] [更新10集]",
+      "summary": "名称：傲风 (2026) 1080P [内封中字] [更新10集] 描述：现代佣兵秦傲风穿越至魔兽横行的奇幻世界，女扮男装从\"废物七少爷”蜕变为绝世天才。跨越光芒大陆、北境放逐之地、诸神大陆，展开寻亲和挑战神阶的冒险故…",
+      "url": "https://t.me/s/sharealiyun/101909",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "tg pan yunpan",
+      "publishedAt": "2026-12-04T04:03:12.000Z"
+    },
+    {
+      "id": "163213",
+      "title": "沧元图 第三季【更至最新 106集】【4K高码率】",
+      "summary": "名称: 沧元图3 (2026) 又名: 沧元图 第三季 / 沧元图年番 / Azure Legacy 3 / The Demon Hunter 3 类型: 动作 / 动画 / 奇幻 / 古装 季数: 3 集数: 52 …",
+      "url": "https://linux.do/t/topic/3299262",
+      "tag": "直接白嫖",
+      "obtain": "free",
       "source": "LINUX DO 资源",
-      "publishedAt": "2026-12-03T04:11:31.000Z"
-    },
-    {
-      "id": "155863",
-      "title": "通识课 林超 领跑AI时代未来教育",
-      "summary": "通识课 林超 领跑AI时代未来教育 pan.quark.cn 夸克网盘分享 夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机…",
-      "url": "https://linux.do/t/topic/3292081",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "LINUX DO 资源",
-      "publishedAt": "2026-12-03T04:09:02.000Z"
+      "publishedAt": "2026-12-04T03:50:26.000Z"
     }
   ]
 };
