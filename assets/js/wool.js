@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-05T13:15:18.595Z",
+  "updatedAt": "2026-12-05T21:29:01.261Z",
   "items": [
     {
-      "id": "171386",
-      "title": "限时免费 DeepSeek V4.1 flash",
-      "summary": "https://idc-new.ulzix.com/svcaittokens 这里注册后生成密钥使用即可 模型/接口： deepseek-v4.1-flash https://idc-new.ulzix.com/svc…",
-      "url": "https://www.nodeloc.com/t/120892",
+      "id": "173164",
+      "title": "中国电信年底领取话费保姆级教程",
+      "summary": "电信话费随机0.66～6.66​ 欢迎在评论区分享你的收获～",
+      "url": "https://www.nodeseek.com/post-1109598-1",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-05T12:52:04.000Z"
+      "source": "rss nodeseek",
+      "publishedAt": "2026-12-05T20:41:03.000Z"
     },
     {
-      "id": "171342",
-      "title": "凡人修仙传 年番4 (2026)【更203集】【4K .高码率】【内嵌简中】【动画/奇幻】【国漫】",
-      "summary": "名称：凡人修仙传 年番4 (2026)【更203集】【4K .高码率】【内嵌简中】【动画/奇幻】【国漫】 描述：改编自忘语同名小说，讲述平凡山村少年韩立因机缘踏入修仙界的故事。他初入七玄门拜师墨大夫，却揭露其夺舍阴谋并…",
-      "url": "https://t.me/s/yunpanxunlei/41022",
+      "id": "173113",
+      "title": "天赋 [2026][NF][1080p][内封多国语字幕][更新至01集]",
+      "summary": "名称：天赋 [2026][NF][1080p][内封多国语字幕][更新至01集] 描述：陷入低潮的教练意外获得特殊能力，能够精准预测棒球天赋，于是他接下重任，要率领一支战绩惨淡的高中球队逆袭夺胜。 链接： https:…",
+      "url": "https://t.me/s/yunpanxunlei/41068",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "tg pan yunpan",
-      "publishedAt": "2026-12-05T12:51:41.000Z"
+      "publishedAt": "2026-12-05T20:22:03.000Z"
     },
     {
-      "id": "171485",
-      "title": "择日飞升 (2026) [WEB-4K] [国语中字] [更至23集]",
-      "summary": "乱世之下，妖崇横生，奸佞当道。又值幽界入侵，人、幽两界势力荼毒人间，捕蛇者许应因看不惯为幽界卖命的草头神欺压百姓，反抗犯下弑神之罪，又出手打死了不作为的朝廷官员，遭两界势力追杀，开启了逃亡的生涯… pan.quark.…",
-      "url": "https://linux.do/t/topic/3307836",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "LINUX DO 资源",
-      "publishedAt": "2026-12-05T12:46:23.000Z"
-    },
-    {
-      "id": "171285",
-      "title": "小屁孩日记：圣诞节大暴走 (2026) 4K DV&HDR 内封简繁英字幕",
-      "summary": "片名：小屁孩日记：圣诞节大暴走 原名：Diary of a Wimpy Kid: The Getaway 又名：小屁孩日记5 / 葛瑞的囧日记：耶诞大暴走(台) 年份：2026 类型：喜剧 / 动作 / 冒险 地区：美…",
-      "url": "https://linux.do/t/topic/3307773",
+      "id": "173104",
+      "title": "文武 [2026][NF][1080p][内封多国语字幕][更新至07集]",
+      "summary": "名称：文武 [2026][NF][1080p][内封多国语字幕][更新至07集] 描述：一部宏大的历史剧，着重讲述了超越高句丽和百济，击败唐朝，完成三国统一的伟大胜利的历史。 链接： https://pan.xunle…",
+      "url": "https://t.me/s/yunpanxunlei/41066",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "LINUX DO 资源",
-      "publishedAt": "2026-12-05T12:32:15.000Z"
+      "source": "tg pan yunpan",
+      "publishedAt": "2026-12-05T20:07:31.000Z"
     },
     {
-      "id": "171229",
-      "title": "疾风劲草(2026) 4K 更新至04集",
-      "summary": "名称：疾风劲草(2026) 4K 更新至04集 描述：该剧以国安战线的运筹帷幄为主线，讲述了平凡的通讯销售员沈放(郭京飞 饰)，曾因为父亲治病误入境外安保机构，假死脱身后隐匿市井生活十余年，最终在国家安全机关引导下配合…",
-      "url": "https://t.me/s/sharealiyun/101973",
-      "tag": "有条件领",
-      "obtain": "conditional",
+      "id": "173096",
+      "title": "好搭档 4K [2026][第二季][IQ][内封简繁字幕][更新至06集]",
+      "summary": "名称：好搭档 4K [2026][第二季][IQ][内封简繁字幕][更新至06集] 描述：一场离婚官司，两种办案哲学。 经验老到的资深律师(张娜拉 饰)VS热血直率的律政新人(金惠奫 饰)，当资深经验遇上全新观点，面对…",
+      "url": "https://t.me/s/yunpanxunlei/41064",
+      "tag": "直接白嫖",
+      "obtain": "free",
       "source": "tg pan yunpan",
-      "publishedAt": "2026-12-05T12:27:42.000Z"
+      "publishedAt": "2026-12-05T19:53:56.000Z"
+    },
+    {
+      "id": "173085",
+      "title": "古乐风华录 4K臻彩MAX [2026][HDR][60fps][内封简繁字幕][更新至16集]",
+      "summary": "名称：古乐风华录 4K臻彩MAX [2026][HDR][60fps][内封简繁字幕][更新至16集] 描述：讲述了隐姓埋名的最强乐师越央央与卧底乐灵少熠这对宿敌机智互斗，共同踏上收集圣乐灵的热血之旅，开启神力曲谱《古…",
+      "url": "https://t.me/s/yunpanxunlei/41063",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "tg pan yunpan",
+      "publishedAt": "2026-12-05T19:47:15.000Z"
     }
   ]
 };
