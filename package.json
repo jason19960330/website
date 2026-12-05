@@ -13,6 +13,8 @@
     "life:check": "node tools/generate-life.mjs --check",
     "wool": "node tools/sync_wool.mjs",
     "wool:check": "node tools/sync_wool.mjs --check",
+    "heatmap": "node tools/sync_heatmap.mjs",
+    "heatmap:check": "node tools/sync_heatmap.mjs --check",
     "verify": "node tools/verify.mjs"
   },
   "devDependencies": {

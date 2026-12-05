@@ -2322,6 +2322,9 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
   user-select: none;
   line-height: 1;
 }
+.heat-months span {
+  white-space: nowrap;
+}
 .heat-grid {
   display: grid;
   grid-template-columns: repeat(13, minmax(0, 1fr));

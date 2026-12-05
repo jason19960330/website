@@ -849,10 +849,13 @@
         if (gbIo) gbIo.disconnect();
       });
 
-      /* 成长轨迹热力图：计算每天的真实日期、星期与提交描述 */
+      /* 成长轨迹热力图：计算每天的真实日期、星期、提交数与动态月份表头 */
       var hoveredHeatDay = ref(null);
       var heatDays = computed(function () {
-        var days = CONFIG.growth && Array.isArray(CONFIG.growth.days) ? CONFIG.growth.days : [];
+        var g = CONFIG.growth || {};
+        var days = Array.isArray(g.days) ? g.days : [];
+        var counts = Array.isArray(g.counts) ? g.counts : null;
+        var humanCounts = Array.isArray(g.humanCounts) ? g.humanCounts : null;
         var weekDays = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
         var levelLabels = {
           0: '无提交',
@@ -861,7 +864,7 @@
           3: '高度活跃',
           4: '极高活跃'
         };
-        var startMatch = CONFIG.growth && CONFIG.growth.span ? CONFIG.growth.span.match(/^(\d{4})-(\d{2})-(\d{2})/) : null;
+        var startMatch = g.span ? g.span.match(/^(\d{4})-(\d{2})-(\d{2})/) : null;
         var startYear = startMatch ? parseInt(startMatch[1], 10) : 2026;
         var startMonth = startMatch ? parseInt(startMatch[2], 10) - 1 : 7;
         var startDay = startMatch ? parseInt(startMatch[3], 10) : 13;
@@ -874,22 +877,59 @@
           var day = String(d.getDate()).padStart(2, '0');
           var w = weekDays[d.getDay()];
           var dateStr = y + '-' + m + '-' + day;
-          var desc = levelLabels[lvl] || (lvl + ' 级活跃');
+          var count = counts && typeof counts[i] === 'number' ? counts[i] : null;
+          var human = humanCounts && typeof humanCounts[i] === 'number' ? humanCounts[i] : 0;
+          var desc;
+          if (count !== null) {
+            if (count === 0) desc = '无提交';
+            else if (human > 0) desc = count + ' 次提交（含 ' + human + ' 次手动）';
+            else desc = count + ' 次自动同步';
+          } else {
+            desc = levelLabels[lvl] || (lvl + ' 级活跃');
+          }
+          var tooltip = count !== null
+            ? dateStr + ' (' + w + ') · ' + desc
+            : dateStr + ' (' + w + ') · ' + (lvl === 0 ? '无提交' : (desc + ' (等级 ' + lvl + ')'));
           return {
             index: i,
+            monthNum: d.getMonth() + 1,
+            yearNum: y,
             date: dateStr,
             weekDay: w,
             level: lvl,
             desc: desc,
-            tooltip: dateStr + ' (' + w + ') · ' + (lvl === 0 ? '无提交' : (desc + ' (等级 ' + lvl + ')'))
+            tooltip: tooltip
           };
         });
+      });
+
+      var heatMonths = computed(function () {
+        var list = heatDays.value;
+        var cols = Math.ceil(list.length / 7);
+        var groups = [];
+        for (var c = 0; c < cols; c++) {
+          var sample = list[Math.min(c * 7 + 3, list.length - 1)];
+          if (!sample) continue;
+          var key = sample.yearNum + '-' + sample.monthNum;
+          var last = groups[groups.length - 1];
+          if (last && last.key === key) {
+            last.colEnd = c + 2;
+          } else {
+            groups.push({
+              key: key,
+              label: sample.monthNum + '月',
+              colStart: c + 1,
+              colEnd: c + 2
+            });
+          }
+        }
+        return groups;
       });
 
       return {
         meta: meta, nav: CONFIG.nav, social: CONFIG.social,
         life: CONFIG.life, growth: CONFIG.growth, photos: CONFIG.photos,
-        heatDays: heatDays, hoveredHeatDay: hoveredHeatDay,
+        heatDays: heatDays, heatMonths: heatMonths, hoveredHeatDay: hoveredHeatDay,
         photoIndex: photoIndex, openPhoto: openPhoto, closePhoto: closePhoto, photoStep: photoStep,
         stats: CONFIG.stats, skillGroups: CONFIG.skillGroups, toolStack: CONFIG.toolStack,
         randomSkills: RANDOM_SKILLS, skillTotal: skillTotal,

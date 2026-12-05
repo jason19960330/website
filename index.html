@@ -65,7 +65,7 @@
   <!-- 预编译样式：Tailwind 产物 → Arco 按需样式 → 站点定制（后者覆盖前者） -->
   <link rel="stylesheet" href="assets/css/tailwind.css?v=202609302">
   <link rel="stylesheet" href="vendor/arco-bundle.css?v=20260923">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261123d">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261205a">
 </head>
 
 <!-- ======================================================================
@@ -444,10 +444,7 @@
           <div class="heat-wrapper">
             <div class="heat-board">
               <div class="heat-months" aria-hidden="true">
-                <span style="grid-column: 1 / 2">8月</span>
-                <span style="grid-column: 2 / 7">9月</span>
-                <span style="grid-column: 7 / 11">10月</span>
-                <span style="grid-column: 11 / 14">11月</span>
+                <span v-for="m in heatMonths" :key="m.key" :style="{ gridColumn: m.colStart + ' / ' + m.colEnd }">{{ m.label }}</span>
               </div>
               <div class="heat-grid">
                 <span v-for="d in heatDays" :key="d.index" class="heat-cell" :data-level="d.level"
@@ -464,7 +461,7 @@
                 <span> ({{ hoveredHeatDay.weekDay }}) · {{ hoveredHeatDay.desc }}</span>
               </span>
               <span v-else>
-                {{ growth.span }} · 共 {{ growth.totalCommits }} 次提交
+                {{ growth.span }} · 共 {{ growth.totalCommits }} 次提交<span v-if="growth.humanCommits">（人工 {{ growth.humanCommits }} 次）</span>
               </span>
             </p>
             <div class="heat-legend">
@@ -669,12 +666,12 @@
   <!-- 按需打包产物：Vue 完整版 + 实际用到的 Arco 组件，暴露 window.Vue / window.ArcoVue -->
   <script src="assets/js/weather.js?v=202610051"></script>
   <script src="vendor/arco-bundle.js?v=20260923"></script>
-  <script src="assets/js/data.js?v=life-dcc59b1e"></script>
+  <script src="assets/js/data.js?v=life-ad288037"></script>
   <script src="assets/js/skill-cards.js?v=skills-13806f0a"></script>
   <!-- 羊毛速递数据：不带版本号，页面用时间戳重载以绕开 CDN 缓存 -->
   <script src="assets/js/wool.js"></script>
   <script src="assets/js/hotnews.js?v=20260928"></script>
-  <script src="assets/js/app.js?v=20261123a"></script>
+  <script src="assets/js/app.js?v=20261205a"></script>
 
   <!-- 首屏骨架：脚本没跑完之前顶住版式（纯静态，脚本一到自动让位） -->
   <div class="boot" aria-hidden="true">
