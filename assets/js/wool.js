@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-05T03:48:21.687Z",
+  "updatedAt": "2026-12-05T13:15:18.595Z",
   "items": [
     {
-      "id": "168725",
-      "title": "免费AI接口24h不限token Qwen4 35B A3B",
-      "summary": "免费AI接口24h不限token Qwen4 35B A3B",
-      "url": "https://t.me/s/nodeseekc/1057801",
+      "id": "171386",
+      "title": "限时免费 DeepSeek V4.1 flash",
+      "summary": "https://idc-new.ulzix.com/svcaittokens 这里注册后生成密钥使用即可 模型/接口： deepseek-v4.1-flash https://idc-new.ulzix.com/svc…",
+      "url": "https://www.nodeloc.com/t/120892",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-05T12:52:04.000Z"
+    },
+    {
+      "id": "171342",
+      "title": "凡人修仙传 年番4 (2026)【更203集】【4K .高码率】【内嵌简中】【动画/奇幻】【国漫】",
+      "summary": "名称：凡人修仙传 年番4 (2026)【更203集】【4K .高码率】【内嵌简中】【动画/奇幻】【国漫】 描述：改编自忘语同名小说，讲述平凡山村少年韩立因机缘踏入修仙界的故事。他初入七玄门拜师墨大夫，却揭露其夺舍阴谋并…",
+      "url": "https://t.me/s/yunpanxunlei/41022",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "tg cn deals",
-      "publishedAt": "2026-12-05T03:27:45.000Z"
+      "source": "tg pan yunpan",
+      "publishedAt": "2026-12-05T12:51:41.000Z"
     },
     {
-      "id": "168657",
-      "title": "凡人修仙传 年番4 (2026) [WEB-4K] [国语中字] [更至203集]",
-      "summary": "名称：凡人修仙传 年番4 (2026) [WEB-4K] [国语中字] [更至203集] 描述：韩立返回天南境内途中，从慕兰法士手中救下了旧识，从而得知南宫婉音讯，他决定前往掩月宗……慕兰大举入侵天南，黄龙山战役中韩立…",
-      "url": "https://t.me/s/yunpanxunlei/40965",
+      "id": "171485",
+      "title": "择日飞升 (2026) [WEB-4K] [国语中字] [更至23集]",
+      "summary": "乱世之下，妖崇横生，奸佞当道。又值幽界入侵，人、幽两界势力荼毒人间，捕蛇者许应因看不惯为幽界卖命的草头神欺压百姓，反抗犯下弑神之罪，又出手打死了不作为的朝廷官员，遭两界势力追杀，开启了逃亡的生涯… pan.quark.…",
+      "url": "https://linux.do/t/topic/3307836",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "LINUX DO 资源",
+      "publishedAt": "2026-12-05T12:46:23.000Z"
+    },
+    {
+      "id": "171285",
+      "title": "小屁孩日记：圣诞节大暴走 (2026) 4K DV&HDR 内封简繁英字幕",
+      "summary": "片名：小屁孩日记：圣诞节大暴走 原名：Diary of a Wimpy Kid: The Getaway 又名：小屁孩日记5 / 葛瑞的囧日记：耶诞大暴走(台) 年份：2026 类型：喜剧 / 动作 / 冒险 地区：美…",
+      "url": "https://linux.do/t/topic/3307773",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "LINUX DO 资源",
+      "publishedAt": "2026-12-05T12:32:15.000Z"
+    },
+    {
+      "id": "171229",
+      "title": "疾风劲草(2026) 4K 更新至04集",
+      "summary": "名称：疾风劲草(2026) 4K 更新至04集 描述：该剧以国安战线的运筹帷幄为主线，讲述了平凡的通讯销售员沈放(郭京飞 饰)，曾因为父亲治病误入境外安保机构，假死脱身后隐匿市井生活十余年，最终在国家安全机关引导下配合…",
+      "url": "https://t.me/s/sharealiyun/101973",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "tg pan yunpan",
-      "publishedAt": "2026-12-05T03:09:08.000Z"
-    },
-    {
-      "id": "168656",
-      "title": "此刻的生活(2026)【更06集】【4K.HDR】【高码率】【内封简中】【唐嫣/俞飞鸿】【剧情/都市】",
-      "summary": "名称：此刻的生活(2026)【更06集】【4K.HDR】【高码率】【内封简中】【唐嫣/俞飞鸿】【剧情/都市】 描述：根据王欣作品《不理想的妻子》改编。 陈岩和宋河是一对在北京工作生活的夫妻，二人决定贷款买下一套远高于收…",
-      "url": "https://t.me/s/yunpanxunlei/40964",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "tg pan yunpan",
-      "publishedAt": "2026-12-05T02:56:51.000Z"
-    },
-    {
-      "id": "168655",
-      "title": "不为人知的故事(2026)【更14集】【4K.HQ】【高码率】【内封简中】【剧情/犯罪】【黄轩/金晨】",
-      "summary": "名称：不为人知的故事(2026)【更14集】【4K.HQ】【高码率】【内封简中】【剧情/犯罪】【黄轩/金晨】 描述：该剧根据Twentine的同名小说改编。文物修复师杨昭因自小的经历内心留下创伤，她本以为这样的创伤一生…",
-      "url": "https://t.me/s/yunpanxunlei/40963",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "tg pan yunpan",
-      "publishedAt": "2026-12-05T02:53:59.000Z"
-    },
-    {
-      "id": "168654",
-      "title": "光阴之外(2025) 4K 更至51集",
-      "summary": "名称：光阴之外(2025) 4K 更至51集 描述：天地是万物众生的客舍，光阴是古往今来的过客。苍天残面张开诡异之眼，所视之处生灵涂炭，化为永恒的禁区。末世之中，因果随行，死地后生。 链接： https://pan.x…",
-      "url": "https://t.me/s/yunpanxunlei/40962",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "tg pan yunpan",
-      "publishedAt": "2026-12-05T02:52:30.000Z"
+      "publishedAt": "2026-12-05T12:27:42.000Z"
     }
   ]
 };
