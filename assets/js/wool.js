@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-04T22:27:40.116Z",
+  "updatedAt": "2026-12-05T03:48:21.687Z",
   "items": [
     {
-      "id": "167633",
-      "title": "扣子升级TRAE轻量版，老用户的账号、数据和会员会受影响吗",
-      "summary": "12月11日起，字节跳动旗下的扣子正式升级为「TRAE轻量版」，网页、客户端和App一起换上新名称和新标识。听到「升级」就担心停服、看到「改名」就以为数据被清，可以先放下这个顾虑。微博微博在官方公告里，这次调整的定位很…",
-      "url": "https://post.smzdm.com/p/avgv6g24",
+      "id": "168725",
+      "title": "免费AI接口24h不限token Qwen4 35B A3B",
+      "summary": "免费AI接口24h不限token Qwen4 35B A3B",
+      "url": "https://t.me/s/nodeseekc/1057801",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-04T20:02:29.000Z"
+      "source": "tg cn deals",
+      "publishedAt": "2026-12-05T03:27:45.000Z"
     },
     {
-      "id": "167610",
-      "title": "[需要TG验证]每个月都有免费的1亿token",
-      "summary": "https://freemodel.in/",
-      "url": "https://www.nodeloc.com/t/120798",
+      "id": "168657",
+      "title": "凡人修仙传 年番4 (2026) [WEB-4K] [国语中字] [更至203集]",
+      "summary": "名称：凡人修仙传 年番4 (2026) [WEB-4K] [国语中字] [更至203集] 描述：韩立返回天南境内途中，从慕兰法士手中救下了旧识，从而得知南宫婉音讯，他决定前往掩月宗……慕兰大举入侵天南，黄龙山战役中韩立…",
+      "url": "https://t.me/s/yunpanxunlei/40965",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-04T19:54:43.000Z"
-    },
-    {
-      "id": "167484",
-      "title": "编辑部的故事(1992)【25集全】【WEB-DL.1080p】【内嵌简中】【剧情/喜剧】【葛优/冯小刚】",
-      "summary": "名称：编辑部的故事(1992)【25集全】【WEB-DL.1080p】【内嵌简中】【剧情/喜剧】【葛优/冯小刚】 描述：豆瓣9.2高分 位于北京某处的《人间指南》编辑部，聚集着六位性格各异知识工作者。老年知识分子里：主…",
-      "url": "https://t.me/s/yunpanxunlei/40949",
-      "tag": "直接白嫖",
-      "obtain": "free",
       "source": "tg pan yunpan",
-      "publishedAt": "2026-12-04T18:37:22.000Z"
+      "publishedAt": "2026-12-05T03:09:08.000Z"
     },
     {
-      "id": "167463",
-      "title": "蛛楼 (2026)【1080p 原盘REMUX】【内封简繁】【恐怖/灾难】",
-      "summary": "名称：蛛楼 (2026)【1080p 原盘REMUX】【内封简繁】【恐怖/灾难】 描述：一种致命变异蜘蛛凭借极强的繁殖速度，悄然占领了一栋公寓大楼。它们顺着管道和缝隙渗透到每一层、每一户，人类最熟悉的家已然变成毒蛛的巢…",
-      "url": "https://t.me/s/yunpanxunlei/40948",
-      "tag": "直接白嫖",
-      "obtain": "free",
+      "id": "168656",
+      "title": "此刻的生活(2026)【更06集】【4K.HDR】【高码率】【内封简中】【唐嫣/俞飞鸿】【剧情/都市】",
+      "summary": "名称：此刻的生活(2026)【更06集】【4K.HDR】【高码率】【内封简中】【唐嫣/俞飞鸿】【剧情/都市】 描述：根据王欣作品《不理想的妻子》改编。 陈岩和宋河是一对在北京工作生活的夫妻，二人决定贷款买下一套远高于收…",
+      "url": "https://t.me/s/yunpanxunlei/40964",
+      "tag": "有条件领",
+      "obtain": "conditional",
       "source": "tg pan yunpan",
-      "publishedAt": "2026-12-04T18:30:29.000Z"
+      "publishedAt": "2026-12-05T02:56:51.000Z"
     },
     {
-      "id": "167354",
-      "title": "尚硅谷北京总部Java线下就业班【已完结】",
-      "summary": "01.Java基础 02.MySQL 03.JavaWeb 04.后端工程化 05.尚庭公寓后端 06.前端工程化 07.尚庭公寓前端 08.分布式核心 09.尚品甄选 10.架构师高级 11.听书 12.Al+大模型…",
-      "url": "https://linux.do/t/topic/3304033",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "LINUX DO 资源",
-      "publishedAt": "2026-12-04T17:35:50.000Z"
+      "id": "168655",
+      "title": "不为人知的故事(2026)【更14集】【4K.HQ】【高码率】【内封简中】【剧情/犯罪】【黄轩/金晨】",
+      "summary": "名称：不为人知的故事(2026)【更14集】【4K.HQ】【高码率】【内封简中】【剧情/犯罪】【黄轩/金晨】 描述：该剧根据Twentine的同名小说改编。文物修复师杨昭因自小的经历内心留下创伤，她本以为这样的创伤一生…",
+      "url": "https://t.me/s/yunpanxunlei/40963",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "tg pan yunpan",
+      "publishedAt": "2026-12-05T02:53:59.000Z"
+    },
+    {
+      "id": "168654",
+      "title": "光阴之外(2025) 4K 更至51集",
+      "summary": "名称：光阴之外(2025) 4K 更至51集 描述：天地是万物众生的客舍，光阴是古往今来的过客。苍天残面张开诡异之眼，所视之处生灵涂炭，化为永恒的禁区。末世之中，因果随行，死地后生。 链接： https://pan.x…",
+      "url": "https://t.me/s/yunpanxunlei/40962",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "tg pan yunpan",
+      "publishedAt": "2026-12-05T02:52:30.000Z"
     }
   ]
 };
