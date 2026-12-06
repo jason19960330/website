@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-06T02:43:25.952Z",
+  "updatedAt": "2026-12-06T11:44:37.617Z",
   "items": [
     {
-      "id": "174137",
-      "title": "白嫖10刀多模型agent玩玩，自带个Hermes",
-      "summary": "想玩的可以玩玩，谷歌登录 agentbarn.dev",
-      "url": "https://www.nodeloc.com/t/120938",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-06T02:38:31.000Z"
-    },
-    {
-      "id": "173698",
-      "title": "电信的teleagent可以送云电脑和免费用kimi 3 pro模型",
-      "summary": "https://agent.teleai.com.cn/s/52CDXQ5Z2E",
-      "url": "https://www.nodeseek.com/post-1109692-1",
-      "tag": "含兑换码",
-      "obtain": "conditional",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-06T00:46:34.000Z"
-    },
-    {
-      "id": "173628",
-      "title": "TransFur.io开放注册一天+免费10box",
-      "summary": "https://www.transfur.io 兑换码 这部分内容仅节点成员可见",
-      "url": "https://www.nodeloc.com/t/120929",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-06T00:27:36.000Z"
-    },
-    {
-      "id": "173500",
-      "title": "拓竹模型库能下官方文件了：无畏契约、PUPIKO免费打，别拿去卖",
-      "summary": "拓竹模型库能下官方文件了：无畏契约、PUPIKO免费打，别拿去卖12月4日，拓竹对外表了个态：正在“和无畏契约、王者荣耀世界、PUPIKO等热门IP合作”。同一天，罗小黑案一审判拓竹胜诉的消息还在刷。微博知乎判决那事对…",
-      "url": "https://post.smzdm.com/p/aggo8833",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-05T23:51:58.000Z"
-    },
-    {
-      "id": "173451",
-      "title": "《饥荒联机版》寻宝盛宴第五天，今天为科雷点",
-      "summary": "活动网址：https://findersfeast.klei.com/ 左上角五个姜饼屋的门(感谢坛友提醒)分别点三下，今天奖励为科雷600点，没有皮肤 另外刚刚试了几个号，有时候网不好点了不识别，总之需要点到门开了才…",
-      "url": "https://keylol.com/t1057379-1-1",
+      "id": "176686",
+      "title": "[Steam 游戏] Trivia Vault: 1980\\'s Trivia",
+      "summary": "尽快激活并确认",
+      "url": "https://keylol.com/t1057416-1-1",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "其乐 Keylol",
-      "publishedAt": "2026-12-05T23:12:18.000Z"
+      "publishedAt": "2026-12-06T10:57:35.000Z"
+    },
+    {
+      "id": "176539",
+      "title": "【慢讯】Kimi for Science 已经开放申请",
+      "summary": "KimiforScience已经开放申请好多要写的内容啊链接：https://www.kimi.com/news/kimi-for-science-program?sessionid=#science-applicat…",
+      "url": "https://www.nodeseek.com/post-1110803-1",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-06T10:50:58.000Z"
+    },
+    {
+      "id": "176074",
+      "title": "送两个攒下来的华子哥的3个月的pro没激活的",
+      "summary": "上个月月底华子哥的激活链接，没有谷歌号了送给佬友们吧 ，一定一定要干净的谷歌号之前没有开通过任何的one订阅以及什么油管好像反正我之前开了5个谷歌只有一个号符合资格其他的都给拒了反正这个限制好像挺多咱也没摸准它的脉 什…",
+      "url": "https://linux.do/t/topic/3311696",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-06T09:12:32.000Z"
+    },
+    {
+      "id": "175963",
+      "title": "白嫖 AMD W7900D 48GB 显卡算力（ROCm 7.2）：注册直接领 150 小时，配合魔搭最高 525…",
+      "summary": "最近把AMDAI开发者计划（RadeonCloud）撸了一遍，感觉比想象中香，分享给有大模型/画图/视频生成需求的佬友。一、能白嫖到什么显卡配置：AMDRadeonPROW7900D48GBVRAM+16C55GB内存…",
+      "url": "https://www.nodeseek.com/post-1110565-1",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-06T08:50:59.000Z"
+    },
+    {
+      "id": "175918",
+      "title": "还有200张2.6生图模型(day7)",
+      "summary": "url: https://api.xiaonbai.top/ api:c2stMDJkMDMxZDdlOGUyZDg4YzA4Y2M1MzljYjcyNTVlYzc4Y2NjZmY4ODQyYzQwM2FkNTZkM2…",
+      "url": "https://linux.do/t/topic/3311538",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-06T08:44:17.000Z"
     }
   ]
 };
