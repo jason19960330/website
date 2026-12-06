@@ -37,7 +37,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DEFAULT_OUT = path.join(ROOT, 'assets', 'js', 'wool.js');
 const API = process.env.WOOL_API ||
   'https://radar.zichuanlan.top/api/items?kind=freebie&obtain=free%2Cconditional' +
-  '&unexpired=1&aiOnly=1&maxAgeDays=7&hideRejected=1&minScore=50&sort=newest&limit=60';
+  '&unexpired=1&aiOnly=1&maxAgeDays=7&hideRejected=1&minScore=50&sort=newest&limit=120';
 const SOURCE = 'https://radar.zichuanlan.top/';
 const SOURCE_NAME = '资源雷达';
 const INTERVAL_MINUTES = 30;
@@ -64,7 +64,13 @@ const SOURCE_NAMES = {
   'rss-keylol': '其乐 Keylol',
   'rss-freestufftimes': 'Free Stuff Times',
   'bsky-plugins': 'Bluesky',
-  'rss-nodeloc': 'NodeLoc'
+  'rss-nodeloc': 'NodeLoc',
+  'rss-nodeseek': 'NodeSeek',
+  'tg-cn-deals': 'TG 极客好价',
+  'tg-freegames': 'FreeGames',
+  'rss-meta-appinn': '小众软件',
+  'rss-isthereanydeal': 'IsThereAnyDeal',
+  'rss-52pojie': '吾爱破解'
 };
 
 function clip(s, n) {
@@ -84,16 +90,24 @@ function tagOf(it) {
   return '福利';
 }
 
+const PAN_SOURCE_RE = /(?:^|[-_])(pan|yunpan)(?:[-_]|$)/i;
+const MEDIA_NOISE_RE = /(1080p|2160p|4K.*(?:高码率|臻彩)|WEB-?DL|REMUX|BluRay|内[嵌封][简繁双]字|国语中字|杜比环绕声|更至?\d+[集话期]|全\d+集|PC游戏.*全DLC)/i;
+const CRACK_NOISE_RE = /(patcher|keygen|破解版?|注册机)/i;
+const ENDED_NOISE_RE = /已空|已领完|已抢光|已结束|已失效|已过期|【没了】|\[已空\]/;
+
 function usable(it) {
   if (!it || typeof it !== 'object') return false;
   if (it.status && it.status !== 'active') return false;
   if (it.ai_keep !== undefined && it.ai_keep !== null && Number(it.ai_keep) !== 1) return false;
   if (it.kind && it.kind !== 'freebie' && it.kind !== 'deal') return false;
+  if (String(it.category || '').toLowerCase() === 'pan') return false;
+  if (PAN_SOURCE_RE.test(String(it.source_id || ''))) return false;
   if (!/^https:\/\//.test(String(it.url || ''))) return false;
   const title = clip(it.title, 200);
   if (title.length < 5) return false;
-  // 纯抽奖/开奖类对中文读者价值低，交给原站看，这里不占卡片
+  // 过滤纯抽奖、网盘影视资源、破解补丁及已抢空的过期条，保持个人主页专业度
   if (/sweepstakes|giveaway|抽奖|开奖/i.test(title)) return false;
+  if (MEDIA_NOISE_RE.test(title) || CRACK_NOISE_RE.test(title) || ENDED_NOISE_RE.test(title)) return false;
   // 没有发布时间的搜索聚合条目无法给出「多久前」，优先展示有时间戳的真实福利
   const ts = Date.parse(it.published_at || '');
   return Number.isFinite(ts) && ts <= Date.now() + 24 * 3600 * 1000;
