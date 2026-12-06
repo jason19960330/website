@@ -351,13 +351,23 @@
       function ymKey(date) { return date.getFullYear() + '-' + pad2(date.getMonth() + 1); }
       function ymdKey(date) { return ymKey(date) + '-' + pad2(date.getDate()); }
 
-      // 日历标注：未来 90 天里的每个周三标一次「站点更新」（与 Actions 同步节奏一致）
+      // 站点真实更新日：优先取近 91 天人工代码/内容提交日期（来自 git log）
+      var calUpdateMap = {};
       var calUpdateDates = (function () {
         var out = [];
-        for (var i = 0; i < 90; i++) {
-          var d = new Date(calToday);
-          d.setDate(calToday.getDate() + i);
-          if (d.getDay() === 3) out.push(d);   // 3 = 周三
+        var g = CONFIG.growth || {};
+        var counts = Array.isArray(g.humanCounts) ? g.humanCounts : (Array.isArray(g.counts) ? g.counts : g.days);
+        var m = g.span ? g.span.match(/^(\d{4})-(\d{2})-(\d{2})/) : null;
+        if (!Array.isArray(counts) || !m) return out;
+        var base = new Date(parseInt(m[1], 10), parseInt(m[2], 10) - 1, parseInt(m[3], 10));
+        base.setHours(0, 0, 0, 0);
+        for (var i = 0; i < counts.length; i++) {
+          if (counts[i] > 0) {
+            var d = new Date(base);
+            d.setDate(base.getDate() + i);
+            out.push(d);
+            calUpdateMap[ymdKey(d)] = counts[i];
+          }
         }
         return out;
       })();
@@ -387,13 +397,15 @@
           dates: interviewDates,
           popover: { label: '工作日 · 可约面，点击发邮件', visibility: 'hover' }
         }];
-        // 站点更新：未来 90 天里的每个周三
-        list.push({
-          key: 'site-update',
-          dot: { color: 'blue' },
-          dates: calUpdateDates,
-          popover: { label: '站点 · 每周三更新', visibility: 'hover' }
-        });
+        // 站点更新：近期实际功能 / 内容更新日
+        if (calUpdateDates.length) {
+          list.push({
+            key: 'site-update',
+            dot: { color: 'blue' },
+            dates: calUpdateDates,
+            popover: { label: '站点功能 / 内容更新日（来自 git 记录）', visibility: 'hover' }
+          });
+        }
         return list;
       });
 
@@ -406,7 +418,7 @@
         calUpdateDates.forEach(function (d) {
           if (d.getFullYear() + '-' + pad2(d.getMonth() + 1) === ym) n++;
         });
-        return n ? '本月有 ' + n + ' 次站点更新（每周三）' : '本月没有站点更新记录';
+        return n ? '本月有 ' + n + ' 个站点更新日' : '本月暂无手动更新记录（热点与羊毛每日自动同步）';
       });
 
       /* ---------------- 羊毛速递（更新日历右侧） ---------------- */
@@ -476,11 +488,11 @@
           toast('已打开邮件客户端，日期：' + dateText);
           return;
         }
-        if (calUpdateDates.some(function (x) { return x.getTime() === d.getTime(); })) {
-          toast(ymdKey(d) + ' · 站点例行更新');
+        if (calUpdateMap[ymdKey(d)]) {
+          toast(ymdKey(d) + ' · 当日有 ' + calUpdateMap[ymdKey(d)] + ' 次功能/内容更新');
           return;
         }
-        toast(ymdKey(d) + ' 暂无安排');
+        toast(ymdKey(d) + ' · 日常数据自动同步中');
       }
 
       /* ---------------- 全站搜索 ---------------- */
@@ -491,7 +503,7 @@
         life:     '这几年 · 生活年表 · 待补真实事件',
         growth:   '站点更新热力图 · 核心数据',
         work:     '照片墙 · 生活照片',
-        calendar: '更新日历 · 周刊发布节奏 · 可约面工作日',
+        calendar: '更新日历 · 站点维护记录 · 可约面工作日',
         contact:  '邮箱 · 电话 · 社交链接'
       };
 
