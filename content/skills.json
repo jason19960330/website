@@ -512,6 +512,38 @@
       ],
       "doc": "animation-handbook-doc.html",
       "comment": "Animation Handbook 使用指南入口卡"
+    },
+    {
+      "id": "opencreator",
+      "kicker": "AI 创作工作台 · 使用指南",
+      "blurb": "视频翻译、配音剪辑与 Codex 原生创作 Agent",
+      "title": "OpenCreator 使用指南",
+      "desc": [
+        "原 KrillinAI 全面升级为 <span class=\"font-semibold text-ink\">开源本地 AI 创作工作台</span>：直接以 Codex CLI 为执行内核，",
+        "将 10 项可视化创作工具（120+ 语言视频翻译配音、10 平台视频下载、文生图/视频、图文脚本与火柴人动画）与 <span class=\"font-semibold text-ink\">7 个视频工作流 Skills</span> 收进同一空间；",
+        "对话与可视化工作台共享状态机、支持版本回溯，数据默认留在本机。指南整理自其公开仓库。"
+      ],
+      "repo": "https://github.com/krillinai/OpenCreator",
+      "stats": [
+        {
+          "label": "GitHub 收藏",
+          "value": "14.8k"
+        },
+        {
+          "label": "创作工具",
+          "value": "10 项"
+        },
+        {
+          "label": "核心 Skill",
+          "value": "7 个"
+        },
+        {
+          "label": "许可",
+          "value": "Apache-2.0"
+        }
+      ],
+      "doc": "opencreator-doc.html",
+      "comment": "OpenCreator 使用指南入口卡"
     }
   ]
 }

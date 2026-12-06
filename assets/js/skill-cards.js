@@ -128,5 +128,13 @@ window.SKILL_CARDS = [
     "title": "Animation Handbook 使用指南",
     "doc": "animation-handbook-doc.html",
     "kicker": "Web 动效 · 使用指南"
+  },
+  {
+    "id": "opencreator",
+    "name": "OpenCreator",
+    "blurb": "视频翻译、配音剪辑与 Codex 原生创作 Agent",
+    "title": "OpenCreator 使用指南",
+    "doc": "opencreator-doc.html",
+    "kicker": "AI 创作工作台 · 使用指南"
   }
 ];

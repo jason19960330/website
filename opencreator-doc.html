@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenCreator 使用指南 · Codex 原生 AI 创作工作台与视频工作流 Skills | 李文涛</title>
+  <meta name="description" content="OpenCreator（原 KrillinAI）完整指南：基于 Codex CLI 驱动的开源本地 AI 创作工作台与 7 个视频工作流 Skills，覆盖 120+ 语言视频翻译配音、多平台下载、文生图/视频、火柴人动画与可复用模板，一页读完。">
+  <link rel="canonical" href="https://jason19960330.github.io/website/opencreator-doc.html">
+
+  <!-- 分享卡片（微信 / 领英 / X 等平台抓取） -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="李文涛的个人主页">
+  <meta property="og:title" content="OpenCreator 使用指南 · Codex 原生 AI 创作工作台与视频工作流 Skills | 李文涛">
+  <meta property="og:description" content="原 KrillinAI 升级版：以 Codex CLI 为执行内核，集 10 项可视化创作工具与 7 个媒体工作流 Skill 于一体的开源本地工作台。">
+  <meta property="og:url" content="https://jason19960330.github.io/website/opencreator-doc.html">
+  <meta property="og:image" content="https://jason19960330.github.io/website/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OpenCreator 使用指南 · Codex 原生 AI 创作工作台与视频工作流 Skills | 李文涛">
+  <meta name="twitter:description" content="原 KrillinAI 升级版：以 Codex CLI 为执行内核，集 10 项可视化创作工具与 7 个媒体工作流 Skill 于一体的开源本地工作台。">
+  <meta name="twitter:image" content="https://jason19960330.github.io/website/assets/og-image.png">
+
+  <link rel="icon" href="assets/favicon.svg?v=20260923" type="image/svg+xml">
+
+  <!-- 首屏主题前置脚本：避免深色偏好用户看到白屏闪一下（与首页共用 site.theme） -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('site.theme');
+        if (!saved) {
+          saved = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+        }
+        if (saved === 'dark') document.documentElement.classList.add('dark');
+      } catch (e) { /* 隐私模式忽略 */ }
+    })();
+  </script>
+
+  <!-- 预编译样式：Tailwind 产物 → Arco 按需样式 → 站点定制（后者覆盖前者） -->
+  <link rel="stylesheet" href="assets/css/tailwind.css?v=202610281">
+  <link rel="stylesheet" href="vendor/arco-bundle.css?v=20260923">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261205a">
+</head>
+
+<body class="bg-base">
+  <div id="skill-app" v-cloak>
+
+    <!-- ============================ 顶部导航 ============================ -->
+    <header class="site-header is-solid fixed inset-x-0 top-0 z-40 border-b border-hair">
+      <div class="mx-auto flex h-16 max-w-5xl items-center justify-between px-5 sm:px-6">
+        <a href="index.html" class="flex items-center gap-2.5">
+          <img src="assets/avatar.jpg?v=20261111d" alt="" class="h-8 w-8 rounded-lg object-cover">
+          <span class="text-sm font-semibold tracking-tight text-ink">李文涛</span>
+        </a>
+        <div class="flex items-center gap-2">
+          <a href="resume.html" class="hidden text-xs text-dim transition hover:text-accent sm:inline">简历</a>
+          <a href="weekly.html" class="hidden text-xs text-dim transition hover:text-accent sm:inline">AI 速览</a>
+          <a href="hotnews.html" class="hidden text-xs text-dim transition hover:text-accent sm:inline">热点</a>
+          <a href="skill.html" class="hidden text-xs font-semibold text-accent sm:inline">Skill 指南</a>
+          <a href="aihot.html" class="hidden text-xs text-dim transition hover:text-accent sm:inline">AIHOT 指南</a>
+          <button @click="toggleTheme" aria-label="切换主题"
+                  class="grid h-9 w-9 place-items-center rounded-lg border border-hair text-dim transition hover:text-accent">
+            <svg class="theme-icon h-4 w-4"><use :href="theme === 'dark' ? '#i-moon' : '#i-sun'"></use></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <svg class="hidden" aria-hidden="true">
+      <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 14.5A8.5 8.5 0 019.5 4a8.5 8.5 0 1010.5 10.5z"></path>
+      </symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="4"></circle>
+        <path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6l1.4 1.4m10 10l1.4 1.4m0-12.8l-1.4 1.4m-10 10L5.6 18.4"></path>
+      </symbol>
+      <symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M10.5 6l-6 6 6 6M4.5 12h15"></path>
+      </symbol>
+      <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 01-2 2H6a2 2 0 01-2-2V8a2 2 0 012-2h4"></path>
+      </symbol>
+    </svg>
+
+    <main id="main" class="pt-16" tabindex="-1">
+
+      <!-- ============================ 概览 ============================ -->
+      <section class="mx-auto max-w-5xl px-5 pt-6 sm:px-6 sm:pt-8">
+        <a href="skill.html" class="wl-back">
+          <svg class="h-3.5 w-3.5"><use href="#i-arrow-left"></use></svg>
+          <span>返回全部 Skill</span>
+        </a>
+
+        <div class="card mt-4 p-6 sm:p-8">
+          <div class="wl-hero">
+            <div class="flex flex-wrap items-start justify-between gap-4">
+              <div>
+                <span class="inline-flex items-center gap-1.5 rounded-md bg-accent/10 px-2.5 py-1 text-xs font-semibold text-accent">
+                  AI 创作工作台 · 使用指南
+                </span>
+                <h1 class="mt-2 text-3xl font-bold tracking-tight text-ink sm:text-4xl">OpenCreator 使用指南</h1>
+                <p class="mt-3 max-w-2xl text-sm leading-relaxed text-dim">
+                  <strong class="text-ink">原 KrillinAI 全面升级为开源本地 AI 创作工作台</strong>：直接以 Codex CLI 为执行内核，
+                  外接本地 Fastify Runtime、统一 Web / Electron 工作区，把视频翻译配音、多平台下载、图文脚本、火柴人动画和 7 个可复用媒体工作流 Skills 装进同一个桌面与浏览器工作空间。指南整理自其公开仓库。
+                </p>
+              </div>
+
+              <a href="https://github.com/krillinai/OpenCreator" target="_blank" rel="noopener" class="wl-src">
+                <svg class="h-4 w-4"><use href="#i-external"></use></svg>
+                <span class="leading-tight">开源仓库<br>GitHub</span>
+              </a>
+            </div>
+
+            <dl class="wl-stats">
+              <div><dt>GitHub 收藏</dt><dd class="tnum">14.8k</dd></div>
+              <div><dt>创作工具</dt><dd class="tnum">10 项</dd></div>
+              <div><dt>核心 Skill</dt><dd class="tnum">7 个</dd></div>
+              <div><dt>许可</dt><dd class="tnum">Apache-2.0</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ 目录 ============================ -->
+      <section class="mx-auto mt-8 max-w-5xl px-5 sm:px-6">
+        <div class="card p-5 sm:p-6">
+          <h2 class="text-sm font-semibold text-ink">本页目录（8 篇）</h2>
+          <nav class="sk-toc mt-3">
+            <a href="#what"><span>01</span>它到底是什么</a>
+            <a href="#tools"><span>02</span>10 项可视化创作工具</a>
+            <a href="#skills"><span>03</span>7 个官方视频工作流 Skills</a>
+            <a href="#architecture"><span>04</span>双模协同与 Runtime 架构</a>
+            <a href="#quickstart"><span>05</span>桌面端与源码快速上手</a>
+            <a href="#cli"><span>06</span>KrillinAI CLI 构建与实操</a>
+            <a href="#prompts"><span>07</span>Agent 对话指令与编排技巧</a>
+            <a href="#models"><span>08</span>支持模型、避坑与适用场景</a>
+          </nav>
+        </div>
+      </section>
+
+      <!-- ============================ 01 它到底是什么 ============================ -->
+      <section id="what" class="mx-auto mt-8 max-w-5xl px-5 sm:px-6">
+        <div class="card sk-card">
+          <div class="sk-card-head">
+            <span class="sk-idx">01</span>
+            <div class="min-w-0">
+              <h2 class="sk-card-title">它到底是什么</h2>
+              <p class="sk-card-sub">
+                一句话：<strong class="text-ink">复用 Codex 执行引擎的本地化 AI 创作工作台 + 可复用媒体 Skills 套件</strong>。
+              </p>
+            </div>
+          </div>
+
+          <ul class="sk-list">
+            <li><strong class="text-ink">前世今生</strong>：OpenCreator 前身是著名的开源视频翻译工具 KrillinAI（<code>krillinai/OpenCreator</code>，Apache-2.0 协议），现已扩展为集视频、图像、语音、文案与 Agent 自动化于一体的本地创作工作台。</li>
+            <li><strong class="text-ink">不造第二套 Agent 循环</strong>：它不自己手写粗糙的 Agent loop，而是直接把 <strong>Codex CLI</strong> 作为执行真相源，复用其模型目录、推理、工具调用、会话管理、Skills 与 MCP 能力。</li>
+            <li><strong class="text-ink">一套代码多端一致</strong>：<code>apps/web</code>（React 18 + Vite）是唯一前端实现，<code>apps/desktop</code>（Electron）直接加载同一份 Web 构建产物，只补充目录选择、托盘和系统通知等宿主能力。</li>
+            <li><strong class="text-ink">数据默认留在本地</strong>：项目配置、Run 日志、附件、记忆摘要、SQLite 数据库与凭据全部保存在本机，支持审批流与诊断脱敏。</li>
+          </ul>
+
+          <div class="sk-tip">
+            <strong>设计亮点：</strong>对话面板和可视化工作台共享同一个状态机，在界面上微调字幕时间轴后，Agent 对话立刻知道最新状态，无需重复解释上下文。
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ 02 10 项创作工具 ============================ -->
+      <section id="tools" class="mx-auto mt-8 max-w-5xl px-5 sm:px-6">
+        <div class="card sk-card">
+          <div class="sk-card-head">
+            <span class="sk-idx">02</span>
+            <div class="min-w-0">
+              <h2 class="sk-card-title">10 项可视化创作工具</h2>
+              <p class="sk-card-sub">
+                无需记住复杂命令，<strong class="text-ink">打开工作台就能点选模板、调参数并实时预览</strong>。
+              </p>
+            </div>
+          </div>
+
+          <ul class="sk-list">
+            <li><strong class="text-ink">视频翻译（123 源语言 / 124 目标选项）</strong>：支持本地或公开视频、单独导入 SRT 翻译，自带波形时间轴交互式字幕编辑器，可选双语字幕、智能配音或自定义音色与横竖屏渲染。</li>
+            <li><strong class="text-ink">多平台视频下载</strong>：集成 <code>yt-dlp</code>，解析 YouTube、Bilibili、X、TikTok、Instagram、抖音、Facebook、小红书、Pinterest 和 Reddit 等 10 个平台视频与字幕并下载到项目。</li>
+            <li><strong class="text-ink">图像 / 视频 / 封面 / 文本转语音</strong>：整合 GPT Image、Seedream 4.0、Kling、Gemini、Seedance 2.5、Veo 3.1 与多厂商 TTS，内置可复用创作模板（<code>template/</code>）。</li>
+            <li><strong class="text-ink">图文脚本与火柴人动画</strong>：支持文章写作（导出 Markdown/HTML/PDF）、小红书帖子、短视频分镜脚本，以及角色形象一致的火柴人动画工作流（自动剪辑模块开发中）。</li>
+          </ul>
+
+          <div class="sk-tip">
+            <strong>版本隔离：</strong>每次修改字幕样式、文案大纲或重新生成都会独立沉淀一个新版本，方便随时对比回退，不会误覆盖上一轮成果。
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ 03 7 个官方 Skills ============================ -->
+      <section id="skills" class="mx-auto mt-8 max-w-5xl px-5 sm:px-6">
+        <div class="card sk-card">
+          <div class="sk-card-head">
+            <span class="sk-idx">03</span>
+            <div class="min-w-0">
+              <h2 class="sk-card-title">7 个官方视频工作流 Skills</h2>
+              <p class="sk-card-sub">
+                位于仓库 <code>skills/</code> 目录，<strong class="text-ink">让 Codex 等 Agent 精准驱动内嵌 KrillinAI CLI</strong>。
+              </p>
+            </div>
+          </div>
+
+          <ul class="sk-list">
+            <li><strong class="text-ink"><code>krillinai-cli</code>（总控路由）</strong>：指导 Agent 定位平台二进制、读取 <code>krillinai_manifest.json</code> 清单、解析 JSONL 进度帧与 4 类错误码（usage / retryable / dependency / internal）。</li>
+            <li><strong class="text-ink"><code>krillinai-subtitle</code>（字幕抓取与转写）</strong>：优先拉取平台字幕，缺失时自动回退 Whisper 转写，并生成原语/目标/双语/竖屏短字幕（<code>short_origin_mixed_srt.srt</code>）。</li>
+            <li><strong class="text-ink"><code>krillinai-tts</code>（字幕配音）</strong>：根据 SRT 生成 <code>tts_final_audio.wav</code> 与带配音视频，支持阿里云、OpenAI、MiniMax 音色及声音克隆源。</li>
+            <li><strong class="text-ink"><code>krillinai-render-horizontal</code> / <code>krillinai-render-vertical</code>（横竖屏合成）</strong>：调用 Go + FFmpeg 渲染双语或配音成片；竖屏支持中文分词折行与主副标题，避免字幕堆叠 <code>\N</code>。</li>
+            <li><strong class="text-ink"><code>krillinai-cover</code> &amp; <code>krillinai-pipeline</code></strong>：前者负责根据完整文字提示词出封面并保存提示词快照，后者负责用 <code>--dry-run</code> 校验多阶段任务计划。</li>
+          </ul>
+
+          <div class="sk-tip">
+            <strong>断点可恢复：</strong>所有阶段共用同一个 <code>--workdir</code> 与 <code>krillinai_manifest.json</code>；如果最后一步渲染出错，修好参数直接重跑 render 即可，无需重做耗时的语音识别。
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ 04 架构拆解 ============================ -->
+      <section id="architecture" class="mx-auto mt-8 max-w-5xl px-5 sm:px-6">
+        <div class="card sk-card">
+          <div class="sk-card-head">
+            <span class="sk-idx">04</span>
+            <div class="min-w-0">
+              <h2 class="sk-card-title">双模协同与 Runtime 架构</h2>
+              <p class="sk-card-sub">
+                Web 前端 + Fastify Daemon + Codex CLI + 媒体工具链，<strong class="text-ink">各司其职、边界清晰</strong>。
+              </p>
+            </div>
+          </div>
+
+          <ul class="sk-list">
+            <li><strong class="text-ink">创作体验层（<code>apps/web</code>）</strong>：负责工作台、10 项创作工具、Agent 对话、文件与设置界面；支持 43 种界面语言与 RTL 布局。</li>
+            <li><strong class="text-ink">本地 Runtime（<code>apps/daemon</code>）</strong>：基于 Fastify + Runtime API + SSE，托管项目、Run 生命周期、权限审批、计划任务、记忆与通知；支持按需检查与安全更新 <code>yt-dlp</code>。</li>
+            <li><strong class="text-ink">媒体工具链（<code>runtime/krillinai</code>）</strong>：整合 <code>yt-dlp</code>（下载）、<code>Whisper</code>（转写）、<code>FFmpeg / ffprobe</code>（合成抽帧校验）与外部 AI 模型服务。</li>
+            <li><strong class="text-ink">自由扩展机制</strong>：除了自带的 7 个视频 Skill，用户可在本地 Codex home 添加自定义 <code>SKILL.md</code> 与 <code>template.json</code> 创作模板。</li>
+          </ul>
+
+          <div class="sk-tip">
+            <strong>关键架构原则：</strong>前端永不直接启动 Codex 进程，也不直接耦合 Codex 原始 JSONL 事件格式——全部经由 Daemon 标准化转发，保证 Web 与 Desktop 行为一致。
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ 05 快速开始 ============================ -->
+      <section id="quickstart" class="mx-auto mt-8 max-w-5xl px-5 sm:px-6">
+        <div class="card sk-card">
+          <div class="sk-card-head">
+            <span class="sk-idx">05</span>
+            <div class="min-w-0">
+              <h2 class="sk-card-title">桌面端与源码快速上手</h2>
+              <p class="sk-card-sub">
+                桌面端开箱即用；<strong class="text-ink">源码启动 Web 仅需 4 条命令，自动识别本机 Codex 凭据</strong>。
+              </p>
+            </div>
+          </div>
+
+          <ul class="sk-list">
+            <li><strong class="text-ink">方案 A · 下载桌面安装包</strong>：前往 GitHub Releases 下载 macOS（Apple Silicon / Intel）或 Windows x64 安装包；内置 Codex CLI，无需安装 Node.js 或 pnpm。</li>
+            <li><strong class="text-ink">方案 B · 从源码启动 Web</strong>：需要 <strong>Node.js 22+</strong>、<strong><code>pnpm 9.15.0</code></strong> 与已登录可用的 <code>codex</code> CLI；启动后访问 <code>http://127.0.0.1:19861/</code>。</li>
+            <li><strong class="text-ink">首次引导自动复用</strong>：启动后自动检测本机 Codex 的 ChatGPT 登录态或 API Key，点确认「使用本机 Codex，继续」即可开跑，也可手动配置 OpenAI 兼容端点。</li>
+          </ul>
+
+          <div class="sk-prompt">
+            <p class="mb-2 text-xs text-faint">从源码克隆并启动 OpenCreator Web 工作台 · 点击一键复制</p>
+            <pre>{{ texts.quickstart }}</pre>
+            <button class="sk-copy" :class="{ 'is-done': copied === 'quickstart' }" @click="copy('quickstart')">
+              <svg v-if="copied !== 'quickstart'" class="sk-copy-ic" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5.5" y="5.5" width="8" height="8" rx="1.5"></rect>
+                <path d="M10.5 5.5V3.5a1.5 1.5 0 0 0-1.5-1.5h-5A1.5 1.5 0 0 0 2.5 3.5v5A1.5 1.5 0 0 0 4 10h1.5"></path>
+              </svg>
+              <svg v-else class="sk-copy-ic is-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path class="sk-check-path" d="M3.5 8.5l3.2 3.2 6.3-6.4"></path>
+              </svg>
+              <span>{{ copied === 'quickstart' ? '已复制' : '复制' }}</span>
+            </button>
+          </div>
+
+          <div class="sk-tip">
+            <strong>小贴士：</strong>只需调试后端服务时可单独运行 <code>pnpm daemon:dev</code>；Web 模式会自动按需拉起守护进程并注入临时同源 Token。
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ 06 CLI 实操 ============================ -->
+      <section id="cli" class="mx-auto mt-8 max-w-5xl px-5 sm:px-6">
+        <div class="card sk-card">
+          <div class="sk-card-head">
+            <span class="sk-idx">06</span>
+            <div class="min-w-0">
+              <h2 class="sk-card-title">KrillinAI CLI 构建与实操</h2>
+              <p class="sk-card-sub">
+                先干跑校验再分阶段执行，<strong class="text-ink">每次都基于 Manifest 清单衔接上下游产物</strong>。
+              </p>
+            </div>
+          </div>
+
+          <ul class="sk-list">
+            <li><strong class="text-ink">重要机制注意</strong>：当前 <code>pipeline</code> 子命令只用于 <code>--dry-run</code> 校验产出计划（直接执行会返回 <code>unsupported_command</code>），真实任务须按 <code>subtitle → tts → render-horizontal / render-vertical → cover</code> 分步调用。</li>
+            <li><strong class="text-ink">工作目录约定</strong>：命令行执行需切入 <code>runtime/krillinai</code>（CLI 会读取该目录下相对路径的 <code>config/config.toml</code>），同时传入独立的绝对路径 <code>--workdir</code> 避免污染仓库根目录。</li>
+          </ul>
+
+          <div class="sk-prompt">
+            <p class="mb-2 text-xs text-faint">构建并定位当前平台 KrillinAI CLI + Dry-Run 校验 · 点击一键复制</p>
+            <pre>{{ texts.cli_build }}</pre>
+            <button class="sk-copy" :class="{ 'is-done': copied === 'cli_build' }" @click="copy('cli_build')">
+              <svg v-if="copied !== 'cli_build'" class="sk-copy-ic" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5.5" y="5.5" width="8" height="8" rx="1.5"></rect>
+                <path d="M10.5 5.5V3.5a1.5 1.5 0 0 0-1.5-1.5h-5A1.5 1.5 0 0 0 2.5 3.5v5A1.5 1.5 0 0 0 4 10h1.5"></path>
+              </svg>
+              <svg v-else class="sk-copy-ic is-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path class="sk-check-path" d="M3.5 8.5l3.2 3.2 6.3-6.4"></path>
+              </svg>
+              <span>{{ copied === 'cli_build' ? '已复制' : '复制' }}</span>
+            </button>
+          </div>
+
+          <div class="sk-prompt mt-4">
+            <p class="mb-2 text-xs text-faint">端到端 3 步实操：抓取转写双语字幕 → TTS 配音 → 竖屏成片渲染 · 点击一键复制</p>
+            <pre>{{ texts.video_pipeline }}</pre>
+            <button class="sk-copy" :class="{ 'is-done': copied === 'video_pipeline' }" @click="copy('video_pipeline')">
+              <svg v-if="copied !== 'video_pipeline'" class="sk-copy-ic" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5.5" y="5.5" width="8" height="8" rx="1.5"></rect>
+                <path d="M10.5 5.5V3.5a1.5 1.5 0 0 0-1.5-1.5h-5A1.5 1.5 0 0 0 2.5 3.5v5A1.5 1.5 0 0 0 4 10h1.5"></path>
+              </svg>
+              <svg v-else class="sk-copy-ic is-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path class="sk-check-path" d="M3.5 8.5l3.2 3.2 6.3-6.4"></path>
+              </svg>
+              <span>{{ copied === 'video_pipeline' ? '已复制' : '复制' }}</span>
+            </button>
+          </div>
+
+          <div class="sk-tip">
+            <strong>成品验收标准：</strong>要求终态 JSON 包含 <code>"ok": true</code>，并在 <code>--workdir</code> 下检查 <code>krillinai_manifest.json</code> 与实际视频帧预览，避免只看命令退出码。
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ 07 Agent 指令技巧 ============================ -->
+      <section id="prompts" class="mx-auto mt-8 max-w-5xl px-5 sm:px-6">
+        <div class="card sk-card">
+          <div class="sk-card-head">
+            <span class="sk-idx">07</span>
+            <div class="min-w-0">
+              <h2 class="sk-card-title">Agent 对话指令与编排技巧</h2>
+              <p class="sk-card-sub">
+                给 Codex / OpenCreator 对话框的实战提示词，<strong class="text-ink">明确工作目录、干跑检查与产物核验</strong>。
+              </p>
+            </div>
+          </div>
+
+          <ul class="sk-list">
+            <li><strong class="text-ink">先 dry-run 再真跑</strong>：涉及下载、转写或付费 TTS 接口时，指令里明确要求先用 <code>--dry-run</code> 验证参数拼装，返回 <code>ok: true</code> 后再执行真实阶段。</li>
+            <li><strong class="text-ink">以 Manifest 为准</strong>：不要让 Agent 自己猜临时文件名，而是要求读取 <code>krillinai_manifest.json</code> 中的输出字段传入下游阶段。</li>
+            <li><strong class="text-ink">加上视觉与流抽检</strong>：要求 Agent 渲染结束后调用 <code>ffprobe</code> 检查音画流，并抽一帧图片检查竖屏大标题与中英双语断行效果。</li>
+          </ul>
+
+          <div class="sk-prompt">
+            <p class="mb-2 text-xs text-faint">OpenCreator / Codex 高效调用媒体 Skills 的对话模板 · 点击一键复制</p>
+            <pre>{{ texts.agent_prompts }}</pre>
+            <button class="sk-copy" :class="{ 'is-done': copied === 'agent_prompts' }" @click="copy('agent_prompts')">
+              <svg v-if="copied !== 'agent_prompts'" class="sk-copy-ic" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5.5" y="5.5" width="8" height="8" rx="1.5"></rect>
+                <path d="M10.5 5.5V3.5a1.5 1.5 0 0 0-1.5-1.5h-5A1.5 1.5 0 0 0 2.5 3.5v5A1.5 1.5 0 0 0 4 10h1.5"></path>
+              </svg>
+              <svg v-else class="sk-copy-ic is-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path class="sk-check-path" d="M3.5 8.5l3.2 3.2 6.3-6.4"></path>
+              </svg>
+              <span>{{ copied === 'agent_prompts' ? '已复制' : '复制' }}</span>
+            </button>
+          </div>
+
+          <div class="sk-tip">
+            <strong>常见约束提醒：</strong><code>cover</code> 命令当前只接收完整文本提示词与尺寸，不吃参考图；<code>voices</code> 音色列表接口目前支持 <code>aliyun</code>、<code>openai</code> 和 <code>minimax</code>，不查询 Edge TTS 目录。
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ 08 模型与避坑 ============================ -->
+      <section id="models" class="mx-auto mt-8 max-w-5xl px-5 sm:px-6">
+        <div class="card sk-card">
+          <div class="sk-card-head">
+            <span class="sk-idx">08</span>
+            <div class="min-w-0">
+              <h2 class="sk-card-title">支持模型、避坑与适用场景</h2>
+              <p class="sk-card-sub">
+                多厂商按需插拔，<strong class="text-ink">既可本地离线转写，也能接入云端最新多模态模型</strong>。
+              </p>
+            </div>
+          </div>
+
+          <ul class="sk-list">
+            <li><strong class="text-ink">模型生态矩阵</strong>：语言模型随 Codex 目录支持 GPT / DeepSeek / Qwen / Kimi / GLM / Grok / 豆包 / 文心 / 混元 / MiniMax；本地语音转写支持 faster-whisper、WhisperKit 与 whisper.cpp。</li>
+            <li><strong class="text-ink">安装边界须知</strong>：仓库包含某份 <code>SKILL.md</code> 不代表本机已自动装齐所有外部服务——视频工作流仍需预先构建 CLI 并填好对应 AI 服务密钥或本地 Whisper。</li>
+            <li><strong class="text-ink">Cookie 与网络提醒</strong>：使用视频下载工具解析 YouTube / Bilibili / X / 抖音 / 小红书等平台时，部分受限或地区限制链接需要配置对应平台 Cookie。</li>
+            <li><strong class="text-ink">最适合谁用</strong>：海外技术教程汉化搬运、自媒体中英双语长短切片分发、以及习惯用 Codex 统一托管本地多媒体生产流水线的个人创作者。</li>
+          </ul>
+
+          <div class="sk-tip">
+            <strong>一句话总结：</strong>OpenCreator 把原本分散在下载器、字幕对齐脚本、配音 API、FFmpeg 渲染器和 AI 对话框里的繁琐工序收口到了同一个本地开源工作台里。
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ============================ 页脚 ============================ -->
+    <footer class="mt-16 border-t border-hair py-8 text-center text-xs text-faint">
+      <div class="mx-auto max-w-5xl px-5">
+        <p>OpenCreator 使用指南 · 整理自开源仓库 <a href="https://github.com/krillinai/OpenCreator" target="_blank" rel="noopener" class="text-dim hover:text-accent underline underline-offset-2">krillinai/OpenCreator</a>（Apache-2.0 许可）</p>
+        <p class="mt-2">李文涛 · 个人网站 · <a href="skill.html" class="text-dim hover:text-accent underline underline-offset-2">返回全部 Skill</a></p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- 首屏骨架：脚本没跑完之前顶住版式（纯静态，脚本一到自动让位） -->
+  <div class="boot" aria-hidden="true">
+    <div class="boot-bar">
+      <span style="width:2rem;height:2rem;border-radius:.5rem;background:rgb(var(--c-dim) / .15)"></span>
+      <span style="width:8rem;height:2rem;border-radius:.75rem;background:rgb(var(--c-dim) / .12)"></span>
+      <span style="width:6rem;height:2rem;border-radius:.75rem;background:rgb(var(--c-dim) / .12)"></span>
+    </div>
+    <div class="boot-row">
+      <div class="boot-main">
+        <div class="boot-block boot-block--sm"></div>
+        <div class="boot-block boot-block--lg"></div>
+        <div class="boot-block"></div>
+        <div class="boot-block boot-block--sm"></div>
+        <div class="boot-block" style="width:70%"></div>
+      </div>
+      <div class="boot-side"><div class="boot-card"></div></div>
+    </div>
+    <p class="boot-tip">网络有点慢，页面还在加载…</p>
+    <div class="boot-fail">
+      <p>页面脚本加载失败，通常是网络中断或浏览器拦截了资源。</p>
+      <p><button type="button" onclick="location.reload()" class="text-accent hover:underline">点击重试</button>
+        · <a href="index.html" class="text-accent hover:underline">返回首页</a></p>
+    </div>
+  </div>
+  <script>
+    // 6 秒还没挂载 → 提示慢；20 秒仍没挂载 → 给重试入口。正常网速不会触发
+    setTimeout(function () {
+      var app = document.getElementById('skill-app');
+      var boot = document.querySelector('.boot');
+      if (app && boot && app.hasAttribute('v-cloak')) boot.classList.add('is-slow');
+    }, 6000);
+    setTimeout(function () {
+      var app = document.getElementById('skill-app');
+      var boot = document.querySelector('.boot');
+      if (app && boot && app.hasAttribute('v-cloak')) boot.classList.add('is-failed');
+    }, 20000);
+  </script>
+
+  <script src="assets/js/weather.js?v=202610051"></script>
+  <script src="vendor/arco-bundle.js?v=20260923"></script>
+  <script src="assets/js/opencreator-doc.js?v=20261206a"></script>
+
+</body>
+</html>
