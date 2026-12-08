@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-07T11:28:04.490Z",
+  "updatedAt": "2026-12-08T00:46:05.123Z",
   "items": [
     {
-      "id": "182794",
-      "title": "【PT开注】NovaHD 12 月 1 日限时开放注册",
-      "summary": "【PT开注】NovaHD 12 月 1 日限时开放注册",
-      "url": "https://t.me/s/nodeseekc/1062842",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-07T11:01:39.000Z"
-    },
-    {
-      "id": "182753",
-      "title": "第二次 WeGame 《战术小队：破晓攻势》传火",
-      "summary": "传火",
-      "url": "https://keylol.com/t1057474-1-1",
+      "id": "185857",
+      "title": "《饥荒联机版》寻宝盛宴第七天",
+      "summary": "活动网址：https://findersfeast.klei.com/ 今天皮肤为制图桌 红圈树桩每个点一下，大概随便点六七个就会出现一个蜘蛛，就能拿到皮肤了，不限定哪个树桩，不用重复点 游戏内效果： 第一天：http…",
+      "url": "https://keylol.com/t1057504-1-1",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "其乐 Keylol",
-      "publishedAt": "2026-12-07T10:47:29.000Z"
+      "publishedAt": "2026-12-07T22:32:30.000Z"
     },
     {
-      "id": "182445",
-      "title": "免费领取英国esim卡",
-      "summary": "速度去领取免费esim卡ps：需要拉10个人速度冲啊，手慢无哦直达链接：linktext",
-      "url": "https://www.nodeseek.com/post-1113058-1",
+      "id": "185777",
+      "title": "每日领京豆：12月8日 京东关注店铺领京豆",
+      "summary": "省钱从领京豆开始！每日领京豆攻略，轻松攒豆，真能省！按此攻略操作，天天坚持领，一个月轻松省下一杯奶茶钱，省钱真的不难～领取时间2026年12月 每日更新（特殊事情冲突除外）领取说明京东店铺关注/签到领京豆地址，每天京豆…",
+      "url": "https://post.smzdm.com/p/a82wl870",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-07T10:07:52.000Z"
+      "source": "什么值得买",
+      "publishedAt": "2026-12-07T22:29:34.000Z"
     },
     {
-      "id": "182451",
-      "title": "分享降智的 5x team GPT号",
-      "summary": "分享降智的 5x team GPT号 asanekovihe30@gmail.com----XPQDuzWXRZz77j1Yj4----5QQIQHAJUHP6PNEVOF6BIFPSJBGDTB5J 10 个帖子 -…",
-      "url": "https://linux.do/t/topic/3317803",
-      "tag": "含兑换码",
+      "id": "185565",
+      "title": "免费DeepSeek-Eco",
+      "summary": "第一次发免费api 周额度还有两天重置，而我已经用不完了，虽然速度慢，但是至少大家都能用上吧大概 注意一下，不仅速度慢，给的并发也低（这也是为啥用不完吧……） 调用url： Chat Completions：` htt…",
+      "url": "https://linux.do/t/topic/3319824",
+      "tag": "直接白嫖",
       "obtain": "free",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-07T10:06:03.000Z"
+      "publishedAt": "2026-12-07T19:04:16.000Z"
     },
     {
-      "id": "182372",
-      "title": "NS独占游戏美区兑换码《Pirates: All Aboard!》，即日起每天按顺序还能再领11个限免游戏",
-      "summary": "该兑换码为NS（美洲）区域兑换码，NS其他区域（日/港/欧）不能兑换，请不要尝试。理论上应该美区任何国家的NS账号都可以兑换，我当时填表时选的国家是阿根廷，以下是含有已打码的兑换码的邮件截图。 成功兑换此游戏（或者已经…",
-      "url": "https://keylol.com/t1057471-1-1",
+      "id": "185432",
+      "title": "有google老号 没开过GCP的快去领奖。 免费试用开通 赠金 $300",
+      "summary": "有老号还没开过GCP试用的 可以去试试 赠金金额不一样 19 个帖子 - 10 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3319748",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-07T09:41:56.000Z"
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-07T18:06:50.000Z"
+    },
+    {
+      "id": "185278",
+      "title": "Muse邀请码分享，各得10亿词元",
+      "summary": "Muse邀请码分享，各得10亿词元",
+      "url": "https://t.me/s/nodeseekc/1063499",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-07T17:21:15.000Z"
     }
   ]
 };
