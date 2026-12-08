@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-08T00:46:05.123Z",
+  "updatedAt": "2026-12-08T11:49:56.395Z",
   "items": [
     {
-      "id": "185857",
-      "title": "《饥荒联机版》寻宝盛宴第七天",
-      "summary": "活动网址：https://findersfeast.klei.com/ 今天皮肤为制图桌 红圈树桩每个点一下，大概随便点六七个就会出现一个蜘蛛，就能拿到皮肤了，不限定哪个树桩，不用重复点 游戏内效果： 第一天：http…",
-      "url": "https://keylol.com/t1057504-1-1",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-07T22:32:30.000Z"
-    },
-    {
-      "id": "185777",
-      "title": "每日领京豆：12月8日 京东关注店铺领京豆",
-      "summary": "省钱从领京豆开始！每日领京豆攻略，轻松攒豆，真能省！按此攻略操作，天天坚持领，一个月轻松省下一杯奶茶钱，省钱真的不难～领取时间2026年12月 每日更新（特殊事情冲突除外）领取说明京东店铺关注/签到领京豆地址，每天京豆…",
-      "url": "https://post.smzdm.com/p/a82wl870",
+      "id": "190275",
+      "title": "大众点评免费CoCo奶茶一杯",
+      "summary": "去大众点评首页搜索“评友节”，点击活动进去大概率会出现一杯奶茶，然后选一个地方写15字以上评价即可。（只支持自提，不支持外卖） 2 个帖子 - 2 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3324359",
       "tag": "有条件领",
       "obtain": "conditional",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-08T11:39:23.000Z"
+    },
+    {
+      "id": "190193",
+      "title": "muse刷30亿token",
+      "summary": "老生常谈了https://t.me/TRAEBOOS_bot?start=Ub9CHjcr",
+      "url": "https://www.nodeseek.com/post-1115444-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-08T11:21:50.000Z"
+    },
+    {
+      "id": "190183",
+      "title": "鸽了六年多之后开始白送大资料片：《丝之歌》DLC「悲恸之海」12月11日上线",
+      "summary": "鸽了六年多之后开始白送大资料片：《丝之歌》DLC「悲恸之海」12月11日上线11月27日晚上，Team Cherry的特别发布会没讲多少废话，但社区直接炸了：《空洞骑士：丝之歌》首个大型免费DLC「悲恸之海」（Sea …",
+      "url": "https://post.smzdm.com/p/aggo4497",
+      "tag": "直接白嫖",
+      "obtain": "free",
       "source": "什么值得买",
-      "publishedAt": "2026-12-07T22:29:34.000Z"
+      "publishedAt": "2026-12-08T11:16:40.000Z"
     },
     {
-      "id": "185565",
-      "title": "免费DeepSeek-Eco",
-      "summary": "第一次发免费api 周额度还有两天重置，而我已经用不完了，虽然速度慢，但是至少大家都能用上吧大概 注意一下，不仅速度慢，给的并发也低（这也是为啥用不完吧……） 调用url： Chat Completions：` htt…",
-      "url": "https://linux.do/t/topic/3319824",
+      "id": "190018",
+      "title": "阿里云安全12月礼品——保温杯/定制杯垫",
+      "summary": "感兴趣的佬们就去冲吧，都领到了～（而且还帮同事领到了） 附链接： https://yundun.console.aliyun.com/?spm=5176.12818093_47.overview_recent.1.3b…",
+      "url": "https://linux.do/t/topic/3324097",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-08T10:49:55.000Z"
+    },
+    {
+      "id": "189934",
+      "title": "【开发者自荐】TakoDown 小章鱼下载：文件、BT、视频统一下载，支持浏览器接管和 AI 工具",
+      "summary": "软件名称 TakoDown 小章鱼下载 一句简介 把网页文件、BT / 磁力和视频下载放进同一个桌面应用，还能把任务交给 NAS 上的下载工具，或通过 AI 助手添加和管理下载。 应用平台 macOS 12 及以上（A…",
+      "url": "https://meta.appinn.net/t/topic/98056",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-07T19:04:16.000Z"
-    },
-    {
-      "id": "185432",
-      "title": "有google老号 没开过GCP的快去领奖。 免费试用开通 赠金 $300",
-      "summary": "有老号还没开过GCP试用的 可以去试试 赠金金额不一样 19 个帖子 - 10 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3319748",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-07T18:06:50.000Z"
-    },
-    {
-      "id": "185278",
-      "title": "Muse邀请码分享，各得10亿词元",
-      "summary": "Muse邀请码分享，各得10亿词元",
-      "url": "https://t.me/s/nodeseekc/1063499",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-07T17:21:15.000Z"
+      "source": "小众软件",
+      "publishedAt": "2026-12-08T10:32:35.000Z"
     }
   ]
 };
