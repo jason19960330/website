@@ -28,6 +28,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -38,6 +39,38 @@ const API_BASE = process.env.HOT_API_BASE || 'https://aihot.news';
 const UA = 'personal-hot-site-sync/1.0 (+https://github.com/jason19960330/website)';
 
 const DRY = process.argv.includes('--dry-run');
+const SYNC_VERSIONS = process.argv.includes('--sync-versions');
+
+function sha1Short(file) {
+  return crypto.createHash('sha1').update(fs.readFileSync(file)).digest('hex').slice(0, 8);
+}
+
+function bumpScriptVersion(relFile, scriptName, ver) {
+  const p = path.join(ROOT, relFile);
+  if (!fs.existsSync(p)) return false;
+  const src = fs.readFileSync(p, 'utf8');
+  const re = new RegExp(`(${scriptName.replace(/\./g, '\\.')}\\?v=)[^"']+`, 'g');
+  const next = src.replace(re, `$1${ver}`);
+  if (next !== src) {
+    fs.writeFileSync(p, next, 'utf8');
+    return true;
+  }
+  return false;
+}
+
+function syncHtmlVersions() {
+  const touched = [];
+  if (fs.existsSync(OUT_JS)) {
+    const vHot = 'hot-' + sha1Short(OUT_JS);
+    if (bumpScriptVersion('weekly.html', 'hot-data.js', vHot)) touched.push(`weekly.html (${vHot})`);
+    if (bumpScriptVersion('story.html', 'hot-data.js', vHot)) touched.push(`story.html (${vHot})`);
+  }
+  if (fs.existsSync(OUT_STORIES)) {
+    const vStories = 'stories-' + sha1Short(OUT_STORIES);
+    if (bumpScriptVersion('story.html', 'hot-stories.js', vStories)) touched.push(`story.html (${vStories})`);
+  }
+  if (touched.length) console.log('[sync] 已更新缓存版本：' + touched.join(', '));
+}
 
 /** 带 UA 与条件请求头的 GET；失败抛错由上层兜住，保证一个端点挂掉不影响其它端点 */
 async function getJSON(url) {
@@ -222,6 +255,10 @@ async function collect() {
 }
 
 async function main() {
+  if (SYNC_VERSIONS) {
+    syncHtmlVersions();
+    return;
+  }
   const data = await collect();
   const stories = await collectStories(data.topics);
 
@@ -264,6 +301,7 @@ async function main() {
   } else {
     console.warn('[sync] 本次未拉到任何事件详情，保留既有 hot-stories.js');
   }
+  syncHtmlVersions();
 }
 
 main().catch((e) => {

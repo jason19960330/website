@@ -83,7 +83,13 @@ async function renderOne(page) {
 }
 
 async function main() {
-  for (const p of PAGES) await renderOne(p);
+  const onlyArg = process.argv.find((a) => a.startsWith('--only='));
+  const onlyIdx = process.argv.indexOf('--only');
+  const rawList = onlyArg ? onlyArg.slice(7) : (onlyIdx > -1 ? process.argv[onlyIdx + 1] : '');
+  const filter = rawList ? new Set(rawList.split(',').map((s) => s.trim()).filter(Boolean)) : null;
+  const targets = filter ? PAGES.filter((p) => filter.has(p.file)) : PAGES;
+  if (!targets.length) throw new Error('--only 未匹配到任何已登记页面');
+  for (const p of targets) await renderOne(p);
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });

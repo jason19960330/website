@@ -18,8 +18,10 @@
 """
 
 import argparse
+import hashlib
 import json
 import os
+import re
 import ssl
 import subprocess
 import time
@@ -113,10 +115,33 @@ def write_js(payload):
     return len(js.encode('utf-8'))
 
 
+def sync_html_versions():
+    if not os.path.exists(OUT):
+        return
+    with open(OUT, 'rb') as f:
+        ver = 'news-' + hashlib.sha1(f.read()).hexdigest()[:8]
+    for name in ('index.html', 'hotnews.html'):
+        p = os.path.join(ROOT, name)
+        if not os.path.exists(p):
+            continue
+        with open(p, 'r', encoding='utf-8') as f:
+            src = f.read()
+        nxt = re.sub(r'(hotnews\.js\?v=)[^"\']+', r'\g<1>' + ver, src)
+        if nxt != src:
+            with open(p, 'w', encoding='utf-8') as f:
+                f.write(nxt)
+            print('  ↻ 更新缓存版本：%s -> %s' % (name, ver))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--limit', type=int, default=20, help='每个源最多保留多少条')
+    ap.add_argument('--sync-versions', action='store_true', help='仅依据现有 hotnews.js 刷新页面缓存版本')
     args = ap.parse_args()
+
+    if args.sync_versions:
+        sync_html_versions()
+        return
 
     sources = []
     for sid, name, home in SOURCES:
@@ -137,6 +162,7 @@ def main():
         'sources': sources,
     })
     print('\n写入 %s（%.1f KB）' % (os.path.relpath(OUT, ROOT), size / 1024))
+    sync_html_versions()
 
 
 if __name__ == '__main__':
