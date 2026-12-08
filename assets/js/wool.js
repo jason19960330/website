@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-08T11:49:56.395Z",
+  "updatedAt": "2026-12-08T23:29:29.785Z",
   "items": [
     {
-      "id": "190275",
-      "title": "大众点评免费CoCo奶茶一杯",
-      "summary": "去大众点评首页搜索“评友节”，点击活动进去大概率会出现一杯奶茶，然后选一个地方写15字以上评价即可。（只支持自提，不支持外卖） 2 个帖子 - 2 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3324359",
+      "id": "192903",
+      "title": "muse白号一个",
+      "summary": "邮箱： m58419dy8ydju@xingxuan.si 密码： Muse#50!yFn83f 2FA密钥： IQ75EWKAYOW34GTB 2FA取码网址： 2FA 动态验证码在线生成器 · 星选官方工具 (xi…",
+      "url": "https://linux.do/t/topic/3326253",
+      "tag": "含兑换码",
+      "obtain": "conditional",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-08T23:14:31.000Z"
+    },
+    {
+      "id": "192898",
+      "title": "Bero-今天圣诞活动是每在我们这里注册满一年，您即可获得一天免费使用您选择的服务的机会，至少一年。",
+      "summary": "Bero-今天圣诞活动是每在我们这里注册满一年，您即可获得一天免费使用您选择的服务的机会，至少一年。",
+      "url": "https://t.me/s/nodeseekc/1065695",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-08T23:06:20.000Z"
+    },
+    {
+      "id": "192885",
+      "title": "兄弟们快来抢注 Dot自己的Ai邮箱",
+      "summary": "兄弟们快来抢注！ Dotmail.com Open Ai旗下的Dot也有邮箱啦！快步追赶Meta的Muse 给它发一封任务邮件、转发一条消息，或在邮件讨论串中把它抄送上，你的 dot 就能完成工作，并用自己的邮箱回复。…",
+      "url": "https://linux.do/t/topic/3326237",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-08T11:39:23.000Z"
+      "publishedAt": "2026-12-08T22:56:39.000Z"
     },
     {
-      "id": "190193",
-      "title": "muse刷30亿token",
-      "summary": "老生常谈了https://t.me/TRAEBOOS_bot?start=Ub9CHjcr",
-      "url": "https://www.nodeseek.com/post-1115444-1",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-08T11:21:50.000Z"
-    },
-    {
-      "id": "190183",
-      "title": "鸽了六年多之后开始白送大资料片：《丝之歌》DLC「悲恸之海」12月11日上线",
-      "summary": "鸽了六年多之后开始白送大资料片：《丝之歌》DLC「悲恸之海」12月11日上线11月27日晚上，Team Cherry的特别发布会没讲多少废话，但社区直接炸了：《空洞骑士：丝之歌》首个大型免费DLC「悲恸之海」（Sea …",
-      "url": "https://post.smzdm.com/p/aggo4497",
-      "tag": "直接白嫖",
-      "obtain": "free",
+      "id": "192808",
+      "title": "每日领京豆：12月9日 京东关注店铺领京豆",
+      "summary": "省钱从领京豆开始！每日领京豆攻略，轻松攒豆，真能省！按此攻略操作，天天坚持领，一个月轻松省下一杯奶茶钱，省钱真的不难～领取时间2026年12月 每日更新（特殊事情冲突除外）领取说明京东店铺关注/签到领京豆地址，每天京豆…",
+      "url": "https://post.smzdm.com/p/avgvwg84",
+      "tag": "有条件领",
+      "obtain": "conditional",
       "source": "什么值得买",
-      "publishedAt": "2026-12-08T11:16:40.000Z"
+      "publishedAt": "2026-12-08T22:27:12.000Z"
     },
     {
-      "id": "190018",
-      "title": "阿里云安全12月礼品——保温杯/定制杯垫",
-      "summary": "感兴趣的佬们就去冲吧，都领到了～（而且还帮同事领到了） 附链接： https://yundun.console.aliyun.com/?spm=5176.12818093_47.overview_recent.1.3b…",
-      "url": "https://linux.do/t/topic/3324097",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-08T10:49:55.000Z"
-    },
-    {
-      "id": "189934",
-      "title": "【开发者自荐】TakoDown 小章鱼下载：文件、BT、视频统一下载，支持浏览器接管和 AI 工具",
-      "summary": "软件名称 TakoDown 小章鱼下载 一句简介 把网页文件、BT / 磁力和视频下载放进同一个桌面应用，还能把任务交给 NAS 上的下载工具，或通过 AI 助手添加和管理下载。 应用平台 macOS 12 及以上（A…",
-      "url": "https://meta.appinn.net/t/topic/98056",
-      "tag": "直接白嫖",
+      "id": "192586",
+      "title": "【givee.club】KICKSLAUGHT: Football Idle（2000份",
+      "summary": "",
+      "url": "https://keylol.com/t1057602-1-1",
+      "tag": "含兑换码",
       "obtain": "free",
-      "source": "小众软件",
-      "publishedAt": "2026-12-08T10:32:35.000Z"
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-08T19:08:50.000Z"
     }
   ]
 };
