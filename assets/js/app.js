@@ -507,9 +507,9 @@
         contact:  '邮箱 · 电话 · 社交链接'
       };
 
-      // 同类结果之间的排序倾向：板块 / 页面 > 经历 > 项目 > 技能 / 教育 / 关于
+      // 同类结果之间的排序倾向：板块 / 页面 > 经历 > 生活 / 工具 > 项目 > 技能 / 教育 / 关于
       // （分值之外的加权，避免「技能」这类词被大量技能条目压过导航入口）
-      var GROUP_WEIGHT = { '本站': 6, '页面': 6, '经历': 3, '项目': 1, '技能': 1, '教育': 1, '关于': 1 };
+      var GROUP_WEIGHT = { '本站': 6, '页面': 6, '经历': 3, '生活': 2, '工具': 2, '项目': 1, '技能': 1, '教育': 1, '关于': 1 };
 
       var searchDocs = (function () {
         var list = [];
@@ -529,15 +529,21 @@
         add({ kind: 'page', group: '页面', badge: '页面', title: '工作经历（五段式案例）',
               desc: '两段经历、三个项目、技能矩阵与教育背景；项目按「为什么做—重新定义问题—怎么落地—真实数据—复盘」展开',
               kw: '工作经历 项目 案例 技能 教育 work 晖致医药 资产台账', href: 'work.html' });
-        add({ kind: 'page', group: '页面', badge: '页面', title: '自建行业热点站',
-              desc: '自己找热点、自己写日报的网站框架：六步链路、六种信源、聚簇与热度算法',
-              kw: '热点站 日报 聚簇 热度 信源 ai hot 框架 self-hosted 精选 mcp', href: 'weekly.html' });
+        add({ kind: 'page', group: '页面', badge: '页面', title: 'AI 行业热点速览',
+              desc: '每日热点榜、精选条目与 AI 日报 · 每 3 小时自动同步',
+              kw: 'ai 速览 行业热点 日报 热点榜 weekly', href: 'weekly.html' });
         add({ kind: 'page', group: '页面', badge: '页面', title: '今日科技热点',
               desc: 'IT 之家 · Hacker News · 少数派 三个源的实时热榜，每日同步',
               kw: 'hot news 热点 热榜 ithome hackernews sspai it之家 hacker news 少数派', href: 'hotnews.html' });
-        add({ kind: 'page', group: '页面', badge: '页面', title: 'Lieflat Charts 使用指南',
-              desc: '数据图表 Skill 用法：文章配图、视频动态画面、完整数据报告的指令写法',
-              kw: 'skill 技能 lieflat charts 图表 可视化 数据可视化 报告 配图 agent', href: 'skill.html' });
+        add({ kind: 'page', group: '页面', badge: '页面', title: 'Skill 工具指南库（共 ' + skillTotal + ' 篇）',
+              desc: '收录 ' + skillTotal + ' 篇开源 Agent Skill、AI 创作工作台与前端工具实战指南',
+              kw: 'skill 技能 工具 指南 agent mcp opencreator lieflat charts', href: 'skill.html' });
+        add({ kind: 'page', group: '页面', badge: '页面', title: 'AIHOT 开源框架使用指南',
+              desc: '自己找热点、自己写日报的网站框架：六步链路、六种信源、聚簇与热度算法',
+              kw: 'aihot 自建 热点站 日报 聚簇 热度 信源 self-hosted 精选 mcp', href: 'aihot.html' });
+        add({ kind: 'page', group: '页面', badge: '页面', title: '更早的日常（生活归档）',
+              desc: '生活年表里更早的日常分享与站点记录归档',
+              kw: '归档 日常 生活 archive 更早', href: 'archive.html' });
 
         // 3) 内容条目：命中后跳到所属板块
         CONFIG.timeline.forEach(function (t) {
@@ -570,7 +576,49 @@
           add({ kind: 'site', group: '教育', badge: '证书荣誉', title: h, desc: '证书与荣誉', href: 'work.html#education' });
         });
 
+        // 4) 全部 Skill 指南（读 skill-cards.js，新增 Skill 后自动进搜索池）
+        ALL_SKILLS.forEach(function (s) {
+          add({
+            kind: 'site',
+            group: '工具',
+            badge: 'Skill 指南',
+            title: s.title || (s.name + ' 使用指南'),
+            desc: s.blurb || '',
+            kw: 'skill 技能 工具 指南 ' + (s.id || '') + ' ' + (s.name || '') + ' ' + (s.kicker || ''),
+            href: s.doc
+          });
+        });
 
+        // 5) 生活年表与归档（跳过虚线占位，直接可搜索并跳往文章或年表）
+        if (CONFIG.life && Array.isArray(CONFIG.life.entries)) {
+          CONFIG.life.entries.forEach(function (e) {
+            if (e.placeholder) return;
+            add({
+              kind: 'site',
+              group: '生活',
+              badge: e.year || '这几年',
+              title: e.title,
+              desc: e.desc || '',
+              kw: '这几年 生活 年表 文章 ' + (e.year || '') + ' ' + (e.tag || '') + ' ' + (e.caption || ''),
+              href: e.url || null,
+              section: e.url ? null : 'life'
+            });
+          });
+        }
+        if (CONFIG.archive && Array.isArray(CONFIG.archive.entries)) {
+          CONFIG.archive.entries.forEach(function (e) {
+            if (e.placeholder) return;
+            add({
+              kind: 'site',
+              group: '生活',
+              badge: '归档 · ' + (e.year || ''),
+              title: e.title,
+              desc: e.desc || '',
+              kw: '归档 更早的日常 生活 ' + (e.year || '') + ' ' + (e.tag || ''),
+              href: e.url || 'archive.html'
+            });
+          });
+        }
 
         return list;
       })();
@@ -653,7 +701,7 @@
           if (it.doc.kind === 'weekly') {
             weeklyTotal++;
             if (weekly.length < 8) weekly.push(decorate(it));
-          } else if (site.length < 8) {
+          } else if (site.length < 10) {
             site.push(decorate(it));
           }
         });

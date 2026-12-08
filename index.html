@@ -220,7 +220,7 @@
                               @mouseenter="activeIndex = searchState.flat.indexOf(r)"
                               class="search-item" :class="activeOf(r) ? 'is-active' : ''">
                         <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-md bg-accent/10 text-accent">
-                          <svg class="h-3.5 w-3.5"><use href="#i-target"></use></svg>
+                          <svg class="h-3.5 w-3.5"><use :href="r.doc.href ? '#i-doc' : '#i-target'"></use></svg>
                         </span>
                         <span class="min-w-0 flex-1">
                           <span class="block truncate text-sm text-ink" v-html="r.titleHtml"></span>
@@ -240,7 +240,7 @@
 
                 <div class="hidden items-center justify-between border-t border-hair px-3 py-2 text-[11px] text-faint lg:flex">
                   <span>↑↓ 选择 · Enter 打开 · Esc 关闭</span>
-                  <span class="font-mono">/ 唤起搜索</span>
+                  <span class="font-mono">/ 或 ⌘K 唤起</span>
                 </div>
               </div>
             </transition>
@@ -671,7 +671,7 @@
   <!-- 羊毛速递数据：不带版本号，页面用时间戳重载以绕开 CDN 缓存 -->
   <script src="assets/js/wool.js"></script>
   <script src="assets/js/hotnews.js?v=news-6e99c9d5"></script>
-  <script src="assets/js/app.js?v=20261206a"></script>
+  <script src="assets/js/app.js?v=20261208a"></script>
 
   <!-- 首屏骨架：脚本没跑完之前顶住版式（纯静态，脚本一到自动让位） -->
   <div class="boot" aria-hidden="true">
