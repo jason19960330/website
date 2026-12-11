@@ -404,6 +404,37 @@ check('sitemap.xml 结构完整且 URL 不重复', () => {
   return `${locs.length} 个 URL，无重复`;
 });
 
+check('工程基础与 SEO：.nojekyll / favicon.ico / feed.xml / 全站结构化数据', () => {
+  assert(fs.existsSync(path.join(root, '.nojekyll')), '缺少 .nojekyll');
+  assert(fs.existsSync(path.join(root, 'favicon.ico')), '缺少根目录 favicon.ico');
+  execFileSync(process.execPath, [path.join(root, 'tools/generate-feed.mjs'), '--check'], {
+    cwd: root, stdio: 'pipe'
+  });
+  const feed = fs.readFileSync(path.join(root, 'feed.xml'), 'utf8');
+  assert(feed.includes('<rss version="2.0"') && feed.trim().endsWith('</rss>'), 'feed.xml 不是有效的 RSS 2.0');
+  const guids = [...feed.matchAll(/<guid[^>]*>([^<]+)<\/guid>/g)].map((m) => m[1]);
+  assert(guids.length > 0 && new Set(guids).size === guids.length, 'feed.xml 里有重复或缺失 guid');
+  for (const c of cards) assert(feed.includes(`/${c.doc}</link>`), `feed.xml 缺少 ${c.doc}`);
+
+  const htmlFiles = [
+    ...fs.readdirSync(root).filter((f) => f.endsWith('.html')),
+    ...fs.readdirSync(path.join(root, 'posts')).filter((f) => f.endsWith('.html')).map((f) => 'posts/' + f)
+  ];
+  for (const f of htmlFiles) {
+    const s = fs.readFileSync(path.join(root, f), 'utf8');
+    assert(/rel="icon"/i.test(s) && /favicon\.ico/i.test(s), `${f} 缺少 icon 或 favicon.ico 回退`);
+    assert(/name="description"\s+content="[^"]+"/i.test(s), `${f} 缺少 meta description`);
+    if (f === '404.html') continue;
+    assert(/property="og:title"\s+content="[^"]+"/i.test(s), `${f} 缺少 og:title`);
+    assert(/rel="alternate"\s+type="application\/rss\+xml"/i.test(s), `${f} 缺少 RSS alternate 声明`);
+    if (f === 'story.html') continue;
+    const ldMatch = s.match(/<script type="application\/ld\+json">\s*([\s\S]*?)\s*<\/script>/i);
+    assert(ldMatch, `${f} 缺少 JSON-LD 结构化数据`);
+    JSON.parse(ldMatch[1]);
+  }
+  return `.nojekyll / favicon.ico / RSS(${guids.length} 条) / ${htmlFiles.length} 页 SEO 与 JSON-LD 全部就绪`;
+});
+
 /* ================================================================== 汇总 */
 let failed = 0;
 for (const r of results) {

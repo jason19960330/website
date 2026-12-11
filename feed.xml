@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>李文涛 · 这几年</title>
+    <link>https://jason19960330.github.io/website/</link>
+    <description>李文涛的个人主页：生活年表、日常分享文章与开源工具指南。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://jason19960330.github.io/website/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2015 · 故事的开始，属于我的那个高三</title>
+      <link>https://jason19960330.github.io/website/posts/2015-gaosan.html</link>
+      <guid isPermaLink="true">https://jason19960330.github.io/website/posts/2015-gaosan.html</guid>
+      <category>生活年表 · 生活</category>
+      <description>很多人的高三，是黑板角落的高考倒计时、粉笔灰落下的试卷、同桌悄悄碰你胳膊提醒别走神。而属于我的 2015 高三，是一段特殊的记忆——题海战术里，有自嘲、有遗憾，也有独属于我们这一代人、无法复刻的十八岁。</description>
+    </item>
+    <item>
+      <title>2026 · 开始把读过的东西写下来</title>
+      <link>https://jason19960330.github.io/website/index.html#life</link>
+      <guid isPermaLink="false">life:cd0fb050</guid>
+      <category>生活年表 · 站点记录</category>
+      <description>站点接上科技爱好者周刊、行业热点与邮件早报的自动同步，每天留下一份可回看的记录。</description>
+    </item>
+    <item>
+      <title>2026 · 给自己做了一整个工具箱</title>
+      <link>https://jason19960330.github.io/website/index.html#life</link>
+      <guid isPermaLink="false">life:41c36fa3</guid>
+      <category>生活年表 · 站点记录</category>
+      <description>陆续整理并写下多个开源仓库的完整指南，从图表、网页克隆到 Agent 自动化与桌面操作。</description>
+    </item>
+    <item>
+      <title>2026 · 把手工维护改成一次录入</title>
+      <link>https://jason19960330.github.io/website/archive.html</link>
+      <guid isPermaLink="false">life:52f4abc8</guid>
+      <category>生活年表 · 站点记录</category>
+      <description>给工具卡片做了配置化生成与全站校验，加一张卡不再需要改五处手工。</description>
+    </item>
+    <item>
+      <title>OpenCreator 使用指南</title>
+      <link>https://jason19960330.github.io/website/opencreator-doc.html</link>
+      <guid isPermaLink="true">https://jason19960330.github.io/website/opencreator-doc.html</guid>
+      <category>工具指南 · AI 创作工作台 · 使用指南</category>
+      <description>视频翻译、配音剪辑与 Codex 原生创作 Agent —— 原 KrillinAI 全面升级为 开源本地 AI 创作工作台：直接以 Codex CLI 为执行内核， 将 10 项可视化创作工具（120+ 语言视频翻译配音、10 平台视频下载、文生图/视频、图文脚本与火柴人动画）与 7 个视频工作流 Skills 收进同一空间； 对话与可视化工作台共享状态机、支持版本回溯，数据默认留在本机。指南整理自其公开仓库。</description>
+    </item>
+    <item>
+      <title>Animation Handbook 使用指南</title>
+      <link>https://jason19960330.github.io/website/animation-handbook-doc.html</link>
+      <guid isPermaLink="true">https://jason19960330.github.io/website/animation-handbook-doc.html</guid>
+      <category>工具指南 · Web 动效 · 使用指南</category>
+      <description>176 种纯原生 Web 动效手册与 AI 提示词库 —— 一套收录 176 种纯原生 Web 动效技术 的交互视觉指南：在线实时运行预览、自定义配置参数，并自带一键复制的 AI 提示词（Ready-made Prompts）； 基于纯 HTML、CSS 与原生 JavaScript，0 外部依赖、无打包构建步骤，开箱即用； 涵盖滚动视差、微交互（磁吸/微倾斜/光斑）、文字动画、3D 特效、背景环境光及知名网站（Linear / Stripe / Apple）经典动效复现。指南整理自其公开仓库。</description>
+    </item>
+    <item>
+      <title>Oil UI 使用指南</title>
+      <link>https://jason19960330.github.io/website/oil-ui-doc.html</link>
+      <guid isPermaLink="true">https://jason19960330.github.io/website/oil-ui-doc.html</guid>
+      <category>工具指南 · UI/UX 设计 · 使用指南</category>
+      <description>给编程 Agent 用的界面与 UI/UX 设计 Skill —— 一套专为 AI 编程 Agent（Claude Code / Cursor / Windsurf / Codex / Antigravity 等）打造的 界面与 UI/UX 设计 Skill： 默认推荐清晰方向并对照截图打磨，也可并排生成 3 套构图、字体与配色真正拉开差距的方案 在对比页中供你挑选； 内置「反 AI 塑料感」减法清单，拒绝千篇一律的生硬模板；支持老项目无损翻新，沉淀全站共用的 DESIGN.md。指南整理自其公开仓库。</description>
+    </item>
+    <item>
+      <title>Anthropic Agent Skills 使用指南</title>
+      <link>https://jason19960330.github.io/website/anthropics-skills-doc.html</link>
+      <guid isPermaLink="true">https://jason19960330.github.io/website/anthropics-skills-doc.html</guid>
+      <category>工具指南 · 官方规范 · 使用指南</category>
+      <description>官方 Skill 规范与 19 个可复用范例 —— Anthropic 官方的 Agent Skills 标准库：不是「装了就能干某件事」的工具集，而是「Skill 该怎么写」的规范加 19 个可直接用的范例，每个技能一个文件夹、一份 SKILL.md。 必填 frontmatter 只有 name 与 description 两行；正文按需分三层加载，细节拆到 scripts / references / assets，让模型只在需要时读，别一次塞满上下文。 附 skill-creator：把造技能做成带对照评测与迭代的完整工程流程。规范正文已独立到 agentskills.io，这里保留实现与样例。指南整理自其公开仓库。</description>
+    </item>
+    <item>
+      <title>岚叔 HTML 演示模板 使用指南</title>
+      <link>https://jason19960330.github.io/website/lanshu-html-ppt-doc.html</link>
+      <guid isPermaLink="true">https://jason19960330.github.io/website/lanshu-html-ppt-doc.html</guid>
+      <category>工具指南 · HTML 演示 · 使用指南</category>
+      <description>30 套单文件 HTML 演示模板，让 AI 帮你选型改稿 —— 岚叔（Lanshu）开源的 HTML 演示模板库：30 套完整风格 / 338 页示例，每套 10–12 页并带逐页演讲备注，原生 HTML/CSS/JS 单文件交付、字体内嵌，双击即放映，不装依赖也不要 API Key。 前 15 套是经典系列（咨询战略、瑞士网格、暗夜极光…），后 15 套是交互实验（数据变形、生成艺术、活体模型、地铁线路…）；SVG 图表、Canvas 动画、镜头飞行都写在同一个文件里。 更关键的是它把自己做成一个可复用的 Agent Skill：选型目录、创作规则、模板复制、静态校验与安全安装器一起交付，让 AI 助手按内容挑模板、改写正文与讲稿，产出能直接放映的单文件 HTML。指南整理自其公开仓库。</description>
+    </item>
+    <item>
+      <title>RicoUI Blocks 使用指南</title>
+      <link>https://jason19960330.github.io/website/ricoui-blocks-doc.html</link>
+      <guid isPermaLink="true">https://jason19960330.github.io/website/ricoui-blocks-doc.html</guid>
+      <category>工具指南 · 动效组件库 · 使用指南</category>
+      <description>复制源码到项目，专做有记忆点的动效组件 —— 一套专注视觉与交互动画的 React 19 + Tailwind CSS 4 组件库：不做基础控件，只做落地页、作品集与 AI 产品界面里那些有视觉记忆点的组件。 V1.0 收录 15 个组件 / 5 个分类：网点波普 Dither Pop、光学放大镜、ASCII 流动背景、多层幕布 Preloader；用 shadcn Registry 安装或直接复制源码，组件代码直接进你的项目。 不是 npm 依赖，也不锁定 shadcn/ui 或 TanStack Start，任意 React + Tailwind 工程可用；动效组件兼顾键盘操作、aria 与 prefers-reduced-motion。指南整理自其公开仓库。</description>
+    </item>
+    <item>
+      <title>LoopForge 使用指南</title>
+      <link>https://jason19960330.github.io/website/loopforge-doc.html</link>
+      <guid isPermaLink="true">https://jason19960330.github.io/website/loopforge-doc.html</guid>
+      <category>工具指南 · 交付工作台 · 使用指南</category>
+      <description>把 Agent 交付固化成 SOP，关键节点由人把关 —— 腾讯开源的自托管团队工作台：在对话里把需求交给 Main Bot，它会按需开 Docker 沙箱、检出仓库、把任务分派给项目角色，最后提交 PR。 某种做法被验证有效后，就存成由 Agent、脚本和人工关口组成的 SOP，下一个需求按同样方式交付，评审和验收都在流程里。 编排 CodeBuddy、Codex、Claude Code 等 10 种编程 Agent CLI，另有不部署服务端的 Local 版。指南整理自其公开仓库。</description>
+    </item>
+    <item>
+      <title>自媒体工作台 使用指南</title>
+      <link>https://jason19960330.github.io/website/dsh-media-desk-doc.html</link>
+      <guid isPermaLink="true">https://jason19960330.github.io/website/dsh-media-desk-doc.html</guid>
+      <category>工具指南 · 内容创作 · 使用指南</category>
+      <description>一句话记灵感，一键出脚本、封面与分镜 —— DeepSeek Harness 侧栏里的自媒体创作插件：一句话记灵感，一键生成口播脚本、标题、视频封面、 配图和六格分镜，左边聊一句右边就改。稿子拖到日历排期，发布后复盘数据还能提炼成写作规则。 数据全在本机，插件免费不带密钥。指南整理自其公开仓库。</description>
+    </item>
+    <item>
+      <title>Agent Desktop 使用指南</title>
+      <link>https://jason19960330.github.io/website/agent-desktop-doc.html</link>
+      <guid isPermaLink="true">https://jason19960330.github.io/website/agent-desktop-doc.html</guid>
+      <category>工具指南 · 桌面自动化 · 使用指南</category>
+      <description>不截图，读系统无障碍树来操作桌面 —— Vercel Labs 出品的「给 AI Agent 用的桌面操作 CLI」：不截图、不做像素匹配， 直接读 macOS / Windows / Linux 的系统无障碍树，把界面变成带 ref 的 JSON。 Agent 靠 ref 点击输入、再读一次界面验证结果。项目本身不含模型，循环跑在调用的 Agent 里。指南整理自其公开仓库。</description>
+    </item>
+    <item>
+      <title>Agent Autoloop 使用指南</title>
+      <link>https://jason19960330.github.io/website/agent-autoloop-doc.html</link>
+      <guid isPermaLink="true">https://jason19960330.github.io/website/agent-autoloop-doc.html</guid>
+      <category>工具指南 · 自动化中台 · 使用指南</category>
+      <description>让 Agent 在后台自己接活，拿不准才找你 —— 把 Claude Code、Codex 这类「人守着终端用」的 Agent 变成后台自动接活的中台： 定时与 Webhook 触发任务，Agent 干完一轮就退出，只有拿不准时才推卡片找你拍板， 你点一下它接上原会话继续干完。零依赖内核 + 四向插件，不用服务器、不用公网端口。指南整理自其公开仓库。</description>
+    </item>
+    <item>
+      <title>Answer me with HTML 使用指南</title>
+      <link>https://jason19960330.github.io/website/answer-me-with-html-doc.html</link>
+      <guid isPermaLink="true">https://jason19960330.github.io/website/answer-me-with-html-doc.html</guid>
+      <category>工具指南 · Agent Skill · 使用指南</category>
+      <description>让 Agent 用极短稿件生成一页看得懂的网页 —— 一款给 AI 智能体装的 Agent Skill：遇到复杂问题，Agent 不再甩给你一堵文字墙， 而是写一份极短的 Markdown 稿件，由它自带的 CLI 在本地生成一页能看懂的单页 HTML。 模型要写的 token 只有直接手写 HTML 的约 1/8。指南整理自其公开仓库。</description>
+    </item>
+    <item>
+      <title>知了 Cicada 使用指南</title>
+      <link>https://jason19960330.github.io/website/cicada-doc.html</link>
+      <guid isPermaLink="true">https://jason19960330.github.io/website/cicada-doc.html</guid>
+      <category>工具指南 · 实时字幕 · 使用指南</category>
+      <description>实时字幕与同声传译，不往会议里塞机器人 —— 一款跨平台的实时会议/直播字幕、同声传译与 AI 会议纪要应用：直接读系统声音， 不往会里塞机器人，对方无感；Mac 端全程本机识别、声音不出电脑。指南整理自其公开仓库。</description>
+    </item>
+    <item>
+      <title>shadcn-admin 使用指南</title>
+      <link>https://jason19960330.github.io/website/shadcn-admin-doc.html</link>
+      <guid isPermaLink="true">https://jason19960330.github.io/website/shadcn-admin-doc.html</guid>
+      <category>工具指南 · 开源仪表盘 · 使用指南</category>
+      <description>现成的后台面板 UI 合集，仪表盘表单都齐 —— 一套「用 Shadcn 与 Vite 现搭的后台面板 UI 合集」：可复用的仪表盘、表单、表格、图表与设置页， 响应式与无障碍优先，自带浅/深色主题与多套布局变体。指南整理自其公开仓库。</description>
+    </item>
+    <item>
+      <title>dsh-context 使用指南</title>
+      <link>https://jason19960330.github.io/website/dsh-context-doc.html</link>
+      <guid isPermaLink="true">https://jason19960330.github.io/website/dsh-context-doc.html</guid>
+      <category>工具指南 · 开源插件 · 使用指南</category>
+      <description>把 Agent 的上下文可视化，看清它怎么占满 —— 一款给 AI Agent 装的「上下文透视镜」——DeepSeek Harness 插件，把 Agent 此刻携带的上下文（系统提示词、工具定义、历史消息、模型思考、工具结果）可视化，看清它怎么构成、怎么随对话膨胀与压缩、多 Agent 协作时各自占了多大窗口。指南整理自其公开仓库。</description>
+    </item>
+    <item>
+      <title>AI Website Cloner 使用指南</title>
+      <link>https://jason19960330.github.io/website/cloner-doc.html</link>
+      <guid isPermaLink="true">https://jason19960330.github.io/website/cloner-doc.html</guid>
+      <category>工具指南 · 开源模板 · 使用指南</category>
+      <description>一句话把网站复刻成可编辑的前端代码 —— 一套「一句话把任意网站克隆成现代代码」的 AI 智能体模板：预置好 Next.js 16 + shadcn/ui + Tailwind v4 的工程骨架， 把目标网址丢给 Claude Code / Codex 等编码智能体，它会先观察取证、再 1:1 复刻、最后同视口对比修复， 交付可编辑的真实代码而不是截图。指南整理自其公开仓库。</description>
+    </item>
+    <item>
+      <title>AIHOT 开源框架 使用指南</title>
+      <link>https://jason19960330.github.io/website/aihot-doc.html</link>
+      <guid isPermaLink="true">https://jason19960330.github.io/website/aihot-doc.html</guid>
+      <category>工具指南 · 开源框架 · 使用指南</category>
+      <description>自动找热点、每天生成中文日报的开源引擎 —— 一套「自己找热点、自己写日报」的网站开源引擎：每天从一批信源里收资料，用大模型先筛一遍、再独立打两次分， 把不同来源说的同一件事聚成一个事件、按有多少人在说排出热点，每天出一份中文日报。 本站的「AI 速览」页正是用它搭建的。指南整理自其公开仓库。</description>
+    </item>
+    <item>
+      <title>Lieflat Charts 使用指南</title>
+      <link>https://jason19960330.github.io/website/skill-doc.html</link>
+      <guid isPermaLink="true">https://jason19960330.github.io/website/skill-doc.html</guid>
+      <category>工具指南 · Agent Skill</category>
+      <description>Agent 自动挑图型，把数据变成网页 —— 一套给 AI Agent 用的数据可视化 Skill：把数据和场景交给它，它先判断数据结构， 再从 63 张图型 与 12 套报告模板 里挑最合适的实现， 直接产出可发布的 HTML。不需要你提前决定柱状图还是折线图。</description>
+    </item>
+  </channel>
+</rss>

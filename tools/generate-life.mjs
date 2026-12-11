@@ -32,6 +32,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { buildFeedXml } from './generate-feed.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argv = process.argv.slice(2);
@@ -372,6 +373,8 @@ function renderPost(e, post, neighbors) {
 ${ld}
   </script>
   <link rel="icon" href="${esc(favicon)}" type="image/svg+xml">
+  <link rel="alternate icon" href="../favicon.ico?v=20261211">
+  <link rel="alternate" type="application/rss+xml" title="李文涛 · 这几年 RSS" href="${esc(SITE)}feed.xml">
   <script>
     (function () {
       try {
@@ -531,11 +534,13 @@ if (!/data\.js\?v=[^"']+/.test(nextArc)) throw new Error('archive.html 找不到
 nextArc = nextArc.replace(/data\.js\?v=[^"']+/, `data.js?v=${version}`);
 
 const summary = `首页 ${homeEntries.length} 条（${homeReal.length} 真实 / ${slots.length} 占位），归档 ${archived.length} 条，文章 ${postPages.length} 篇，版本 ${version}`;
+const feedXml = buildFeedXml(root, { lifeMdPath: MD });
 const artifacts = [
   ['assets/js/data.js', nextData],
   ['index.html', nextIdx],
   ['archive.html', nextArc],
-  ['sitemap.xml', nextSitemap]
+  ['sitemap.xml', nextSitemap],
+  ['feed.xml', feedXml]
 ];
 
 if (CHECK) {
@@ -574,5 +579,5 @@ if (OUT) {
   fs.mkdirSync(POSTS_OUT, { recursive: true });
   for (const [name, content] of artifacts) fs.writeFileSync(path.join(root, name), content);
   for (const p of postPages) fs.writeFileSync(path.join(POSTS_OUT, p.slug + '.html'), p.html);
-  console.log(`[life] 已同步 data.js / index.html / archive.html / sitemap.xml / posts/*.html · ${summary}`);
+  console.log(`[life] 已同步 data.js / index.html / archive.html / sitemap.xml / feed.xml / posts/*.html · ${summary}`);
 }

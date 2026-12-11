@@ -31,6 +31,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { buildFeedXml } from './generate-feed.mjs';
 
 const args = process.argv.slice(2);
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -40,6 +41,7 @@ const SKILL = path.join(root, 'skill.html');
 const SITEMAP = path.join(root, 'sitemap.xml');
 const CARDS_JS = path.join(root, 'assets/js/skill-cards.js');
 const INDEX = path.join(root, 'index.html');
+const FEED = path.join(root, 'feed.xml');
 
 /* skill.html 里两处卡片区的结构锚点（勿随意改动） */
 const SNAP_START = '<!-- seo-snapshot:start -->';
@@ -275,7 +277,8 @@ function main() {
     { file: SKILL, content: buildSkillHtml(fs.readFileSync(SKILL, 'utf8'), cfg) },
     { file: SITEMAP, content: buildSitemap(fs.readFileSync(SITEMAP, 'utf8'), cfg) },
     { file: CARDS_JS, content: cards.content },
-    { file: INDEX, content: buildIndex(fs.readFileSync(INDEX, 'utf8'), cards.version) }
+    { file: INDEX, content: buildIndex(fs.readFileSync(INDEX, 'utf8'), cards.version) },
+    { file: FEED, content: buildFeedXml(root, { skillsJsonPath: CONFIG }) }
   ];
 
   console.log(`[generate] content/skills.json  ${cfg.cards.length} 张卡`);
