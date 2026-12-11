@@ -39,13 +39,15 @@
     }
     return a;
   }
-  function pickRandomSkills() {
+  function pickRandomSkills(avoidSig) {
     if (!ALL_SKILLS.length) return [];
     var key = 'site.skillSpin';
-    var last = null;
-    try { last = window.sessionStorage.getItem(key); } catch (e) { /* 隐私模式忽略 */ }
+    var last = avoidSig || null;
+    if (!last) {
+      try { last = window.sessionStorage.getItem(key); } catch (e) { /* 隐私模式忽略 */ }
+    }
     var picked = [], sig = '';
-    for (var n = 0; n < 4; n++) {
+    for (var n = 0; n < 6; n++) {
       picked = shuffleSkills(ALL_SKILLS).slice(0, 4);
       sig = picked.map(function (s) { return s.id; }).join(',');
       if (sig !== last) break;
@@ -54,6 +56,14 @@
     return picked;
   }
   var RANDOM_SKILLS = pickRandomSkills();
+  var randomSkills = ref(RANDOM_SKILLS);
+  function rerollSkills() {
+    var curSig = randomSkills.value.map(function (s) { return s.id; }).join(',');
+    randomSkills.value = pickRandomSkills(curSig);
+  }
+  function skillKicker(k) {
+    return String(k || '').replace(/\s*·\s*使用指南\s*$/, '').trim() || 'Skill';
+  }
 
   /* 首页「羊毛速递」小工具：数据由同步脚本写进 window.WOOL_DATA，
      页面每 30 分钟重新挂一次带时间戳的 <script>，绕开 CDN 缓存。 */
@@ -986,13 +996,40 @@
         return groups;
       });
 
+      var heatStats = computed(function () {
+        var list = heatDays.value;
+        var activeDays = 0;
+        var peakCount = 0;
+        var peakDate = '';
+        var g = CONFIG.growth || {};
+        var counts = Array.isArray(g.counts) ? g.counts : [];
+        for (var i = 0; i < list.length; i++) {
+          var c = typeof counts[i] === 'number' ? counts[i] : list[i].level;
+          if (c > 0) activeDays++;
+          if (c > peakCount) {
+            peakCount = c;
+            peakDate = list[i].date;
+          }
+        }
+        var total = Number(g.totalCommits) || 0;
+        var human = Number(g.humanCommits) || 0;
+        var humanPct = total > 0 ? Math.round((human / total) * 100) : 0;
+        return {
+          totalDays: list.length,
+          activeDays: activeDays,
+          peakCount: peakCount,
+          peakDate: peakDate || '—',
+          humanPct: humanPct
+        };
+      });
+
       return {
         meta: meta, nav: CONFIG.nav, social: CONFIG.social,
         life: CONFIG.life, growth: CONFIG.growth, photos: CONFIG.photos,
-        heatDays: heatDays, heatMonths: heatMonths, hoveredHeatDay: hoveredHeatDay,
+        heatDays: heatDays, heatMonths: heatMonths, hoveredHeatDay: hoveredHeatDay, heatStats: heatStats,
         photoIndex: photoIndex, openPhoto: openPhoto, closePhoto: closePhoto, photoStep: photoStep,
         stats: CONFIG.stats, skillGroups: CONFIG.skillGroups, toolStack: CONFIG.toolStack,
-        randomSkills: RANDOM_SKILLS, skillTotal: skillTotal,
+        randomSkills: randomSkills, skillTotal: skillTotal, rerollSkills: rerollSkills, skillKicker: skillKicker,
         /* 羊毛速递 */
         woolItems: woolItems, woolUpdatedLabel: woolUpdatedLabel, woolLoading: woolLoading,
         refreshWool: refreshWool, woolIndex: woolIndex, woolTime: woolTime,

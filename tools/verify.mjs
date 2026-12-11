@@ -343,7 +343,11 @@ check('首页随机技能四格：技能池 / 模板 / 随机逻辑齐全且不�
   assert(/skillTotal:\s*skillTotal/.test(app), 'app.js 未把 skillTotal 暴露给模板');
   assert(!/\d+\s*(篇|个)\s*(开源工具指南|开源仓库)/.test(idx),
     '首页仍有写死的「N 篇/个开源工具指南/仓库」，会随加卡过时');
-  assert(/randomSkills:\s*RANDOM_SKILLS/.test(app), 'app.js 未把随机结果暴露给模板');
+  assert(/randomSkills:\s*(RANDOM_SKILLS|randomSkills)/.test(app), 'app.js 未把随机结果暴露给模板');
+  assert(/rerollSkills:\s*rerollSkills/.test(app) && /@click="rerollSkills"/.test(idx),
+    '首页随机四格缺少「换一组」交互');
+  assert(/heatStats/.test(app) && /heat-layout/.test(idx),
+    '热力图卡片缺少左右分栏与统计概览');
   assert(/Math\.random/.test(app) && /sessionStorage/.test(app), 'app.js 缺少随机抽取 / 避开上次组合逻辑');
   const resume = fs.readFileSync(path.join(root, 'resume.html'), 'utf8');
   assert(/v-for="stat in stats"/.test(resume), '简历页核心数据条应保持不变');
