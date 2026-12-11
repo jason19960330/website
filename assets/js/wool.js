@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-10T11:33:13.994Z",
+  "updatedAt": "2026-12-11T04:44:49.015Z",
   "items": [
     {
-      "id": "203514",
-      "title": "喜大普奔，港區Muse終於開放",
-      "summary": "一起薅meta羊毛快來試試專屬個人AI助理Muse！只要在加入後的48小時內至「設定」中兌換我的邀請碼，我們雙方都能各自獲得10億枚Muse代幣。代碼：MUBXVRhttps://muse.ai/join",
-      "url": "https://www.nodeseek.com/post-1119961-1",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-10T10:15:44.000Z"
+      "id": "208026",
+      "title": "EPIC美区领取黑帆",
+      "summary": "EPIC美区领取黑帆",
+      "url": "https://t.me/s/nodeseekc/1070414",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-11T03:37:17.000Z"
     },
     {
-      "id": "203276",
-      "title": "实测：Muse 现在很好注册了，无需任何认证，香港节点 1 分钟成功",
-      "summary": "号外！号外！没有 Muse 的注意了哈，现在特别好注册！ 无需任何认证，直接用香港节点注册！ 刚刚实测成功，1 分钟注册。 1、直接打开代理网页，地区选择 Hong Kong 填写 https://muse.ai 官网…",
-      "url": "https://linux.do/t/topic/3337191",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-10T09:39:19.000Z"
-    },
-    {
-      "id": "203165",
-      "title": "最新可用muse助力机器人",
-      "summary": "这个muse助力Bot复活了但是现在麻烦了加了cf人机验证而且限制至多每个账号30次助力估计是扛不住这么多免费助力Muse助力免费额度：合计18次=180亿Token·走邀请奖励3次（30亿）·每天签到1次（10亿），…",
-      "url": "https://www.nodeseek.com/post-1119840-1",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-10T09:21:34.000Z"
-    },
-    {
-      "id": "203184",
-      "title": "Muse注册等待解决方案",
-      "summary": "HK节点注册，然后它上面会显示等待加入点击返回切换JP节点，刷新登录就会跳转，直接成功。成功后，如果可以的话，兑换码GCFWS7",
-      "url": "https://www.nodeloc.com/t/121603",
-      "tag": "含兑换码",
-      "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-10T09:13:37.000Z"
-    },
-    {
-      "id": "202898",
-      "title": "muse 10亿token邀请码来咯！",
-      "summary": "今天刚注册的muse，现在还送token的，如果有需要的同学自取哦~48小时有效期 1 个帖子 - 1 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3336743",
+      "id": "207998",
+      "title": "MengMa公益生图站，重新释放50000张图。",
+      "summary": "宣 （点击了解更多详细信息） 旨： • 官网： https://mengmaai.pro •兑换码： 分批次追加。第二批已发。 •邀请码： 分批次追加。第一批已发。 有部分佬友注册后从未使用过，这里先释放了您的额度，给…",
+      "url": "https://linux.do/t/topic/3341342",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-10T08:46:52.000Z"
+      "publishedAt": "2026-12-11T03:35:38.000Z"
+    },
+    {
+      "id": "207635",
+      "title": "StepThesis 阶跃科研助力计划",
+      "summary": "platform.stepfun.com StepThesis 阶跃科研助力计划 · 为科研人员提供专属模型 阶跃科研助力计划（StepThesis）是阶跃星辰面向科研人员发起的专属模型计划，面向高校、科研院所及企业研…",
+      "url": "https://linux.do/t/topic/3340841",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-11T02:46:40.000Z"
+    },
+    {
+      "id": "207649",
+      "title": "epic圣诞开启 每日白嫖一款游戏",
+      "summary": "epic圣诞开启 每日白嫖一款游戏",
+      "url": "https://t.me/s/nodeseekc/1070264",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-11T02:44:08.000Z"
+    },
+    {
+      "id": "207505",
+      "title": "MUSE免费用户也可以领@muse.ai的邮箱了",
+      "summary": "刚才muse突然给我发消息，告诉我邮件开好了。 25 个帖子 - 20 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3340590",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-11T02:21:18.000Z"
     }
   ]
 };
