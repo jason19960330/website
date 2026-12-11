@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-11T04:44:49.015Z",
+  "updatedAt": "2026-12-11T21:54:18.612Z",
   "items": [
     {
-      "id": "208026",
-      "title": "EPIC美区领取黑帆",
-      "summary": "EPIC美区领取黑帆",
-      "url": "https://t.me/s/nodeseekc/1070414",
+      "id": "212747",
+      "title": "【AI汉化】像素海盗 Pixel Piracy 简体中文全量补丁 v1.2.33",
+      "summary": "基于当前 Steam 版（build 12894221 / 游戏内版本 1.2.33）从零翻译的简体中文补丁，1917 条词条 100% 覆盖。走的是游戏原生语言文件机制——只新增一个 Chinese.xml，不改 e…",
+      "url": "https://keylol.com/t1057923-1-1",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-11T03:37:17.000Z"
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-11T17:49:50.000Z"
     },
     {
-      "id": "207998",
-      "title": "MengMa公益生图站，重新释放50000张图。",
-      "summary": "宣 （点击了解更多详细信息） 旨： • 官网： https://mengmaai.pro •兑换码： 分批次追加。第二批已发。 •邀请码： 分批次追加。第一批已发。 有部分佬友注册后从未使用过，这里先释放了您的额度，给…",
-      "url": "https://linux.do/t/topic/3341342",
+      "id": "212697",
+      "title": "Epic Games免费领取Discord Nitro（1个月）",
+      "summary": "获取Discord https://store.epicgames.com/p/discord 获取Discord Nitro https://store.epicgames.com/p/discord--discor…",
+      "url": "https://linux.do/t/topic/3345887",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-11T03:35:38.000Z"
+      "publishedAt": "2026-12-11T17:45:37.000Z"
     },
     {
-      "id": "207635",
-      "title": "StepThesis 阶跃科研助力计划",
-      "summary": "platform.stepfun.com StepThesis 阶跃科研助力计划 · 为科研人员提供专属模型 阶跃科研助力计划（StepThesis）是阶跃星辰面向科研人员发起的专属模型计划，面向高校、科研院所及企业研…",
-      "url": "https://linux.do/t/topic/3340841",
+      "id": "212418",
+      "title": "tokenplus到明早8点有免费step5可以用",
+      "summary": "tokenplus，直接创建key用就可以。可惜看见晚了点。今早8点就开始得，速度还行。 1 个帖子 - 1 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3345738",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-11T16:31:43.000Z"
+    },
+    {
+      "id": "212456",
+      "title": "**RunComputer 免费DeepSeek V4.1 Flash，无需绑卡**",
+      "summary": "RunComputer 免费DeepSeek V4.1 Flash，无需绑卡 免费 deepseek-v4.1-flash-1017 和 SubQ Savant 1.4（上下文 4M）；不需要绑卡，只需要一个邮箱注册。…",
+      "url": "https://www.nodeloc.com/t/121824",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-11T02:46:40.000Z"
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-11T16:21:08.000Z"
     },
     {
-      "id": "207649",
-      "title": "epic圣诞开启 每日白嫖一款游戏",
-      "summary": "epic圣诞开启 每日白嫖一款游戏",
-      "url": "https://t.me/s/nodeseekc/1070264",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-11T02:44:08.000Z"
-    },
-    {
-      "id": "207505",
-      "title": "MUSE免费用户也可以领@muse.ai的邮箱了",
-      "summary": "刚才muse突然给我发消息，告诉我邮件开好了。 25 个帖子 - 20 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3340590",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-11T02:21:18.000Z"
+      "id": "212402",
+      "title": "🍎 免费领「苹果派」标识！先加入节点，回帖就送，仅限今天",
+      "summary": "今天双十二！「不能吃的苹果」节点 7 款标识全天开放自选：侧载玩家、插件猎手、快捷指令控、青苹果、红苹果、夜猫子、钛金属，错过今天就要等版主发放了。 🍎 回帖领「苹果派」标识，重点看这里： 必须先点加入「不能吃的苹果…",
+      "url": "https://www.nodeloc.com/t/121823",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-11T16:19:25.000Z"
     }
   ]
 };
