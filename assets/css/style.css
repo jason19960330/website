@@ -2249,11 +2249,12 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
 .life-title { font-size: .98rem; font-weight: 500; color: rgb(var(--c-ink)); }
 .life-desc { font-size: .86rem; line-height: 1.85; color: rgb(var(--c-dim)); }
 
-/* 占位条目：弱化突兀感，融入时间轴留白呼吸感 */
+/* 占位条目：合并为单条紧凑尾节点，避免连续虚线框拉长版面 */
 .life-item.is-placeholder {
   border-left-style: dashed;
-  border-left-color: rgb(var(--c-hair) / .7);
-  opacity: .85;
+  border-left-color: rgb(var(--c-hair) / .65);
+  padding-bottom: .35rem;
+  opacity: .86;
   transition: opacity .25s ease;
 }
 .life-item.is-placeholder:hover {
@@ -2265,24 +2266,28 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
 }
 .life-item.is-placeholder .life-year {
   color: rgb(var(--c-dim));
+  font-size: .88rem;
   font-weight: 500;
 }
 .life-item.is-placeholder .life-title {
   color: rgb(var(--c-dim));
+  font-size: .9rem;
 }
 .life-item.is-placeholder .life-desc {
   color: rgb(var(--c-faint));
-  font-size: .83rem;
+  font-size: .8rem;
+  line-height: 1.65;
 }
 .life-placeholder {
   display: inline-flex;
   align-items: center;
-  gap: .45rem;
-  padding: .28rem .75rem;
+  gap: .4rem;
+  margin-top: .5rem !important;
+  padding: .22rem .65rem;
   border-radius: 9999px;
   border: 1px dashed rgb(var(--c-accent) / .35);
   background: rgb(var(--c-accent) / .04);
-  font-size: .74rem;
+  font-size: .72rem;
   line-height: 1.4;
   color: rgb(var(--c-accent));
   letter-spacing: .02em;

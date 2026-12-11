@@ -248,7 +248,7 @@ check('归档页：滚动切分 / 加载更多 / sitemap / 快照', () => {
   const count = (s) => (s.match(/\{ year:/g) || []).length;
   const homeCount = count(seg('life'));
   const arcCount = count(seg('archive'));
-  assert(homeCount === 6, `首页应固定 6 条，实际 ${homeCount} 条`);
+  assert(homeCount === 4, `首页应固定 4 条（3 真实 + 1 紧凑占位），实际 ${homeCount} 条`);
   const md = fs.readFileSync(path.join(root, 'content/life.md'), 'utf8');
   const realCount = (md.match(/^### /gm) || []).length - (md.match(/^- 占位：是/gm) || []).length;
   assert(arcCount === Math.max(0, realCount - 3), '归档条数与「真实记录 - 3」不符');
@@ -256,7 +256,7 @@ check('归档页：滚动切分 / 加载更多 / sitemap / 快照', () => {
   assert(sitemap.includes('/archive.html'), 'sitemap 未登记 archive.html');
   const pre = fs.readFileSync(path.join(root, 'tools/prerender.mjs'), 'utf8');
   assert(pre.includes("file: 'archive.html'"), 'prerender.mjs 未登记归档页');
-  return `首页 6 条 / 归档 ${arcCount} 条，入口与快照齐全`;
+  return `首页 4 条（含 1 紧凑占位）/ 归档 ${arcCount} 条，入口与快照齐全`;
 });
 
 check('生活年表：封面图片已入库且写进 data.js', () => {

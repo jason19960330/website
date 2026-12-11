@@ -16,9 +16,9 @@
  *    node tools/generate-life.mjs --config F     # 指定别的 md
  *
  *  滚动窗口规则（按 md 书写顺序，第一条最新）：
- *    · 非占位记录前 3 条 + 3 个占位槽 = 首页固定 6 条
+ *    · 非占位记录前 3 条 + 1 个紧凑占位槽 = 首页固定 4 条
  *    · 第 4 条起的非占位记录全部进归档页，永不丢弃
- *    · 占位条目不进归档；不足 3 条时由生成器补空槽，保证首页版面不变
+ *    · 占位条目不进归档；多条占位时合并压缩为 1 个紧凑槽，减少大段虚线留白
  *
  *  文章规则：
  *    · 年表条目写「- 文章：<slug>」→ 读取 content/posts/<slug>.md 全文
@@ -54,7 +54,7 @@ const P_START = '<!-- posts:start -->';
 const P_END = '<!-- posts:end -->';
 
 const HOME_REAL = 3;
-const HOME_SLOTS = 3;
+const HOME_SLOTS = 1;
 const ARCHIVE_META = {
   kicker: 'ARCHIVE · 旧记录',
   title: '更早的日常',
@@ -141,8 +141,22 @@ const real = entries.filter((e) => !e.placeholder);
 const pending = entries.filter((e) => e.placeholder);
 const homeReal = real.slice(0, HOME_REAL);
 const archived = real.slice(HOME_REAL);
-const slots = pending.slice(0, HOME_SLOTS).map((e) => ({ ...e }));
-while (slots.length < HOME_SLOTS) slots.push({ ...EMPTY_SLOT });
+let slots;
+if (pending.length === 0) {
+  slots = [{ ...EMPTY_SLOT }];
+} else if (pending.length === 1) {
+  slots = [{ ...pending[0] }];
+} else {
+  const years = pending.map((e) => e.year).join(' / ');
+  const titles = pending.map((e) => e.title.replace(/^待补充：/, '')).join(' · ');
+  slots = [{
+    year: `待补充（${pending.length} 段）`,
+    title: titles,
+    desc: `${years}：想好了再补上真实事件与照片，不用示意内容冒充生活。`,
+    placeholder: true
+  }];
+}
+slots = slots.slice(0, HOME_SLOTS);
 const homeEntries = homeReal.concat(slots);
 
 /* ---------------------------------------------------- 3. 读取文章正文 md */
