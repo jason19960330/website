@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-11T21:54:18.612Z",
+  "updatedAt": "2026-12-12T11:50:27.178Z",
   "items": [
     {
-      "id": "212747",
-      "title": "【AI汉化】像素海盗 Pixel Piracy 简体中文全量补丁 v1.2.33",
-      "summary": "基于当前 Steam 版（build 12894221 / 游戏内版本 1.2.33）从零翻译的简体中文补丁，1917 条词条 100% 覆盖。走的是游戏原生语言文件机制——只新增一个 Chinese.xml，不改 e…",
-      "url": "https://keylol.com/t1057923-1-1",
+      "id": "216845",
+      "title": "安卓scrcpy4.1下载",
+      "summary": "安卓scrcpy4.1下载",
+      "url": "https://t.me/s/nodeseekc/1073457",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-11T17:49:50.000Z"
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-12T11:11:30.000Z"
     },
     {
-      "id": "212697",
-      "title": "Epic Games免费领取Discord Nitro（1个月）",
-      "summary": "获取Discord https://store.epicgames.com/p/discord 获取Discord Nitro https://store.epicgames.com/p/discord--discor…",
-      "url": "https://linux.do/t/topic/3345887",
+      "id": "216637",
+      "title": "gpt-6.3-astra 限时免费使用",
+      "summary": "https://idc-new.ulzix.com/svcaittokens/models 停止模型使用时间待定，目前免费使用，使用方法看我以前发的帖子 https://modeloc.com/r/LVoR1kOEcG…",
+      "url": "https://www.nodeloc.com/t/121895",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-12T10:34:02.000Z"
+    },
+    {
+      "id": "216496",
+      "title": "送几个muse账号",
+      "summary": "看了社区muse注册相关文章，使用注册机注册的，全回馈社区（不定时补货）。 二编 由于之前文本太长被截断，导致没法使用，现在转了一层，请继续！ cdk.linux.do LINUX DO CDK Linux Do 社区…",
+      "url": "https://linux.do/t/topic/3349298",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-11T17:45:37.000Z"
+      "publishedAt": "2026-12-12T10:07:23.000Z"
     },
     {
-      "id": "212418",
-      "title": "tokenplus到明早8点有免费step5可以用",
-      "summary": "tokenplus，直接创建key用就可以。可惜看见晚了点。今早8点就开始得，速度还行。 1 个帖子 - 1 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3345738",
+      "id": "216322",
+      "title": "免费刷1个muse的30次邀请",
+      "summary": "免费刷1个muse的30次邀请",
+      "url": "https://t.me/s/nodeseekc/1073304",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-12T09:33:11.000Z"
+    },
+    {
+      "id": "216252",
+      "title": "[分享]淘宝买的 iToolab UnlockGo 6.3.7.0，有需要的佬友自取",
+      "summary": "[分享]淘宝买的 iToolab UnlockGo 6.3.7.0，有需要的佬友自取",
+      "url": "https://t.me/s/nodeseekc/1073279",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-11T16:31:43.000Z"
-    },
-    {
-      "id": "212456",
-      "title": "**RunComputer 免费DeepSeek V4.1 Flash，无需绑卡**",
-      "summary": "RunComputer 免费DeepSeek V4.1 Flash，无需绑卡 免费 deepseek-v4.1-flash-1017 和 SubQ Savant 1.4（上下文 4M）；不需要绑卡，只需要一个邮箱注册。…",
-      "url": "https://www.nodeloc.com/t/121824",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-11T16:21:08.000Z"
-    },
-    {
-      "id": "212402",
-      "title": "🍎 免费领「苹果派」标识！先加入节点，回帖就送，仅限今天",
-      "summary": "今天双十二！「不能吃的苹果」节点 7 款标识全天开放自选：侧载玩家、插件猎手、快捷指令控、青苹果、红苹果、夜猫子、钛金属，错过今天就要等版主发放了。 🍎 回帖领「苹果派」标识，重点看这里： 必须先点加入「不能吃的苹果…",
-      "url": "https://www.nodeloc.com/t/121823",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-11T16:19:25.000Z"
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-12T09:19:43.000Z"
     }
   ]
 };
