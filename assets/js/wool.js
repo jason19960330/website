@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-13T04:19:40.899Z",
+  "updatedAt": "2026-12-13T19:29:16.822Z",
   "items": [
     {
-      "id": "220466",
-      "title": "全网免费借\"黑海号\"吃火锅：你花出去的钱，正在替别人保级",
-      "summary": "12月的小红书，被\"海底捞黑海会员免费借\"刷屏了：不要钱，不谈条件，报上城市、人数、时间，扫个码登你的餐位就能开吃。发帖的人说得直白——“本人自用卡只为保级”。小红书海底捞会员从低到高分为普通、银海、金海、黑海，门槛看…",
-      "url": "https://post.smzdm.com/p/am9ovzoz",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-13T04:14:28.000Z"
-    },
-    {
-      "id": "220396",
-      "title": "Muse邀请码互助（香港秒过）",
-      "summary": "终于注册上了，🎉🎉用香港的，一次就过！ 一人10亿词元 邀请码: PRWZR8 邀请码：L1HPFH 邀请码: K5AZ0F :08-chong::xhj25:",
-      "url": "https://www.nodeloc.com/t/122002",
-      "tag": "含兑换码",
-      "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-13T03:42:04.000Z"
-    },
-    {
-      "id": "220077",
-      "title": "上了点二级域名",
-      "summary": "From @Furry 的 FurryDns 分别是 nl.xwx.me xn--gay-888f.xwx.me（ 是gay.xwx.me ） hp.xwx.me gay.xwx.me gb.xwx.me 注册链接：h…",
-      "url": "https://www.nodeloc.com/t/121997",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-13T02:54:24.000Z"
-    },
-    {
-      "id": "220063",
-      "title": "阿里云香港服务器能免费白嫖3个月，你领取了吗？",
-      "summary": "昨天看到一个阿里云的活动，说是阿里云香港服务器能可以免费领3个月，新用户直接领300元试用额度，可开香港节点。只要实名认证加ECS新用户就能领，额度3个月有效。 于是仔细去官网认真读了下。 官网说个人版总额度300元，…",
-      "url": "https://linux.do/t/topic/3352190",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-13T02:51:11.000Z"
-    },
-    {
-      "id": "219900",
-      "title": "无限hy4flash鸡蛋",
-      "summary": "http://121.40.38.145/gyapi/v1/chat/completions sk-gy4cn-9bb29b3b29c2f88f81039e42544345ec0fb3affc60532f6b",
-      "url": "https://www.nodeloc.com/t/121989",
+      "id": "222177",
+      "title": "【NQ】netcup EOS 丹麦服务器4C8G，0元",
+      "summary": "【NQ】netcup EOS 丹麦服务器4C8G，0元",
+      "url": "https://t.me/s/nodeseekc/1075190",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-13T02:14:12.000Z"
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-13T09:36:37.000Z"
+    },
+    {
+      "id": "222197",
+      "title": "腾讯 WorkBuddy：教师认证奖励从 1000 积分升级至 2000 积分",
+      "summary": "IT之家 12 月 13 日消息，今年 9 月，腾讯 WorkBuddy 推出教师积分福利，通过“中国教师”小程序完成认证的各级各类学校在职教师，即可免费领取 1000 积分。 腾讯 WorkBuddy 今日宣布，即日…",
+      "url": "https://www.ithome.com/1/041/195.htm",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "rss ithome",
+      "publishedAt": "2026-12-13T09:07:08.000Z"
+    },
+    {
+      "id": "222204",
+      "title": "28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩",
+      "summary": "一位独立开发者基于开源游戏引擎 SDLPal，推出了《仙剑奇侠传 98 柔情版》的第三方高清重制版，对游戏地图、人物、过场动画、仙术特效进行了大规模高清化改造，并提供了完整的游戏资源，支持 iOS、A",
+      "url": "https://www.appinn.com/pal98-hd",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "rss appinn",
+      "publishedAt": "2026-12-13T09:06:00.000Z"
+    },
+    {
+      "id": "221815",
+      "title": "[Steam 游戏] Land of Puzzles: Elven Princess",
+      "summary": "2份 自动发送 因为部分key年代久远，如遇重复key请联系我更换成其他喜+1，如介意请勿参加，谢谢配合！",
+      "url": "https://keylol.com/t1058022-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-13T08:20:21.000Z"
+    },
+    {
+      "id": "221816",
+      "title": "[Steam 游戏] BattleTrucks",
+      "summary": "2份 自动发送 因为部分key年代久远，如遇重复key请联系我更换成其他喜+1，如介意请勿参加，谢谢配合！",
+      "url": "https://keylol.com/t1058021-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-13T08:19:45.000Z"
     }
   ]
 };
