@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-13T19:29:16.822Z",
+  "updatedAt": "2026-12-14T08:45:06.449Z",
   "items": [
     {
-      "id": "222177",
-      "title": "【NQ】netcup EOS 丹麦服务器4C8G，0元",
-      "summary": "【NQ】netcup EOS 丹麦服务器4C8G，0元",
-      "url": "https://t.me/s/nodeseekc/1075190",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-13T09:36:37.000Z"
-    },
-    {
-      "id": "222197",
-      "title": "腾讯 WorkBuddy：教师认证奖励从 1000 积分升级至 2000 积分",
-      "summary": "IT之家 12 月 13 日消息，今年 9 月，腾讯 WorkBuddy 推出教师积分福利，通过“中国教师”小程序完成认证的各级各类学校在职教师，即可免费领取 1000 积分。 腾讯 WorkBuddy 今日宣布，即日…",
-      "url": "https://www.ithome.com/1/041/195.htm",
+      "id": "223436",
+      "title": "支付宝疯狂碰友节：每天合美食领2元无门槛红包，周六瓜分1亿（12.14-12.27）",
+      "summary": "支付宝疯狂碰友节：每天合美食领2元无门槛红包，周六瓜分1亿（12.14-12.27）",
+      "url": "https://t.me/s/nodeseekc/1077371",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "rss ithome",
-      "publishedAt": "2026-12-13T09:07:08.000Z"
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-14T08:23:48.000Z"
     },
     {
-      "id": "222204",
-      "title": "28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩",
-      "summary": "一位独立开发者基于开源游戏引擎 SDLPal，推出了《仙剑奇侠传 98 柔情版》的第三方高清重制版，对游戏地图、人物、过场动画、仙术特效进行了大规模高清化改造，并提供了完整的游戏资源，支持 iOS、A",
-      "url": "https://www.appinn.com/pal98-hd",
+      "id": "223096",
+      "title": "【开发者自荐】图个明白，我做了个能当白板用的免费脑图软件（Windows）",
+      "summary": "软件名称 图个明白 · Map It Out 一句简介 一款受 XMind 和 Excalidraw 启发的免费脑图软件。 应用平台 Windows x64，中文界面，不用注册，装好就能画。 推荐类型 【开发者自荐】 …",
+      "url": "https://meta.appinn.net/t/topic/98683",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "rss appinn",
-      "publishedAt": "2026-12-13T09:06:00.000Z"
+      "source": "小众软件",
+      "publishedAt": "2026-12-14T07:44:15.000Z"
     },
     {
-      "id": "221815",
-      "title": "[Steam 游戏] Land of Puzzles: Elven Princess",
-      "summary": "2份 自动发送 因为部分key年代久远，如遇重复key请联系我更换成其他喜+1，如介意请勿参加，谢谢配合！",
-      "url": "https://keylol.com/t1058022-1-1",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-13T08:20:21.000Z"
+      "id": "222845",
+      "title": "阿里云ECS免费试用个人300元可用3个月",
+      "summary": "阿里云轻量应用服务器个人可以免费试用1个月。这个不冲突用完还可以领ECS个人试用300额度，费用可以用最低档0.123元/小时，能用3个月。这个能选香港服务器，费用高点。 5 个帖子 - 4 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3359137",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-14T07:36:08.000Z"
     },
     {
-      "id": "221816",
-      "title": "[Steam 游戏] BattleTrucks",
-      "summary": "2份 自动发送 因为部分key年代久远，如遇重复key请联系我更换成其他喜+1，如介意请勿参加，谢谢配合！",
-      "url": "https://keylol.com/t1058021-1-1",
+      "id": "222851",
+      "title": "云码连续调用领积分",
+      "summary": "console.jfbym.com 云码-自动验证码识别平台_验证码识别API接口_免费验证码软件 云码免费自动验证码识别软件平台通过python、JAVA、GO、PHP自动验证码识别模型算法库提供：在线普通图片、滑动…",
+      "url": "https://linux.do/t/topic/3358632",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-14T06:36:36.000Z"
+    },
+    {
+      "id": "222976",
+      "title": "今天你一定要入库！10款免费游戏推荐+6款限时免费 入库永久收藏",
+      "summary": "Steam PC游戏 距离冬促还有四天，大家在等待冬促的时候可以先领一些免费游戏玩玩，等到冬促有好价再出手，今天给大家整理了10款免费游戏推荐和限时免费的喜加一游戏整理，感兴趣的小伙伴可以看看，要是喜欢的小伙伴多，我之…",
+      "url": "https://www.xiaoheihe.cn/app/bbs/link/199398878",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-13T08:19:45.000Z"
+      "source": "xiaoheihe search",
+      "publishedAt": "2026-12-14T06:25:36.000Z"
     }
   ]
 };
