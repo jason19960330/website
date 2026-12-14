@@ -8,49 +8,171 @@
   <meta name="robots" content="noindex">
   <link rel="icon" href="/website/assets/favicon.svg?v=20260923" type="image/svg+xml">
   <link rel="alternate icon" href="/website/favicon.ico?v=20261211">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('site.theme');
+        if (!saved) {
+          saved = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+        }
+        if (saved === 'dark') document.documentElement.classList.add('dark');
+      } catch (e) { /* 隐私模式忽略 */ }
+    })();
+  </script>
   <style>
-    :root { color-scheme: light dark; }
+    :root {
+      --c-base:   248 250 252;
+      --c-panel:  255 255 255;
+      --c-raise:  241 245 249;
+      --c-hair:   226 232 240;
+      --c-ink:    15 23 42;
+      --c-dim:    71 85 105;
+      --c-accent: 2 132 199;
+      --glow-op:  0.30;
+      --card-op:  1;
+      --card-shadow: rgba(15, 23, 42, .06);
+      color-scheme: light;
+    }
+    html.dark {
+      --c-base:   2 6 23;
+      --c-panel:  15 23 42;
+      --c-raise:  30 41 59;
+      --c-hair:   51 65 85;
+      --c-ink:    226 232 240;
+      --c-dim:    148 163 184;
+      --c-accent: 56 189 248;
+      --glow-op:  0.65;
+      --card-op:  .72;
+      --card-shadow: rgba(2, 6, 23, .5);
+      color-scheme: dark;
+    }
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
       min-height: 100vh;
       display: grid;
       place-items: center;
       font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
-      background: #f8fafc;
-      color: #0f172a;
-      padding: 2rem;
+      background: rgb(var(--c-base));
+      color: rgb(var(--c-ink));
+      padding: 1.5rem;
       text-align: center;
+      transition: background-color .35s ease, color .35s ease;
     }
-    @media (prefers-color-scheme: dark) {
-      body { background: #020617; color: #e2e8f0; }
-      .code { color: #38bdf8; }
-      a { color: #38bdf8; }
-      .hint { color: #94a3b8; }
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(56rem 36rem at 10% -8%,  rgba(56, 189, 248, calc(.13 * var(--glow-op))), transparent 62%),
+        radial-gradient(50rem 38rem at 92% 4%,   rgba(99, 102, 241, calc(.15 * var(--glow-op))), transparent 60%),
+        radial-gradient(44rem 32rem at 50% 108%, rgba(16, 185, 129, calc(.10 * var(--glow-op))), transparent 62%);
     }
-    .code { font-size: 5.5rem; font-weight: 700; letter-spacing: -.04em; color: #0284c7; line-height: 1; }
-    h1 { font-size: 1.15rem; font-weight: 500; margin: 1.1rem 0 .4rem; }
-    .hint { font-size: .875rem; color: #64748b; margin-bottom: 1.8rem; }
-    a {
-      display: inline-block;
-      padding: .6rem 1.4rem;
-      border-radius: .75rem;
-      background: #0284c7;
-      color: #fff;
+    .theme-btn {
+      position: fixed;
+      top: 1.15rem;
+      right: 1.25rem;
+      width: 2.25rem;
+      height: 2.25rem;
+      display: grid;
+      place-items: center;
+      border-radius: .65rem;
+      border: 1px solid rgb(var(--c-hair));
+      background: rgb(var(--c-panel) / var(--card-op));
+      color: rgb(var(--c-dim));
+      cursor: pointer;
+      transition: border-color .2s ease, color .2s ease;
+    }
+    .theme-btn:hover { border-color: rgb(var(--c-accent)); color: rgb(var(--c-accent)); }
+    .theme-btn svg { width: 1rem; height: 1rem; }
+    .icon-moon { display: none; }
+    html.dark .icon-sun { display: none; }
+    html.dark .icon-moon { display: block; }
+    .card {
+      width: 100%;
+      max-width: 30rem;
+      padding: 2.5rem 2rem;
+      border-radius: 1rem;
+      border: 1px solid rgb(var(--c-hair));
+      background: rgb(var(--c-panel) / var(--card-op));
+      box-shadow: 0 10px 30px -12px var(--card-shadow);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    html.dark .card {
+      border-color: rgba(255, 255, 255, .08);
+      box-shadow: 0 12px 32px -10px rgba(0, 0, 0, .55), inset 0 1px 0 rgba(255, 255, 255, .08);
+    }
+    .code {
+      font-size: 5rem;
+      font-weight: 700;
+      letter-spacing: -.04em;
+      line-height: 1;
+      background: linear-gradient(100deg, rgb(var(--c-accent)) 0%, #6366f1 92%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    h1 { font-size: 1.15rem; font-weight: 600; margin: 1rem 0 .45rem; }
+    .hint { font-size: .875rem; color: rgb(var(--c-dim)); line-height: 1.65; margin-bottom: 1.75rem; }
+    .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      padding: .55rem 1.15rem;
+      border-radius: .65rem;
       text-decoration: none;
-      font-size: .9rem;
+      font-size: .86rem;
+      font-weight: 500;
+      transition: transform .2s ease, border-color .2s ease, color .2s ease, background-color .2s ease, box-shadow .2s ease;
     }
-    a.ghost { background: transparent; color: #0284c7; border: 1px solid currentColor; margin-left: .6rem; }
-    @media (prefers-color-scheme: dark) { a.ghost { color: #38bdf8; } }
+    .btn-primary {
+      background: rgb(var(--c-accent));
+      color: #fff;
+      border: 1px solid transparent;
+    }
+    html.dark .btn-primary { color: #020617; font-weight: 600; }
+    .btn-primary:hover { transform: translateY(-1.5px); box-shadow: 0 6px 18px -4px rgb(var(--c-accent) / .45); }
+    .btn-ghost {
+      background: transparent;
+      color: rgb(var(--c-dim));
+      border: 1px solid rgb(var(--c-hair));
+    }
+    .btn-ghost:hover {
+      transform: translateY(-1.5px);
+      color: rgb(var(--c-accent));
+      border-color: rgb(var(--c-accent) / .6);
+    }
   </style>
 </head>
 <body>
-  <div>
+  <button type="button" class="theme-btn" id="theme-toggle" aria-label="切换深浅主题">
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+  </button>
+
+  <main class="card">
     <div class="code">404</div>
     <h1>这个页面不存在</h1>
     <p class="hint">链接可能已过期，或者地址敲错了。</p>
-    <a href="/website/">返回首页</a>
-    <a class="ghost" href="/website/resume.html">个人简历</a>
-    <a class="ghost" href="/website/weekly.html">周刊归档</a>
-  </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="/website/">返回首页</a>
+      <a class="btn btn-ghost" href="/website/resume.html">个人简历</a>
+      <a class="btn btn-ghost" href="/website/skill.html">Skill 指南</a>
+      <a class="btn btn-ghost" href="/website/weekly.html">AI 速览</a>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('theme-toggle');
+      if (!btn) return;
+      btn.addEventListener('click', function () {
+        var dark = document.documentElement.classList.toggle('dark');
+        try { localStorage.setItem('site.theme', dark ? 'dark' : 'light'); } catch (e) {}
+      });
+    })();
+  </script>
 </body>
 </html>

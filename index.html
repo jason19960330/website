@@ -67,7 +67,7 @@
   <!-- 预编译样式：Tailwind 产物 → Arco 按需样式 → 站点定制（后者覆盖前者） -->
   <link rel="stylesheet" href="assets/css/tailwind.css?v=202609302">
   <link rel="stylesheet" href="vendor/arco-bundle.css?v=20260923">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261211b">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261214a">
 </head>
 
 <!-- ======================================================================
@@ -535,14 +535,12 @@
         </div>
       </section>
 <section id="calendar" class="mx-auto max-w-5xl px-5 py-10 sm:px-6">
-        <div class="mb-6 flex items-end gap-4">
-          <div>
-            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-accent">Calendar</p>
-            <h2 class="mt-2 text-2xl font-bold tracking-tight text-ink sm:text-3xl">更新日历</h2>
-            <p class="mt-2 text-sm text-dim">左侧标记近期站点功能与内容更新日及可约面工作日（点绿色日期可直接发邮件约面试）；右侧每 30 分钟自动同步一次羊毛速递，热点与热力图每日定时刷新。</p>
-          </div>
-          <span class="hidden h-px flex-1 bg-gradient-to-r from-hair to-transparent sm:block"></span>
+        <div class="chapter-head">
+          <span class="chapter-no">04</span>
+          <h2 class="chapter-title">更新日历</h2>
+          <span class="chapter-kicker">Calendar · 日程与动态</span>
         </div>
+        <p class="chapter-sub mb-6">左侧标记近期站点功能与内容更新日及可约面工作日（点绿色日期可直接发邮件约面试）；右侧每 30 分钟自动同步一次羊毛速递，热点与热力图每日定时刷新。</p>
 
         <div class="grid gap-5 lg:grid-cols-[1.1fr_1fr]">
           <div class="card p-4 sm:p-5">
@@ -652,12 +650,10 @@
     <!-- 静态站没有后端，留言存在 GitHub Discussions 里，由 giscus 以 iframe 承接；
          脚本由 app.js 在滚动靠近时才注入，不影响首屏体积。 -->
     <section id="guestbook" class="mx-auto max-w-5xl px-5 pb-8 pt-4 sm:px-6">
-      <div v-reveal class="mb-6 flex items-center gap-4">
-        <div>
-          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-accent">Guestbook</p>
-          <h2 class="mt-2 text-2xl font-bold tracking-tight text-ink sm:text-3xl">留言板</h2>
-        </div>
-        <span class="hidden h-px flex-1 bg-gradient-to-r from-hair to-transparent sm:block"></span>
+      <div v-reveal class="chapter-head">
+        <span class="chapter-no">05</span>
+        <h2 class="chapter-title">留言板</h2>
+        <span class="chapter-kicker">Guestbook · 欢迎交流</span>
       </div>
 
       <div v-reveal class="card p-5 sm:p-6">
@@ -695,10 +691,24 @@
     </section>
 
     <!-- ============================ 页脚 ============================ -->
-    <footer class="border-t border-hair py-10">
-      <div class="mx-auto flex max-w-5xl flex-col items-center justify-between gap-2 px-5 text-xs text-faint sm:flex-row sm:px-6">
-        <p>© {{ year }} {{ meta.name }} · {{ meta.title }}</p>
-        <p>Vue 3 · Tailwind CSS · Arco Design</p>
+    <footer class="site-footer border-t border-hair">
+      <div class="site-footer-inner mx-auto max-w-5xl px-5 sm:px-6">
+        <nav class="site-footer-links" aria-label="站点快捷导航">
+          <a href="work.html">工作经历</a>
+          <a href="resume.html">个人简历</a>
+          <a href="skill.html">Skill 指南</a>
+          <a href="archive.html">更早的日常</a>
+          <a href="weekly.html">AI 速览</a>
+          <a href="hotnews.html">科技热点</a>
+          <a href="feed.xml" class="site-footer-rss" title="RSS 2.0 订阅源">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
+            <span>RSS 订阅</span>
+          </a>
+        </nav>
+        <div class="site-footer-meta">
+          <p>© {{ year }} {{ meta.name }} · {{ meta.title }}</p>
+          <p>Vue 3 · Tailwind CSS · Arco Design</p>
+        </div>
       </div>
     </footer>
 
