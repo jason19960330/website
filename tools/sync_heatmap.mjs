@@ -23,8 +23,10 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_FILE = path.join(ROOT, 'assets/js/data.js');
+const INDEX_FILE = path.join(ROOT, 'index.html');
 const GEN_LIFE = path.join(ROOT, 'tools/generate-life.mjs');
 const WINDOW_DAYS = 91;
+const SNAP_HEAT_RE = /<p>每个格子是一天，颜色深浅按当天仓库提交次数分级，全部来自 git log，不是示意数据。[^<]*<\/p>/;
 
 const args = process.argv.slice(2);
 const DRY_RUN = args.includes('--dry-run');
@@ -149,11 +151,20 @@ function main() {
 
   const nextBlock = buildGrowthBlock(g);
   const nextSrc = src.replace(GROWTH_RE, nextBlock);
-  const changed = nextSrc !== src;
+  const dataChanged = nextSrc !== src;
+
+  const idxSrc = fs.readFileSync(INDEX_FILE, 'utf8');
+  if (!SNAP_HEAT_RE.test(idxSrc)) {
+    throw new Error('index.html 找不到热力图 SEO 快照段落');
+  }
+  const snapLine = `<p>每个格子是一天，颜色深浅按当天仓库提交次数分级，全部来自 git log，不是示意数据。${g.span} 共 ${g.totalCommits} 次提交（含人工 ${g.humanCommits} 次）。</p>`;
+  const nextIdx = idxSrc.replace(SNAP_HEAT_RE, snapLine);
+  const idxChanged = nextIdx !== idxSrc;
+  const changed = dataChanged || idxChanged;
 
   if (CHECK) {
     if (changed) {
-      console.error(`[heatmap] data.js 热力图与当前 git log 不一致（应为 ${g.span} · ${g.totalCommits} 次），请运行 npm run heatmap`);
+      console.error(`[heatmap] data.js / index.html 热力图与当前 git log 不一致（应为 ${g.span} · ${g.totalCommits} 次），请运行 npm run heatmap`);
       process.exit(1);
     }
     console.log(`[heatmap] 一致 · ${g.span} · 共 ${g.totalCommits} 次提交（人工 ${g.humanCommits} 次）`);
@@ -165,8 +176,15 @@ function main() {
     return;
   }
 
-  fs.writeFileSync(DATA_FILE, nextSrc, 'utf8');
-  execFileSync(process.execPath, [GEN_LIFE], { cwd: ROOT, stdio: 'inherit' });
+  if (dataChanged) {
+    fs.writeFileSync(DATA_FILE, nextSrc, 'utf8');
+    execFileSync(process.execPath, [GEN_LIFE], { cwd: ROOT, stdio: 'inherit' });
+  }
+  if (idxChanged) {
+    // 重读 index.html，避免覆盖 generate-life 刚刷新的版本号与年表快照
+    const latestIdx = fs.readFileSync(INDEX_FILE, 'utf8');
+    fs.writeFileSync(INDEX_FILE, latestIdx.replace(SNAP_HEAT_RE, snapLine), 'utf8');
+  }
   console.log(`[heatmap] 已更新热力图 · ${g.span} · 共 ${g.totalCommits} 次提交（人工 ${g.humanCommits} 次）`);
 }
 

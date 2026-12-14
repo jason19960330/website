@@ -88,13 +88,10 @@ website/
 | `work.html` | 工作经历：两段经历、三个五段式项目案例、技能矩阵、教育证书 | `data.js` 的 `timeline` / `projects` / `skillGroups` / `education`，逻辑层 `assets/js/work.js` |
 | `resume.html` / `resume-template.html` / `assets/resume.pdf` | 求职专用：一页式简历、A4 打印模板、PDF | `data.js`，与上面同源 |
 
-**生活年表目前是骨架**：三条 `tag: 站点记录` 是可核对的站点事实，其余 `placeholder: true` 是占位，
-等本人补真实年份、事件与照片；不要替他编生活内容。`growth.days` 是近 91 天 git 提交量分级，由 `git log` 统计，不用手工维护。
+**生活年表结构**：真实条目（`2015` 独立文章 + 3 条 `站点记录`）由 `content/life.md` 自动滚动切分，首页展示最新 3 条真实记录 + 1 个紧凑占位节点，第 4 条起自动收进 `archive.html`；待补充条目仍保留在 `content/life.md` 中，不要替本人编造生活内容。`growth.days` 是近 91 天 git 提交量分级，由 `git log` 统计，不用手工维护。
 
-**照片墙目前是骨架**：桌面一排 6 张（窗口 <900px 降为 3 列、<640px 降为 2 列，见 `style.css` 的 `.photo-grid`）；
-`data.js` 的 `photos` 六项均为 `placeholder: true` 虚线占位格，数组顺序就是从左到右。
-补照片时把图片放进 `assets/photos/`，填 `src` / `caption` 并删掉 `placeholder`，不要放示意图片。
-首页内部锚点仍叫 `#work`（暂时改名，方便以后改回），求职入口在首屏按钮、顶部导航与移动抽屉里。
+**照片墙**：桌面端一排 6 张拍立得样式照片（窗口 `<900px` 降为 3 列、`<640px` 降为 2 列，见 `style.css` 的 `.photo-grid`），支持点击放大看图与键盘左右翻页；图片存放在 `assets/photos/`，元数据与顺序在 `data.js` 的 `photos` 数组维护。
+首页内部锚点仍叫 `#work`（暂时保留，方便兼容），求职入口在首屏按钮、顶部导航与移动抽屉里。
 
 **视觉**：`assets/css/style.css` 的 `:root` / `html.dark` 两组变量统一控制原有的 slate 底色 + sky 蓝强调 +
 sky/indigo 渐变，标题与正文一律使用系统无衬线字体；`.chapter-*` / `.life-*` / `.heat-*` / `.case-*`
