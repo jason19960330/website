@@ -761,6 +761,12 @@ html.dark .scroll-progress-bar {
   border-radius: 1.25rem;
   background: rgb(var(--c-panel) / var(--card-op));
   box-shadow: 0 8px 26px -18px var(--card-shadow);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+html.dark .resume-sheet {
+  border-color: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 12px 34px -10px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
 }
 /* 顶部品牌渐变条：整页唯一的重装饰 */
 .resume-sheet::before {
@@ -882,12 +888,61 @@ html.dark .scroll-progress-bar {
   white-space: nowrap;
 }
 .resume-bullets { margin-top: .5rem; padding-left: 1.15rem; list-style: disc outside; }
-.resume-bullets li { margin-top: .25rem; font-size: .875rem; line-height: 1.75; color: rgb(var(--c-dim)); }
+.resume-bullets li { margin-top: .28rem; font-size: .875rem; line-height: 1.75; color: rgb(var(--c-dim)); }
 .resume-bullets li::marker { color: rgb(var(--c-accent) / .7); }
+.resume-bullet-lead { font-weight: 600; color: rgb(var(--c-ink)); }
 .resume-tags { margin-top: .55rem; display: flex; flex-wrap: wrap; gap: .35rem; }
 
-/* 技能条：宽度由行内 --w 提供（不依赖入场动画，打印时也是实宽） */
-.resume-bar-track { height: .375rem; border-radius: 999px; background: rgb(var(--c-raise)); overflow: hidden; }
+/* 联系方式一键复制按钮 */
+.resume-copy-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  transition: color .18s ease;
+}
+.resume-copy-trigger:hover { color: rgb(var(--c-accent)); }
+.resume-copy-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 1.3rem;
+  height: 1.3rem;
+  border-radius: .35rem;
+  border: 1px solid transparent;
+  background: transparent;
+  color: rgb(var(--c-faint));
+  cursor: pointer;
+  transition: color .18s ease, border-color .18s ease, background-color .18s ease;
+}
+.resume-copy-btn:hover,
+.resume-copy-trigger:hover .resume-copy-btn {
+  color: rgb(var(--c-accent));
+  border-color: rgb(var(--c-hair));
+  background: rgb(var(--c-raise) / .75);
+}
+.resume-copy-btn svg { width: .72rem; height: .72rem; }
+
+/* 技能条：2×2 紧凑分组卡片 + 细条（宽度由行内 --w 提供，打印时也是实宽） */
+.resume-skill-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .85rem;
+}
+@media (min-width: 640px) {
+  .resume-skill-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.resume-skill-card {
+  padding: .85rem .95rem;
+  border: 1px solid rgb(var(--c-hair));
+  border-radius: .85rem;
+  background: rgb(var(--c-raise) / .38);
+}
+.resume-bar-track { height: .3rem; border-radius: 999px; background: rgb(var(--c-raise)); overflow: hidden; }
 .resume-bar-fill { height: 100%; width: var(--w, 0%); border-radius: 999px; }
 
 /* 工具栈：一行一类的紧凑清单 */
@@ -900,6 +955,89 @@ html.dark .scroll-progress-bar {
   gap: .4rem;
 }
 .resume-tool { display: flex; gap: .75rem; align-items: baseline; }
+
+/* 收尾双栏：证书荣誉 + 语言与特质 */
+.resume-end-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+}
+@media (min-width: 640px) {
+  .resume-end-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+}
+.resume-lang-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem .6rem;
+  padding: .55rem .75rem;
+  border-radius: .65rem;
+  border: 1px dashed rgb(var(--c-hair));
+  background: rgb(var(--c-raise) / .35);
+}
+
+/* 宽屏右侧悬浮目录大纲（不占用正文 3xl 居中宽度，打印时隐藏） */
+.resume-toc {
+  display: none;
+}
+@media (min-width: 1200px) {
+  .resume-toc {
+    display: block;
+    position: fixed;
+    top: 7.5rem;
+    left: calc(50% + 26rem);
+    width: 9.5rem;
+    padding: .75rem .8rem;
+    border-radius: .85rem;
+    border: 1px solid rgb(var(--c-hair));
+    background: rgb(var(--c-panel) / var(--card-op));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 8px 24px -16px var(--card-shadow);
+    z-index: 30;
+  }
+  html.dark .resume-toc {
+    border-color: rgba(255, 255, 255, 0.08);
+  }
+}
+.resume-toc-title {
+  margin: 0 0 .5rem;
+  padding-left: .5rem;
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: rgb(var(--c-faint));
+}
+.resume-toc-list {
+  display: flex;
+  flex-direction: column;
+  gap: .15rem;
+}
+.resume-toc-link {
+  display: block;
+  width: 100%;
+  padding: .32rem .5rem;
+  border: 0;
+  border-left: 2px solid transparent;
+  border-radius: 0 .4rem .4rem 0;
+  background: transparent;
+  text-align: left;
+  font-size: .76rem;
+  color: rgb(var(--c-dim));
+  cursor: pointer;
+  transition: color .18s ease, border-color .18s ease, background-color .18s ease;
+}
+.resume-toc-link:hover {
+  color: rgb(var(--c-accent));
+  background: rgb(var(--c-raise) / .55);
+}
+.resume-toc-link.is-active {
+  color: rgb(var(--c-accent));
+  font-weight: 600;
+  border-left-color: rgb(var(--c-accent));
+  background: rgb(var(--c-accent) / .08);
+}
 
 /* ------------------------------ 3.7 日历板块（v-calendar） ------------------------------ */
 .cal-host { min-height: 21rem; }
@@ -1616,7 +1754,10 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
   .resume-adv { break-inside: avoid; border-color: #ddd; background: #fafafa; }
   .resume-period { border-color: #ddd; background: #f6f6f6; color: #333; }
   .resume-quote { border-left-color: #9ca3af; }
-  .resume-tools { border-color: #ddd; }
+  .resume-tools, .resume-lang-box { border-color: #ddd; background: #fafafa; }
+  .resume-skill-card { break-inside: avoid; border-color: #ddd; background: #fafafa; }
+  .resume-bullet-lead { color: #111; }
+  .resume-toc { display: none !important; }
 }
 
 /* 顶部导航通用保险：header 里任何链接/文字都不逐字换行（中文被 flex 压缩时会一字一行） */
