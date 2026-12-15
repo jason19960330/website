@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-14T08:45:06.449Z",
+  "updatedAt": "2026-12-15T06:32:45.061Z",
   "items": [
     {
-      "id": "223436",
-      "title": "支付宝疯狂碰友节：每天合美食领2元无门槛红包，周六瓜分1亿（12.14-12.27）",
-      "summary": "支付宝疯狂碰友节：每天合美食领2元无门槛红包，周六瓜分1亿（12.14-12.27）",
-      "url": "https://t.me/s/nodeseekc/1077371",
+      "id": "229153",
+      "title": "茶百道8折优惠码一个，先到先得",
+      "summary": "CBD2814135710832110806 只有一个，先到先得，自行去茶百道小程序兑换",
+      "url": "https://www.nodeloc.com/t/122345",
+      "tag": "含兑换码",
+      "obtain": "free",
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-15T05:09:43.000Z"
+    },
+    {
+      "id": "229048",
+      "title": "VISA持卡人最新羊毛 - GigSky × Visa 活动免费领取全球 eSIM 流量（最高达25G）",
+      "summary": "手上有Visa卡的先别急着买流量！GigSky官方合作，符合条件的亚太区（含港台等）Visa卡可免费领取全球流量，覆盖175+国家和地区（含中国大陆、日韩、美欧等），落地即用。各卡别权益（以App实际验证为准）Infi…",
+      "url": "https://www.nodeseek.com/post-1130660-1",
       "tag": "有条件领",
       "obtain": "conditional",
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-15T05:03:42.000Z"
+    },
+    {
+      "id": "228804",
+      "title": "领过 仙剑奇侠传四：重制 实体版的 记得更新地址",
+      "summary": "等了3年终于要发货了(查了下6周年活动是2023的事了) 印象中原本说会发到预设地址，现在来信变成要在12/31前更新，不然不算，记得上去更新一下",
+      "url": "https://keylol.com/t1058143-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-15T04:15:36.000Z"
+    },
+    {
+      "id": "228427",
+      "title": "【送】DataWave 香港 Standard 1H 0.5G",
+      "summary": "【送】DataWave 香港 Standard 1H 0.5G",
+      "url": "https://t.me/s/nodeseekc/1078777",
+      "tag": "直接白嫖",
+      "obtain": "free",
       "source": "TG 极客好价",
-      "publishedAt": "2026-12-14T08:23:48.000Z"
+      "publishedAt": "2026-12-15T03:16:30.000Z"
     },
     {
-      "id": "223096",
-      "title": "【开发者自荐】图个明白，我做了个能当白板用的免费脑图软件（Windows）",
-      "summary": "软件名称 图个明白 · Map It Out 一句简介 一款受 XMind 和 Excalidraw 启发的免费脑图软件。 应用平台 Windows x64，中文界面，不用注册，装好就能画。 推荐类型 【开发者自荐】 …",
-      "url": "https://meta.appinn.net/t/topic/98683",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "小众软件",
-      "publishedAt": "2026-12-14T07:44:15.000Z"
-    },
-    {
-      "id": "222845",
-      "title": "阿里云ECS免费试用个人300元可用3个月",
-      "summary": "阿里云轻量应用服务器个人可以免费试用1个月。这个不冲突用完还可以领ECS个人试用300额度，费用可以用最低档0.123元/小时，能用3个月。这个能选香港服务器，费用高点。 5 个帖子 - 4 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3359137",
+      "id": "228401",
+      "title": "GLM Coding Plan 七天体验卡，佬友们自取",
+      "summary": "我在用 GLM Coding Plan 大幅提升开发效率，赠你 7 天 AI 编程体验卡，支持最新 GLM-5.4，一起试试吧： 智谱丨BigModel 平台 7 个帖子 - 7 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3363778",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-14T07:36:08.000Z"
-    },
-    {
-      "id": "222851",
-      "title": "云码连续调用领积分",
-      "summary": "console.jfbym.com 云码-自动验证码识别平台_验证码识别API接口_免费验证码软件 云码免费自动验证码识别软件平台通过python、JAVA、GO、PHP自动验证码识别模型算法库提供：在线普通图片、滑动…",
-      "url": "https://linux.do/t/topic/3358632",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-14T06:36:36.000Z"
-    },
-    {
-      "id": "222976",
-      "title": "今天你一定要入库！10款免费游戏推荐+6款限时免费 入库永久收藏",
-      "summary": "Steam PC游戏 距离冬促还有四天，大家在等待冬促的时候可以先领一些免费游戏玩玩，等到冬促有好价再出手，今天给大家整理了10款免费游戏推荐和限时免费的喜加一游戏整理，感兴趣的小伙伴可以看看，要是喜欢的小伙伴多，我之…",
-      "url": "https://www.xiaoheihe.cn/app/bbs/link/199398878",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "xiaoheihe search",
-      "publishedAt": "2026-12-14T06:25:36.000Z"
+      "publishedAt": "2026-12-15T03:13:21.000Z"
     }
   ]
 };
