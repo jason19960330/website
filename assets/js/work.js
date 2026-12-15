@@ -3,8 +3,8 @@
  *  work.js —— 工作经历页逻辑层
  * ============================================================================
  *  独立挂载 #work-app，不依赖首页 app.js（首页已改为生活年表）。
- *  内容全部来自 data.js；这里只放主题切换与「五段式 Case」的三组创作文案。
- *  数值一律沿用简历里可核对的口径，不另造数字。
+ *  内容全部来自 data.js；这里负责主题切换、滚动目录高亮、要点小标题切分
+ *  与「五段式 Case」的三组创作文案。数值一律沿用简历里可核对的口径，不另造数字。
  * ============================================================================
  */
 (function () {
@@ -20,11 +20,20 @@
   var onUnmounted = VueNS.onUnmounted;
   var THEME_KEY = 'site.theme';
 
+  var TOC_ITEMS = [
+    { id: 'experience', label: '01 工作经历' },
+    { id: 'projects',   label: '02 项目案例' },
+    { id: 'skills',     label: '03 技能工具' },
+    { id: 'education',  label: '04 教育证书' }
+  ];
+
   var theme = ref(document.documentElement.classList.contains('dark') ? 'dark' : 'light');
 
-  /* ---------------- 滚动进度与返回顶部 ---------------- */
+  /* ---------------- 滚动进度、目录高亮与返回顶部 ---------------- */
   var scrollProgress = ref(0);
   var showTop = ref(false);
+  var activeSec = ref(TOC_ITEMS[0].id);
+  var spyObserver = null;
 
   function onScroll() {
     var scrollTop = window.scrollY || document.documentElement.scrollTop;
@@ -34,9 +43,38 @@
     showTop.value = scrollTop > 360;
   }
 
+  function jumpSec(id) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    activeSec.value = id;
+    if (typeof el.scrollIntoView === 'function') {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } else {
+      window.scrollTo({ top: el.getBoundingClientRect().top + (window.scrollY || 0) - 72, behavior: 'smooth' });
+    }
+  }
+
   function toTop() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
+
+  /* 经历 / 项目要点「小标题：正文」切分，便于 HR 扫读抓重点 */
+  function splitBullet(text) {
+    var s = String(text || '');
+    var idx = s.indexOf('：');
+    if (idx > 1 && idx <= 24) {
+      var prefix = s.slice(0, idx + 1);
+      if (!/[。！？；,.]/.test(prefix)) {
+        return { lead: prefix, rest: s.slice(idx + 1).trimStart() };
+      }
+    }
+    return { lead: '', rest: s };
+  }
+
+  /* 过滤掉 toolStack 里的「语言能力」，避免和「04 教育与证书」里的语言栏重复 */
+  var workToolStack = (CONFIG.toolStack || []).filter(function (cat) {
+    return cat && cat.title !== '语言能力';
+  });
 
   /* 技能条配色：与 resume.js / app.js 同一组色板，按 skillGroups[].color 取色 */
   var BAR_COLORS = {
@@ -100,11 +138,23 @@
         onMounted(function () {
           window.addEventListener('scroll', onScroll, { passive: true });
           onScroll();
+          if ('IntersectionObserver' in window) {
+            spyObserver = new IntersectionObserver(function (entries) {
+              entries.forEach(function (e) {
+                if (e.isIntersecting) activeSec.value = e.target.id;
+              });
+            }, { rootMargin: '-25% 0px -65% 0px' });
+            TOC_ITEMS.forEach(function (item) {
+              var el = document.getElementById(item.id);
+              if (el) spyObserver.observe(el);
+            });
+          }
         });
       }
       if (typeof onUnmounted === 'function') {
         onUnmounted(function () {
           window.removeEventListener('scroll', onScroll);
+          if (spyObserver) spyObserver.disconnect();
         });
       }
 
@@ -113,13 +163,17 @@
         timeline: CONFIG.timeline,
         projects: CONFIG.projects,
         skillGroups: CONFIG.skillGroups,
-        toolStack: CONFIG.toolStack,
+        toolStack: workToolStack,
         education: CONFIG.education,
         honors: CONFIG.honors,
         languages: CONFIG.languages,
         caseReframe: caseReframe,
         caseReview: caseReview,
         caseMetrics: caseMetrics,
+        tocItems: TOC_ITEMS,
+        activeSec: activeSec,
+        jumpSec: jumpSec,
+        splitBullet: splitBullet,
         barColor: barColor,
         theme: theme,
         toggleTheme: toggleTheme,
