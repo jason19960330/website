@@ -7,8 +7,38 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-16T14:13:21.933Z",
+  "updatedAt": "2026-12-16T22:20:08.585Z",
   "items": [
+    {
+      "id": "240928",
+      "title": "免费 VPS 更新了，数量不多，看到速去",
+      "summary": "dash.neoheberg.fr Connexion · NeoHeberg Connecte-toi à ton compte NeoHeberg pour gérer tes serveurs, ton sold…",
+      "url": "https://linux.do/t/topic/3375461",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "linuxdo develop",
+      "publishedAt": "2026-12-16T20:22:43.000Z"
+    },
+    {
+      "id": "240503",
+      "title": "新鲜出炉的muse邀请码",
+      "summary": "新鲜出炉的muse邀请码",
+      "url": "https://t.me/s/nodeseekc/1083167",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-16T16:45:57.000Z"
+    },
+    {
+      "id": "240233",
+      "title": "【限免】Three Routes 路线规划终身 Pro $0，免费领到 12 月 31 日（美区）",
+      "summary": "路线规划 App Three Routes 正在免费送终身 Pro：美区商店页内购 Lifetime Pro 显示 $0.00，应用描述写明免费至 2026 年 12 月 31 日。发稿前已复核，价格仍是 $0。 怎么…",
+      "url": "https://www.nodeloc.com/t/122613",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-16T15:36:11.000Z"
+    },
     {
       "id": "239662",
       "title": "速领免费永久域名 实测可绑定CF托管",
@@ -20,44 +50,14 @@ window.WOOL_DATA = {
       "publishedAt": "2026-12-16T14:10:37.000Z"
     },
     {
-      "id": "239185",
-      "title": "《全境封锁2》DLC「纽约军阀」免费游玩",
-      "summary": "2026年12月17日-2027年1月7日，《全境封锁2》将举行「极光活动」。 活动期间，所有《全境封锁2》玩家可免费游玩本作的DLC「纽约军阀」。 该DLC包含10个奖杯/成就。 消息来源：《全境封锁》官方X 编译：…",
-      "url": "https://keylol.com/t1058262-1-1",
+      "id": "240665",
+      "title": "Epic喜加6！联想喜加1！Steam喜加N！Epic每日连送即将开始！",
+      "summary": "Epic平台 PC游戏 周末玩点啥 活动 steam游戏 热门 大家好，我是奥利奥。 Steam、Epic，Lenovo喜加一汇总！附领取链接！ 由于变成了冬令时，原本礼拜四23更新的Epic喜加一，也会延后1小时，到…",
+      "url": "https://www.xiaoheihe.cn/app/bbs/link/199627636",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-16T12:39:24.000Z"
-    },
-    {
-      "id": "239087",
-      "title": "智谱七天体验卡领取",
-      "summary": "免费7天体验卡领取👉https://bigmodel.cn/activity/trial-card/PLVMQERNTK仅限GLMCodingPlan新用户",
-      "url": "https://www.nodeseek.com/post-1134660-1",
-      "tag": "含兑换码",
-      "obtain": "conditional",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-16T12:37:04.000Z"
-    },
-    {
-      "id": "238567",
-      "title": "白嫖 5GB 磁盘 + 自定义域名！极简探针免费部署，Cloady 与 Railway 小白级教程",
-      "summary": "白嫖 5GB 磁盘 + 自定义域名！极简探针免费部署，Cloady 与 Railway 小白级教程",
-      "url": "https://t.me/s/nodeseekc/1082481",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-16T10:50:25.000Z"
-    },
-    {
-      "id": "231379",
-      "title": "SnapTube Pro v7.70.1.77073001 for Android 直装 VIP 高级版 —— 一…",
-      "summary": "很多机友都一直在找油管下载神器，今天就给带来一款这样的应用 —— SnapTube Pro「YouTuBe下载 […]",
-      "url": "https://www.yxssp.com/58925.html",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "rss yxssp",
-      "publishedAt": "2026-12-16T09:40:51.000Z"
+      "source": "xiaoheihe search",
+      "publishedAt": "2026-12-16T13:29:48.000Z"
     }
   ]
 };
