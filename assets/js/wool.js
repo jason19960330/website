@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-15T06:32:45.061Z",
+  "updatedAt": "2026-12-16T02:38:02.943Z",
   "items": [
     {
-      "id": "229153",
-      "title": "茶百道8折优惠码一个，先到先得",
-      "summary": "CBD2814135710832110806 只有一个，先到先得，自行去茶百道小程序兑换",
-      "url": "https://www.nodeloc.com/t/122345",
-      "tag": "含兑换码",
-      "obtain": "free",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-15T05:09:43.000Z"
+      "id": "234782",
+      "title": "今天（12.16周三）薅羊毛全攻略：农行50元刷卡金 + 16元数币红包",
+      "summary": "本文整理12月16日（周三）当天仍可参与 的银行与平台羊毛活动，按「今日重点 → 按时段蹲点 → 每日可玩 → 每日打卡」排列。今天既是每月16日、又是周三，因此「每月16日」「每周三」「每日」三类活动均可参与。参与入…",
+      "url": "https://post.smzdm.com/p/al343wz0",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "什么值得买",
+      "publishedAt": "2026-12-16T09:09:22.000Z"
     },
     {
-      "id": "229048",
-      "title": "VISA持卡人最新羊毛 - GigSky × Visa 活动免费领取全球 eSIM 流量（最高达25G）",
-      "summary": "手上有Visa卡的先别急着买流量！GigSky官方合作，符合条件的亚太区（含港台等）Visa卡可免费领取全球流量，覆盖175+国家和地区（含中国大陆、日韩、美欧等），落地即用。各卡别权益（以App实际验证为准）Infi…",
-      "url": "https://www.nodeseek.com/post-1130660-1",
+      "id": "235149",
+      "title": "muse免费领6B",
+      "summary": "",
+      "url": "https://www.nodeseek.com/post-1133184-1",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "NodeSeek",
-      "publishedAt": "2026-12-15T05:03:42.000Z"
+      "publishedAt": "2026-12-16T02:06:30.000Z"
     },
     {
-      "id": "228804",
-      "title": "领过 仙剑奇侠传四：重制 实体版的 记得更新地址",
-      "summary": "等了3年终于要发货了(查了下6周年活动是2023的事了) 印象中原本说会发到预设地址，现在来信变成要在12/31前更新，不然不算，记得上去更新一下",
-      "url": "https://keylol.com/t1058143-1-1",
+      "id": "234720",
+      "title": "《饥荒联机版》寻宝盛宴第十五天，今天为点数",
+      "summary": "活动网址：https://findersfeast.klei.com/ 今天奖励为600科雷点数 ①先点红圈椰子、绳子、火药 ②点篮圈一本 ③点绿圈合成出来的椰弹或者绿圈的打火机都行 合成的椰弹 第一天：https:/…",
+      "url": "https://keylol.com/t1058220-1-1",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "其乐 Keylol",
-      "publishedAt": "2026-12-15T04:15:36.000Z"
+      "publishedAt": "2026-12-16T00:44:09.000Z"
     },
     {
-      "id": "228427",
-      "title": "【送】DataWave 香港 Standard 1H 0.5G",
-      "summary": "【送】DataWave 香港 Standard 1H 0.5G",
-      "url": "https://t.me/s/nodeseekc/1078777",
+      "id": "234721",
+      "title": "【Epic Games】發行商限免《亡靈信使》",
+      "summary": "[k0]發行商限免 《Courier of the Dead》[/k0] [k2]🔍 前期提要[/k2] [k2]💬 想說的話[/k2] [/td][/tr] [/table][/td][/tr] [/table]…",
+      "url": "https://keylol.com/t1058219-1-1",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-15T03:16:30.000Z"
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-16T00:38:21.000Z"
     },
     {
-      "id": "228401",
-      "title": "GLM Coding Plan 七天体验卡，佬友们自取",
-      "summary": "我在用 GLM Coding Plan 大幅提升开发效率，赠你 7 天 AI 编程体验卡，支持最新 GLM-5.4，一起试试吧： 智谱丨BigModel 平台 7 个帖子 - 7 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3363778",
+      "id": "234731",
+      "title": "苹果推出 Apple Watch 新年挑战赛，连续 7 天合上三环就能赢走奖章",
+      "summary": "IT之家 12 月 16 日消息，科技媒体 MacRumors 昨日（12 月 15 日）发布博文， 报道称苹果将于 2027 年 1 月 1 日（星期五）启动“迎新年”Apple Watch 活动挑战赛，今年恰逢该挑…",
+      "url": "https://www.ithome.com/1/042/547.htm",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-15T03:13:21.000Z"
+      "source": "rss ithome",
+      "publishedAt": "2026-12-16T00:28:39.000Z"
     }
   ]
 };
