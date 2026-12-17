@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-17T02:46:25.334Z",
+  "updatedAt": "2026-12-17T09:40:05.637Z",
   "items": [
     {
-      "id": "241951",
-      "title": "Google Vids 限时免费生成 25 个 AI 视频",
-      "summary": "https://aimodeldb.com/zh/news/3551aea7-3d42-4aec-9d3e-2cf115072950",
-      "url": "https://www.nodeseek.com/post-1135570-1",
+      "id": "243513",
+      "title": "年底恋综散在3个平台，该开哪个会员？先算这个数",
+      "summary": "年底恋综散在3个平台，该开哪个会员？先算这个数12月一入坑就懂了：恋综粉的钱包正在被几家平台会员分头收割。腾讯视频的《日落时分说爱你2》11月16日起SVIP每周一、周二中午更新，VIP晚一天解锁。50+的哥姐谈的是\"…",
+      "url": "https://post.smzdm.com/p/awwm87p4",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-17T02:15:35.000Z"
+      "source": "什么值得买",
+      "publishedAt": "2026-12-17T14:47:25.000Z"
     },
     {
-      "id": "241865",
-      "title": "【1024proxy 福利加场】CDK 今天继续发，免实名直接用 🎁",
-      "summary": "老哥们好，上一篇发完还有人没领到，今天再开一轮 👇 先说下 1024proxy 是啥 做代理 IP 的服务，全球多地区线路，住宅 + 机房资源都有，HTTP / SOCKS5 都支持。IP 池更新勤，日常跑采集、跨境…",
-      "url": "https://www.nodeloc.com/t/122649",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-17T01:51:30.000Z"
-    },
-    {
-      "id": "241687",
-      "title": "阿里云-云工开物学生 300 元代金券",
-      "summary": "阿里云高校用云支持计划「云工开物」，学生完成认证后领 300 元无门槛抵扣金，每 12 个月一张。 额度：300 元抵扣金，每 12 个月一张，券 1 年内有效 抵扣：百炼推理、训练、部署，Wan 等 3 款模型除外 …",
-      "url": "https://www.nodeloc.com/t/122648",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-17T01:29:23.000Z"
-    },
-    {
-      "id": "241612",
-      "title": "今日移动话费口令-",
-      "summary": "打开中国移动APP-下方点击“灵犀”-发送口令“滋补好滋味”",
-      "url": "https://www.nodeseek.com/post-1135424-1",
+      "id": "242137",
+      "title": "科大讯飞白送的AI临时工：每天5000积分能薅，但3个坑先看清",
+      "summary": "最近讯飞圈子里，大家在传一张免费饭票——Loomy。装机教程、积分兑换码、薅羊毛脚本在小红书和B站刷屏，也有人今天一早撞上门户502，直接开摆。它到底是个啥，这顿白嫖值不值得去？先说结论：值得试，但别当长期饭票吃。先认…",
+      "url": "https://post.smzdm.com/p/a3mrlv85",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-17T01:15:55.000Z"
+      "source": "什么值得买",
+      "publishedAt": "2026-12-17T10:46:19.000Z"
     },
     {
-      "id": "241507",
-      "title": "网易云会员，最多七天",
-      "summary": "1http:/$RbeUJz3625d1b5$【復淛整段文案并咑閞「网易云音乐」，领免费会员】 黑胶邀请官 _***w 送你网易云音乐12月黑胶会员卡，领取享20+会员权益。 https://163cn.tv/bnpd…",
-      "url": "https://linux.do/t/topic/3376005",
+      "id": "243739",
+      "title": "muse词元兑换机器人有加入频到就送，有每日签到的，也有也有拉新就送的",
+      "summary": "Telegram签到送Muse词元机器人-我的专属邀请链接（2026-12-17收集，共15个机器人，15个有链接）muse助力机器人：https://t.me/XiaoFeng_shopBot?start=ref_5…",
+      "url": "https://www.nodeseek.com/post-1136233-1",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-17T07:25:21.000Z"
+    },
+    {
+      "id": "243422",
+      "title": "（十七公益）17号free生图GPT 2w+",
+      "summary": "站点地址： https://gpt4c.552500.xyz 单key：额度为对话50次+50次生图（支持api调用）限制并发4 （领取的尽快使用！2天左右清一次key，勿囤） 支持模型：2.5系列、2.6系列（支持p…",
+      "url": "https://linux.do/t/topic/3378460",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-17T06:35:27.000Z"
+    },
+    {
+      "id": "243299",
+      "title": "再送两个Muse 10亿token号",
+      "summary": "刚才送了9个大家都还挺热情的刚才又注册了两个送给大家“记得换绑邮箱哦” “ https://mail.railgun.cv:8599/s/40vrnDTzEhYl_IAVUGIpPQ ” “ 邮箱邮件 ” 追加一个“ …",
+      "url": "https://linux.do/t/topic/3378291",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-17T00:56:38.000Z"
+      "publishedAt": "2026-12-17T06:16:00.000Z"
     }
   ]
 };
