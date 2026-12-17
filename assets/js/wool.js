@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-17T09:40:05.637Z",
+  "updatedAt": "2026-12-17T16:29:29.223Z",
   "items": [
     {
-      "id": "243513",
-      "title": "年底恋综散在3个平台，该开哪个会员？先算这个数",
-      "summary": "年底恋综散在3个平台，该开哪个会员？先算这个数12月一入坑就懂了：恋综粉的钱包正在被几家平台会员分头收割。腾讯视频的《日落时分说爱你2》11月16日起SVIP每周一、周二中午更新，VIP晚一天解锁。50+的哥姐谈的是\"…",
-      "url": "https://post.smzdm.com/p/awwm87p4",
+      "id": "244739",
+      "title": "《流放之路2》免费了，95.8万人同时在线，但我劝你先别下",
+      "summary": "《流放之路2》免费了，95.8万人同时在线，但我劝你先别下12月11日国际服、12月12日国服《流放之路：降临》，《流放之路2》的1.0正式版直接永久免费——本体加后续所有赛季，零元。搁两年前，进这个门的门票是支持包；…",
+      "url": "https://post.smzdm.com/p/avgvl6o9",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "什么值得买",
-      "publishedAt": "2026-12-17T14:47:25.000Z"
+      "publishedAt": "2026-12-17T17:45:33.000Z"
     },
     {
-      "id": "242137",
-      "title": "科大讯飞白送的AI临时工：每天5000积分能薅，但3个坑先看清",
-      "summary": "最近讯飞圈子里，大家在传一张免费饭票——Loomy。装机教程、积分兑换码、薅羊毛脚本在小红书和B站刷屏，也有人今天一早撞上门户502，直接开摆。它到底是个啥，这顿白嫖值不值得去？先说结论：值得试，但别当长期饭票吃。先认…",
-      "url": "https://post.smzdm.com/p/a3mrlv85",
+      "id": "246928",
+      "title": "EPIC第二款 沙石镇时光",
+      "summary": "EPIC第二款 沙石镇时光",
+      "url": "https://t.me/s/nodeseekc/1085281",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-17T10:46:19.000Z"
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-17T16:01:42.000Z"
     },
     {
-      "id": "243739",
-      "title": "muse词元兑换机器人有加入频到就送，有每日签到的，也有也有拉新就送的",
-      "summary": "Telegram签到送Muse词元机器人-我的专属邀请链接（2026-12-17收集，共15个机器人，15个有链接）muse助力机器人：https://t.me/XiaoFeng_shopBot?start=ref_5…",
-      "url": "https://www.nodeseek.com/post-1136233-1",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-17T07:25:21.000Z"
-    },
-    {
-      "id": "243422",
-      "title": "（十七公益）17号free生图GPT 2w+",
-      "summary": "站点地址： https://gpt4c.552500.xyz 单key：额度为对话50次+50次生图（支持api调用）限制并发4 （领取的尽快使用！2天左右清一次key，勿囤） 支持模型：2.5系列、2.6系列（支持p…",
-      "url": "https://linux.do/t/topic/3378460",
+      "id": "246966",
+      "title": "【Epic Games 手機】限時免費領取《黑暗牧場》",
+      "summary": "💬 想說的話等下在開始領唷 的說 >< 🔗 一鍵領取｜首先登入網址｜全部領取《黑暗牧場》｜Android／iOS 🎁 福利資訊🎮《黑暗牧場》⛔無效地區｜無 ⏰ 日期｜北京時間 12 月 18 日 00:00 -…",
+      "url": "https://keylol.com/t1058372-1-1",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-17T06:35:27.000Z"
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-17T15:58:24.000Z"
     },
     {
-      "id": "243299",
-      "title": "再送两个Muse 10亿token号",
-      "summary": "刚才送了9个大家都还挺热情的刚才又注册了两个送给大家“记得换绑邮箱哦” “ https://mail.railgun.cv:8599/s/40vrnDTzEhYl_IAVUGIpPQ ” “ 邮箱邮件 ” 追加一个“ …",
-      "url": "https://linux.do/t/topic/3378291",
+      "id": "246948",
+      "title": "Epic 游戏商城 2026 圣诞 15 连送第二弹：《沙石镇时光》24 小时内免费领，Steam 国区 98 元",
+      "summary": "IT之家 12 月 17 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，第二款神秘游戏现已揭晓，为《 沙石镇时光 》，24 小时（IT之家注：12 月 18 日 0 时至 24 时）免费领取…",
+      "url": "https://www.ithome.com/1/043/780.htm",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-17T06:16:00.000Z"
+      "source": "rss ithome",
+      "publishedAt": "2026-12-17T15:28:19.000Z"
+    },
+    {
+      "id": "246689",
+      "title": "【gleam.io】完成任务免费领取《Social Credit Simulator》",
+      "summary": "https://gleam.io/Mtu0w/free-steam-keys-of-social-credit-simulator [sframe]2207070[/sframe] +1，有卡",
+      "url": "https://keylol.com/t1058364-1-1",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-17T14:54:27.000Z"
     }
   ]
 };
