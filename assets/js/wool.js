@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-16T22:20:08.585Z",
+  "updatedAt": "2026-12-17T02:46:25.334Z",
   "items": [
     {
-      "id": "240928",
-      "title": "免费 VPS 更新了，数量不多，看到速去",
-      "summary": "dash.neoheberg.fr Connexion · NeoHeberg Connecte-toi à ton compte NeoHeberg pour gérer tes serveurs, ton sold…",
-      "url": "https://linux.do/t/topic/3375461",
+      "id": "241951",
+      "title": "Google Vids 限时免费生成 25 个 AI 视频",
+      "summary": "https://aimodeldb.com/zh/news/3551aea7-3d42-4aec-9d3e-2cf115072950",
+      "url": "https://www.nodeseek.com/post-1135570-1",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "linuxdo develop",
-      "publishedAt": "2026-12-16T20:22:43.000Z"
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-17T02:15:35.000Z"
     },
     {
-      "id": "240503",
-      "title": "新鲜出炉的muse邀请码",
-      "summary": "新鲜出炉的muse邀请码",
-      "url": "https://t.me/s/nodeseekc/1083167",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-16T16:45:57.000Z"
-    },
-    {
-      "id": "240233",
-      "title": "【限免】Three Routes 路线规划终身 Pro $0，免费领到 12 月 31 日（美区）",
-      "summary": "路线规划 App Three Routes 正在免费送终身 Pro：美区商店页内购 Lifetime Pro 显示 $0.00，应用描述写明免费至 2026 年 12 月 31 日。发稿前已复核，价格仍是 $0。 怎么…",
-      "url": "https://www.nodeloc.com/t/122613",
+      "id": "241865",
+      "title": "【1024proxy 福利加场】CDK 今天继续发，免实名直接用 🎁",
+      "summary": "老哥们好，上一篇发完还有人没领到，今天再开一轮 👇 先说下 1024proxy 是啥 做代理 IP 的服务，全球多地区线路，住宅 + 机房资源都有，HTTP / SOCKS5 都支持。IP 池更新勤，日常跑采集、跨境…",
+      "url": "https://www.nodeloc.com/t/122649",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "NodeLoc",
-      "publishedAt": "2026-12-16T15:36:11.000Z"
+      "publishedAt": "2026-12-17T01:51:30.000Z"
     },
     {
-      "id": "239662",
-      "title": "速领免费永久域名 实测可绑定CF托管",
-      "summary": "废话不多说 到网站 Yunamo · Your dynamo starts with a name 选择心仪的域名 注意有些域名后缀不能托管到CF最好先去实测一下 选择好域名 选择终身优惠码 实付0就可以去确认 不绑卡…",
-      "url": "https://linux.do/t/topic/3374379",
+      "id": "241687",
+      "title": "阿里云-云工开物学生 300 元代金券",
+      "summary": "阿里云高校用云支持计划「云工开物」，学生完成认证后领 300 元无门槛抵扣金，每 12 个月一张。 额度：300 元抵扣金，每 12 个月一张，券 1 年内有效 抵扣：百炼推理、训练、部署，Wan 等 3 款模型除外 …",
+      "url": "https://www.nodeloc.com/t/122648",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-17T01:29:23.000Z"
+    },
+    {
+      "id": "241612",
+      "title": "今日移动话费口令-",
+      "summary": "打开中国移动APP-下方点击“灵犀”-发送口令“滋补好滋味”",
+      "url": "https://www.nodeseek.com/post-1135424-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-17T01:15:55.000Z"
+    },
+    {
+      "id": "241507",
+      "title": "网易云会员，最多七天",
+      "summary": "1http:/$RbeUJz3625d1b5$【復淛整段文案并咑閞「网易云音乐」，领免费会员】 黑胶邀请官 _***w 送你网易云音乐12月黑胶会员卡，领取享20+会员权益。 https://163cn.tv/bnpd…",
+      "url": "https://linux.do/t/topic/3376005",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-16T14:10:37.000Z"
-    },
-    {
-      "id": "240665",
-      "title": "Epic喜加6！联想喜加1！Steam喜加N！Epic每日连送即将开始！",
-      "summary": "Epic平台 PC游戏 周末玩点啥 活动 steam游戏 热门 大家好，我是奥利奥。 Steam、Epic，Lenovo喜加一汇总！附领取链接！ 由于变成了冬令时，原本礼拜四23更新的Epic喜加一，也会延后1小时，到…",
-      "url": "https://www.xiaoheihe.cn/app/bbs/link/199627636",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "xiaoheihe search",
-      "publishedAt": "2026-12-16T13:29:48.000Z"
+      "publishedAt": "2026-12-17T00:56:38.000Z"
     }
   ]
 };
