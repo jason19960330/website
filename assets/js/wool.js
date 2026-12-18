@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-18T05:52:47.130Z",
+  "updatedAt": "2026-12-18T12:32:55.669Z",
   "items": [
     {
-      "id": "249803",
-      "title": "Epic 免费游戏 2026-12-18",
-      "summary": "电脑游戏： https://store.epicgames.com/zh-CN/p/my-time-at-sandrock 《My Time at Sandrock》 手机游戏： https://store.epicg…",
-      "url": "https://meta.appinn.net/t/topic/99113",
+      "id": "251040",
+      "title": "鬼武者免费新铠撞脸源义经，卡普空还给一闪开了公益课",
+      "summary": "被骂了三个月\"一闪太迷惑\"，卡普空这次真坐不住了。这一周《鬼武者：剑之道》连着干了两件事：白送一套新铠甲，白开一门新课。先说白送的。为庆祝全球销量破200万，12月15日起官方给全平台玩家发了宫本武藏装束\"鬼之大铠\"，…",
+      "url": "https://post.smzdm.com/p/ak8ow4x9",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "小众软件",
-      "publishedAt": "2026-12-18T05:30:30.000Z"
+      "source": "什么值得买",
+      "publishedAt": "2026-12-18T16:25:50.000Z"
     },
     {
-      "id": "249676",
-      "title": "【开发者自荐】PAWZA：把自家猫狗照片做成方块的三消游戏（Android）",
-      "summary": "大家好，我是 Dobi Tech 的开发者，来自以色列。我不会说中文，下面这段介绍是借助 AI 翻译成中文的，如果有表达不当的地方请见谅。英文原文放在最后。 软件名称 PAWZA 一句简介 一款以猫狗为主题的三消解谜游…",
-      "url": "https://meta.appinn.net/t/topic/99112",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "小众软件",
-      "publishedAt": "2026-12-18T04:59:33.000Z"
-    },
-    {
-      "id": "249680",
-      "title": "【开发者自荐】不想给 UU 远程开会员？BiuBiuDesk：近百台服务器免费，4K 60 帧也免费",
-      "summary": "软件名称 BiuBiuDesk 一句简介 免费的远程桌面：近百台中继服务器免费用，UU 远程会员才给的 4K、60 帧、虚拟屏、隐私屏，这里也全免费。 应用平台 Windows MacOS iOS（iOS 16 及以上…",
-      "url": "https://meta.appinn.net/t/topic/99105",
+      "id": "252431",
+      "title": "🎁 免费 Perplexity Pro（2 个月）+ 3,000 点数 ⚡️留档",
+      "summary": "•2个月PerplexityPro会员资格（价值40美元）•3,000点数奖励（价值30美元）⚠️资格和限制：•需要一台符合条件的NVIDIARTXSparkPC（ASUSProArt、MSIPrestige、Dell…",
+      "url": "https://www.nodeseek.com/post-1139449-1",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "小众软件",
-      "publishedAt": "2026-12-18T04:56:40.000Z"
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-18T12:16:36.000Z"
     },
     {
-      "id": "249621",
-      "title": "免费瞪500刀GPT生图key",
-      "summary": "url:https://api.lowseek.ai/v1 key:sk-a7e738aad48797809088b082c71d5a90c285e2ac77195e6f513d351459c3af01",
-      "url": "https://www.nodeloc.com/t/122831",
+      "id": "252254",
+      "title": "26-12-18 21点 ZCODE周末赛博鸡蛋，1亿 GLM-5.4 TOKEN",
+      "summary": "",
+      "url": "https://keylol.com/t1058486-1-1",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-18T11:29:37.000Z"
+    },
+    {
+      "id": "252257",
+      "title": "【Fanatical】地區限定再次限量免費領取《呼吸邊緣》",
+      "summary": "https://www.fanatical.com/game/breathedge 以前領過的人，就不能重新在領了唷的說 >",
+      "url": "https://keylol.com/t1058482-1-1",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-18T11:09:24.000Z"
+    },
+    {
+      "id": "252046",
+      "title": "蚂蚁数科 蚂蚁集团旗下大模型平台 国产模型免费使用",
+      "summary": "蚂蚁数科 蚂蚁集团旗下大模型平台 国产模型免费使用",
+      "url": "https://t.me/s/nodeseekc/1086979",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-18T04:30:43.000Z"
-    },
-    {
-      "id": "249573",
-      "title": "再送20个未填邀请码muse号",
-      "summary": "https://xiaobaibot.cv/gift 已上20个未填写邀请码的号，每人限点一次领取。上号最好用日本ip登录。",
-      "url": "https://www.nodeloc.com/t/122830",
-      "tag": "含兑换码",
-      "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-18T04:29:11.000Z"
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-18T10:57:58.000Z"
     }
   ]
 };
