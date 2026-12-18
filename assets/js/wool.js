@@ -7,8 +7,48 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-17T20:45:17.609Z",
+  "updatedAt": "2026-12-18T00:28:42.914Z",
   "items": [
+    {
+      "id": "247846",
+      "title": "微软 XBOX 上线“假日福利”，XGP 会员可免费游玩 6 款 B 社游戏部分 DLC",
+      "summary": "IT之家 12 月 18 日消息，微软宣布为旗下 6 款 B 社游戏新增 XBOX Game Pass“假日福利”专属权益，涵盖《星空》《毁灭战士：永恒》《掠食》等作品，玩家只要订阅了 XBOX Game Pass 服…",
+      "url": "https://www.ithome.com/1/043/795.htm",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "rss ithome",
+      "publishedAt": "2026-12-17T22:49:56.000Z"
+    },
+    {
+      "id": "247806",
+      "title": "喜加一 | EPIC 限免（12.18）「沙石镇时光」",
+      "summary": "​​​​ My Time at Sandrock「沙石镇时光」 注：领取截止！12/19，0:00 链接 1 个帖子 - 1 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3382104",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-17T22:37:08.000Z"
+    },
+    {
+      "id": "247741",
+      "title": "【gamesforfarm】#206 完成任务免费领取《Catch the Turtle》",
+      "summary": "",
+      "url": "https://keylol.com/t1058417-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-17T21:52:15.000Z"
+    },
+    {
+      "id": "247654",
+      "title": "极简抓抓 抓图获取坐标、尺寸工具 支持缩放比例",
+      "summary": "F1/Ctrl+F1：全局截图（任何窗口可用） 左键/Enter：保存点 (Enter回车键也能保存点) 双击单元格：复制数值 鼠标右击单元格：删除某行 滚轮平移：Shift+滚轮(横向移动) 滚轮缩放：Ctrl+滚轮…",
+      "url": "https://www.52pojie.cn/thread-2143169-1-1.html",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "吾爱破解",
+      "publishedAt": "2026-12-17T19:06:35.000Z"
+    },
     {
       "id": "247469",
       "title": "【Steam】限時免費領取 DLC《Train Sim World® 7》Metrolink Holiday Tr…",
@@ -18,46 +58,6 @@ window.WOOL_DATA = {
       "obtain": "free",
       "source": "其乐 Keylol",
       "publishedAt": "2026-12-17T18:51:33.000Z"
-    },
-    {
-      "id": "247425",
-      "title": "【Steam】限時免費領取 DLC 《Train Simulator Classic》The Holiday Ex…",
-      "summary": "https://store.steampowered.com/app/222621/The_Holiday_Express/ [sframe]222621[/sframe]",
-      "url": "https://keylol.com/t1058389-1-1",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-17T18:11:47.000Z"
-    },
-    {
-      "id": "247340",
-      "title": "【Steam】冬季特賣2026 貼紙免費 x3",
-      "summary": "https://store.steampowered.com/explore?dq=widget 🖥️ 需 ASF Enhance",
-      "url": "https://keylol.com/t1058385-1-1",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-17T17:51:09.000Z"
-    },
-    {
-      "id": "244739",
-      "title": "《流放之路2》免费了，95.8万人同时在线，但我劝你先别下",
-      "summary": "《流放之路2》免费了，95.8万人同时在线，但我劝你先别下12月11日国际服、12月12日国服《流放之路：降临》，《流放之路2》的1.0正式版直接永久免费——本体加后续所有赛季，零元。搁两年前，进这个门的门票是支持包；…",
-      "url": "https://post.smzdm.com/p/avgvl6o9",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-17T17:45:33.000Z"
-    },
-    {
-      "id": "247285",
-      "title": "【alienwarearena】免费领取战舰世界游戏内奖励",
-      "summary": "https://na.alienwarearena.com/ucf/show/2176917/boards/contest-and-giveaways-global/Giveaway/world-of-warships…",
-      "url": "https://keylol.com/t1058381-1-1",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-17T17:08:46.000Z"
     }
   ]
 };
