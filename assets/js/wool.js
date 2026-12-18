@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-18T00:28:42.914Z",
+  "updatedAt": "2026-12-18T05:52:47.130Z",
   "items": [
     {
-      "id": "247846",
-      "title": "微软 XBOX 上线“假日福利”，XGP 会员可免费游玩 6 款 B 社游戏部分 DLC",
-      "summary": "IT之家 12 月 18 日消息，微软宣布为旗下 6 款 B 社游戏新增 XBOX Game Pass“假日福利”专属权益，涵盖《星空》《毁灭战士：永恒》《掠食》等作品，玩家只要订阅了 XBOX Game Pass 服…",
-      "url": "https://www.ithome.com/1/043/795.htm",
+      "id": "249803",
+      "title": "Epic 免费游戏 2026-12-18",
+      "summary": "电脑游戏： https://store.epicgames.com/zh-CN/p/my-time-at-sandrock 《My Time at Sandrock》 手机游戏： https://store.epicg…",
+      "url": "https://meta.appinn.net/t/topic/99113",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "小众软件",
+      "publishedAt": "2026-12-18T05:30:30.000Z"
+    },
+    {
+      "id": "249676",
+      "title": "【开发者自荐】PAWZA：把自家猫狗照片做成方块的三消游戏（Android）",
+      "summary": "大家好，我是 Dobi Tech 的开发者，来自以色列。我不会说中文，下面这段介绍是借助 AI 翻译成中文的，如果有表达不当的地方请见谅。英文原文放在最后。 软件名称 PAWZA 一句简介 一款以猫狗为主题的三消解谜游…",
+      "url": "https://meta.appinn.net/t/topic/99112",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "小众软件",
+      "publishedAt": "2026-12-18T04:59:33.000Z"
+    },
+    {
+      "id": "249680",
+      "title": "【开发者自荐】不想给 UU 远程开会员？BiuBiuDesk：近百台服务器免费，4K 60 帧也免费",
+      "summary": "软件名称 BiuBiuDesk 一句简介 免费的远程桌面：近百台中继服务器免费用，UU 远程会员才给的 4K、60 帧、虚拟屏、隐私屏，这里也全免费。 应用平台 Windows MacOS iOS（iOS 16 及以上…",
+      "url": "https://meta.appinn.net/t/topic/99105",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "rss ithome",
-      "publishedAt": "2026-12-17T22:49:56.000Z"
+      "source": "小众软件",
+      "publishedAt": "2026-12-18T04:56:40.000Z"
     },
     {
-      "id": "247806",
-      "title": "喜加一 | EPIC 限免（12.18）「沙石镇时光」",
-      "summary": "​​​​ My Time at Sandrock「沙石镇时光」 注：领取截止！12/19，0:00 链接 1 个帖子 - 1 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3382104",
+      "id": "249621",
+      "title": "免费瞪500刀GPT生图key",
+      "summary": "url:https://api.lowseek.ai/v1 key:sk-a7e738aad48797809088b082c71d5a90c285e2ac77195e6f513d351459c3af01",
+      "url": "https://www.nodeloc.com/t/122831",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-17T22:37:08.000Z"
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-18T04:30:43.000Z"
     },
     {
-      "id": "247741",
-      "title": "【gamesforfarm】#206 完成任务免费领取《Catch the Turtle》",
-      "summary": "",
-      "url": "https://keylol.com/t1058417-1-1",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-17T21:52:15.000Z"
-    },
-    {
-      "id": "247654",
-      "title": "极简抓抓 抓图获取坐标、尺寸工具 支持缩放比例",
-      "summary": "F1/Ctrl+F1：全局截图（任何窗口可用） 左键/Enter：保存点 (Enter回车键也能保存点) 双击单元格：复制数值 鼠标右击单元格：删除某行 滚轮平移：Shift+滚轮(横向移动) 滚轮缩放：Ctrl+滚轮…",
-      "url": "https://www.52pojie.cn/thread-2143169-1-1.html",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "吾爱破解",
-      "publishedAt": "2026-12-17T19:06:35.000Z"
-    },
-    {
-      "id": "247469",
-      "title": "【Steam】限時免費領取 DLC《Train Sim World® 7》Metrolink Holiday Tr…",
-      "summary": "https://store.steampowered.com/app/4680240 [sframe]4680240[/sframe]",
-      "url": "https://keylol.com/t1058400-1-1",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-17T18:51:33.000Z"
+      "id": "249573",
+      "title": "再送20个未填邀请码muse号",
+      "summary": "https://xiaobaibot.cv/gift 已上20个未填写邀请码的号，每人限点一次领取。上号最好用日本ip登录。",
+      "url": "https://www.nodeloc.com/t/122830",
+      "tag": "含兑换码",
+      "obtain": "conditional",
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-18T04:29:11.000Z"
     }
   ]
 };
