@@ -7,8 +7,38 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-18T12:32:55.669Z",
+  "updatedAt": "2026-12-18T17:52:44.916Z",
   "items": [
+    {
+      "id": "253480",
+      "title": "本周免费游戏双平台合辑：Epic沙石镇时光，Steam Arkheron免费玩",
+      "summary": "白嫖党集合！本周Epic和Steam各有一波良心福利：Epic圣诞15连送第二弹《沙石镇时光》限时24小时免费，原价$39.99；Steam这边《Arkheron》免费试玩到12月20日，更有三款DLC直接永久入库。总…",
+      "url": "https://post.smzdm.com/p/awwm2mo2",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "什么值得买",
+      "publishedAt": "2026-12-18T23:22:07.000Z"
+    },
+    {
+      "id": "254087",
+      "title": "🎄喜加一 | EPIC 圣诞限免（12.19）：「黑暗牧场」和 「速速上菜！」",
+      "summary": "本期限免 PlateUp! 「速速上菜！」 移动端 The Dark Meadow「黑暗牧场」 注：领取截止！12/20，0:00 注：移动端截止！12/25，0:00 链接： 电脑端 移动端 1 个帖子 - 1 位参…",
+      "url": "https://linux.do/t/topic/3387982",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-18T17:06:03.000Z"
+    },
+    {
+      "id": "254117",
+      "title": "【Steam】2 天內限時免費領取《吸血鬼派對》",
+      "summary": "https://store.steampowered.com/app/5711280/",
+      "url": "https://keylol.com/t1058519-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-18T16:59:21.000Z"
+    },
     {
       "id": "251040",
       "title": "鬼武者免费新铠撞脸源义经，卡普空还给一闪开了公益课",
@@ -20,44 +50,14 @@ window.WOOL_DATA = {
       "publishedAt": "2026-12-18T16:25:50.000Z"
     },
     {
-      "id": "252431",
-      "title": "🎁 免费 Perplexity Pro（2 个月）+ 3,000 点数 ⚡️留档",
-      "summary": "•2个月PerplexityPro会员资格（价值40美元）•3,000点数奖励（价值30美元）⚠️资格和限制：•需要一台符合条件的NVIDIARTXSparkPC（ASUSProArt、MSIPrestige、Dell…",
-      "url": "https://www.nodeseek.com/post-1139449-1",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-18T12:16:36.000Z"
-    },
-    {
-      "id": "252254",
-      "title": "26-12-18 21点 ZCODE周末赛博鸡蛋，1亿 GLM-5.4 TOKEN",
-      "summary": "",
-      "url": "https://keylol.com/t1058486-1-1",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-18T11:29:37.000Z"
-    },
-    {
-      "id": "252257",
-      "title": "【Fanatical】地區限定再次限量免費領取《呼吸邊緣》",
-      "summary": "https://www.fanatical.com/game/breathedge 以前領過的人，就不能重新在領了唷的說 >",
-      "url": "https://keylol.com/t1058482-1-1",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-18T11:09:24.000Z"
-    },
-    {
-      "id": "252046",
-      "title": "蚂蚁数科 蚂蚁集团旗下大模型平台 国产模型免费使用",
-      "summary": "蚂蚁数科 蚂蚁集团旗下大模型平台 国产模型免费使用",
-      "url": "https://t.me/s/nodeseekc/1086979",
-      "tag": "直接白嫖",
+      "id": "253758",
+      "title": "飞升三级了，发个红包庆祝一下",
+      "summary": "佬友们，我飞升三级了，发个红包庆祝一下！ 领取信息在下面这串 Base64 里，解码可见领取地址和口令： 6aOe5Y2H5LiJ57qn77yM5Y+R5Liq57qi5YyF5bqG56Wd5LiA5LiLCuaA…",
+      "url": "https://linux.do/t/topic/3387839",
+      "tag": "含兑换码",
       "obtain": "free",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-18T10:57:58.000Z"
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-18T16:16:19.000Z"
     }
   ]
 };
