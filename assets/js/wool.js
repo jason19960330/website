@@ -7,8 +7,28 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-19T13:09:39.712Z",
+  "updatedAt": "2026-12-19T17:52:56.084Z",
   "items": [
+    {
+      "id": "259896",
+      "title": "12月19日 iOS限免精选：20款无内购App，国区可下",
+      "summary": "只收录 App Store 本体限免、确认无内购 的 App，国区可直接下载。价格以 App Store 实际显示为准，限免随时可能结束。本期 20 款，按类目分组，每款附功能说明和官方链接。美食Dinner, Tog…",
+      "url": "https://post.smzdm.com/p/aggo9g4w",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "什么值得买",
+      "publishedAt": "2026-12-20T00:48:08.000Z"
+    },
+    {
+      "id": "259187",
+      "title": "本周免费游戏盘点：Steam 五款限时入库，Epic 每天送一款",
+      "summary": "2026 年 12 月 19 日周六。这一周 Steam 和 Epic 的节奏完全不一样：Steam 这边五款\"限时入库\"同时开放，还有一款因为工作室要关门、索性免费开放到年底的停服游戏；Epic 这边则进入了圣诞连送…",
+      "url": "https://post.smzdm.com/p/a82wd6dn",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "什么值得买",
+      "publishedAt": "2026-12-19T22:19:15.000Z"
+    },
     {
       "id": "258579",
       "title": "每日领京豆：12月19日 京东关注店铺领京豆",
@@ -30,34 +50,14 @@ window.WOOL_DATA = {
       "publishedAt": "2026-12-19T19:21:50.000Z"
     },
     {
-      "id": "258692",
-      "title": "光影点心，注册送 1000 张永久修图额度",
-      "summary": "直接注册就送 1000 张修图额度 5 个帖子 - 3 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3391906",
-      "tag": "有条件领",
+      "id": "259842",
+      "title": "分享GLM 邀请体验卡",
+      "summary": "我在用 GLM Coding Plan 大幅提升开发效率，赠你 7 天 AI 编程体验卡，支持最新 GLM-5.4，一起试试吧： https://bigmodel.cn/activity/trial-card/NA0B…",
+      "url": "https://linux.do/t/topic/3392927",
+      "tag": "含兑换码",
       "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-19T12:47:45.000Z"
-    },
-    {
-      "id": "258664",
-      "title": "Gemini Pro学生订阅收到免费续期",
-      "summary": "Gemini Pro学生订阅收到免费续期",
-      "url": "https://t.me/s/nodeseekc/1089093",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-19T12:37:44.000Z"
-    },
-    {
-      "id": "258426",
-      "title": "Muse送25个未填码号",
-      "summary": "https://xiaobaibot.cv/gift 第二波25个，上午第一波领了的等下一期。 领取后尽快接码上号换绑（记得用日本ip）",
-      "url": "https://www.nodeloc.com/t/123103",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-19T12:01:09.000Z"
+      "source": "linuxdo domestic",
+      "publishedAt": "2026-12-19T16:43:25.000Z"
     }
   ]
 };
