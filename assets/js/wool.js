@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-19T06:56:02.846Z",
+  "updatedAt": "2026-12-19T13:09:39.712Z",
   "items": [
     {
-      "id": "255541",
-      "title": "Epic十五连送不用熬夜抢：漏领真没法补，还有个坑比闹钟危险",
-      "summary": "Epic这波十五连送从12月17日开跑，一天一款，领了就是永久入库。看着群里每天零点有人喊\"开抢\"，真不少人也真跟着爬起来定闹钟——但这是整个活动里性价比最低的操作。知乎零点不用抢，白天领不香吗每款新游戏一般是前一天深…",
-      "url": "https://post.smzdm.com/p/arzlmx2q",
+      "id": "258579",
+      "title": "每日领京豆：12月19日 京东关注店铺领京豆",
+      "summary": "省钱从领京豆开始！每日领京豆攻略，轻松攒豆，真能省！按此攻略操作，天天坚持领，一个月轻松省下一杯奶茶钱，省钱真的不难～领取时间2026年12月 每日更新（特殊事情冲突除外）领取说明京东店铺关注/签到领京豆地址，每天京豆…",
+      "url": "https://post.smzdm.com/p/a6z5n0go",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "什么值得买",
+      "publishedAt": "2026-12-19T20:31:23.000Z"
+    },
+    {
+      "id": "258283",
+      "title": "Arena限免GPT-6.3 Astra：72小时免费直聊",
+      "summary": "想提前摸一摸GPT-6.3 Astra的水平，这三天有个免费窗口。Arena在12月17日官宣：GPT-6.3 Astra（Medium）进入Direct Mode限时免费直聊，12月18日10:00（太平洋时间）开始…",
+      "url": "https://post.smzdm.com/p/al34zl7o",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "什么值得买",
-      "publishedAt": "2026-12-19T11:00:11.000Z"
+      "publishedAt": "2026-12-19T19:21:50.000Z"
     },
     {
-      "id": "256615",
-      "title": "【领鸡蛋】最近很火爆的蚂蚁的国模鸡蛋，可用ds最新模型，走邀请注册一共可以领3000积分，一天只能邀请十个人，内附…",
-      "summary": "【领鸡蛋】最近很火爆的蚂蚁的国模鸡蛋，可用ds最新模型，走邀请注册一共可以领3000积分，一天只能邀请十个人，内附ds用量统计估算",
-      "url": "https://t.me/s/nodeseekc/1088395",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-19T06:28:59.000Z"
-    },
-    {
-      "id": "256361",
-      "title": "广电国内流量50GB，用户领取1 次，连续赠送12个月",
-      "summary": "也有广电卡收到办理短信的，可参与省份:甘肃、广东、广西、湖北、湖南、吉林、江西、宁夏、青海、天津、重庆、辽宁、山东、四川、浙江用户可参与，其余地区用户暂不可参与。有区域内广电的可以试试 链接：https://dwz.c…",
-      "url": "https://www.nodeloc.com/t/123054",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-19T05:40:50.000Z"
-    },
-    {
-      "id": "256164",
-      "title": "免费 API：Inferway 每天送 200 万 token",
-      "summary": "Inferway 免费层每天 200 万 token，模型 Qwen4 35B，上下文 1M，注册只要邮箱，不用绑卡。 注意：我刚接入 OpenCode 试了一下，能用。 链接：https:/ /inferway . …",
-      "url": "https://linux.do/t/topic/3389471",
+      "id": "258692",
+      "title": "光影点心，注册送 1000 张永久修图额度",
+      "summary": "直接注册就送 1000 张修图额度 5 个帖子 - 3 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3391906",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-19T04:59:36.000Z"
+      "publishedAt": "2026-12-19T12:47:45.000Z"
     },
     {
-      "id": "256185",
-      "title": "[Twitch掉宝] 观看直播获取《战地风云6》游戏内物品",
-      "summary": "[micxp_countdown=已结束]2026-12-19 15:59[/micxp_countdown] [K1]Elite Series Match Day #3[/K1] 进度查询：https://www.t…",
-      "url": "https://keylol.com/t1058558-1-1",
+      "id": "258664",
+      "title": "Gemini Pro学生订阅收到免费续期",
+      "summary": "Gemini Pro学生订阅收到免费续期",
+      "url": "https://t.me/s/nodeseekc/1089093",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-19T04:55:11.000Z"
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-19T12:37:44.000Z"
+    },
+    {
+      "id": "258426",
+      "title": "Muse送25个未填码号",
+      "summary": "https://xiaobaibot.cv/gift 第二波25个，上午第一波领了的等下一期。 领取后尽快接码上号换绑（记得用日本ip）",
+      "url": "https://www.nodeloc.com/t/123103",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-19T12:01:09.000Z"
     }
   ]
 };
