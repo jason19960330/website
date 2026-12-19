@@ -7,7 +7,7 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-19T17:52:56.084Z",
+  "updatedAt": "2026-12-19T21:12:03.692Z",
   "items": [
     {
       "id": "259896",
@@ -50,14 +50,14 @@ window.WOOL_DATA = {
       "publishedAt": "2026-12-19T19:21:50.000Z"
     },
     {
-      "id": "259842",
-      "title": "分享GLM 邀请体验卡",
-      "summary": "我在用 GLM Coding Plan 大幅提升开发效率，赠你 7 天 AI 编程体验卡，支持最新 GLM-5.4，一起试试吧： https://bigmodel.cn/activity/trial-card/NA0B…",
-      "url": "https://linux.do/t/topic/3392927",
-      "tag": "含兑换码",
+      "id": "260096",
+      "title": "《饥荒联机版》寻宝盛宴第十九天",
+      "summary": "活动网址：https://findersfeast.klei.com/ 今天皮肤为冰箱 重复点击红圈种子？蘑菇？不知道是啥东西，直到周围出现乌鸦，次数好像不固定 游戏内效果 第一天：https://keylol.com…",
+      "url": "https://keylol.com/t1058632-1-1",
+      "tag": "有条件领",
       "obtain": "conditional",
-      "source": "linuxdo domestic",
-      "publishedAt": "2026-12-19T16:43:25.000Z"
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-19T18:21:31.000Z"
     }
   ]
 };
