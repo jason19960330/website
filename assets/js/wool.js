@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-20T04:50:10.120Z",
+  "updatedAt": "2026-12-20T10:45:19.934Z",
   "items": [
     {
-      "id": "261706",
-      "title": "【NQ】甲骨文圣何塞VM.Standard.E2.1.Micro，免费小鸡",
-      "summary": "【NQ】甲骨文圣何塞VM.Standard.E2.1.Micro，免费小鸡",
-      "url": "https://t.me/s/nodeseekc/1090057",
+      "id": "263121",
+      "title": "支付宝口令红包 圣诞钟响主公领奖",
+      "summary": "支付宝口令红包 圣诞钟响主公领奖 随手一领小红包~~ 20 个帖子 - 20 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3395346",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-20T04:40:38.000Z"
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-20T09:10:36.000Z"
     },
     {
-      "id": "261663",
-      "title": "送一个癫影邀请，第一个Gmail优先！",
-      "summary": "送一个癫影邀请，第一个Gmail优先！",
-      "url": "https://t.me/s/nodeseekc/1090048",
+      "id": "263054",
+      "title": "免费资源站更新：38条羊毛+一键配置生成器+新手教程，有羊毛欢迎分享",
+      "summary": "https://nakayama.us.ci现38条（免费小鸡/100GB节点/域名/DeepSeek免费模型/视频API/邮箱），无绑卡优先、失效核实下架、每日更新。新加一键配置生成器（领Key粘进去生成配置）和新手…",
+      "url": "https://www.nodeseek.com/post-1143127-1",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-20T04:34:24.000Z"
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-20T08:58:49.000Z"
     },
     {
-      "id": "261634",
-      "title": "0元拿下Gemini team 5x",
-      "summary": "焚诀就是：一个域名邮箱+一张好一点卡片就搞定了 PS:我刚开始用savo虚拟卡要10刀的授权验证，换成平安银行万事达卡0刀直接就验证过了，好一点的引用卡都能0刀验证过 记得通过后将正经卡片删除，添加虚拟卡，防止被反薅。…",
-      "url": "https://www.nodeloc.com/t/123203",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-20T04:13:47.000Z"
-    },
-    {
-      "id": "261586",
-      "title": "epic15连送第4款:千年抵抗",
-      "summary": "epic15连送第4款:千年抵抗",
-      "url": "https://t.me/s/nodeseekc/1090013",
+      "id": "262975",
+      "title": "自己做的 iPhone 打印 App，圣诞节（12 月 25 日）前全部功能免费",
+      "summary": "自己做的 iPhone 打印 App，圣诞节（12 月 25 日）前全部功能免费",
+      "url": "https://t.me/s/nodeseekc/1090464",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "TG 极客好价",
-      "publishedAt": "2026-12-20T04:13:29.000Z"
+      "publishedAt": "2026-12-20T08:41:59.000Z"
     },
     {
-      "id": "261576",
-      "title": "送muse20个未填码号",
-      "summary": "https://xiaobaibot.cv/gift 第三期第一波20个未填写邀请码号，换日本ip接码登录。",
-      "url": "https://www.nodeloc.com/t/123201",
-      "tag": "有条件领",
+      "id": "263182",
+      "title": "【XBOX】限免喜加一《Bebok Invasion》，PC平台可玩",
+      "summary": "",
+      "url": "https://keylol.com/t1058659-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-20T08:29:24.000Z"
+    },
+    {
+      "id": "262237",
+      "title": "移动羊毛 话费券 7*0.39",
+      "summary": "手机点开链接直接跳转移动app：https://h.app.coc.10086.cn/activity/zx/transit/transferDownload.html?targetURL=https%3A%2F%2F…",
+      "url": "https://www.nodeloc.com/t/123227",
+      "tag": "含兑换码",
       "obtain": "conditional",
       "source": "NodeLoc",
-      "publishedAt": "2026-12-20T04:04:09.000Z"
+      "publishedAt": "2026-12-20T06:28:14.000Z"
     }
   ]
 };
