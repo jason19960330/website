@@ -7,8 +7,28 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-20T20:00:52.796Z",
+  "updatedAt": "2026-12-20T23:27:18.130Z",
   "items": [
+    {
+      "id": "265845",
+      "title": "喜加一｜EPIC 限免（12.21）：「守墓人」",
+      "summary": "本期限免 Graveyard Keeper「守墓人」 注：领取截止！12/22，00:00 链接： 电脑端 3 个帖子 - 3 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3397867",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-20T23:05:06.000Z"
+    },
+    {
+      "id": "265837",
+      "title": "【GOG】免费领取包含4款游戏的欢迎礼包",
+      "summary": "GOG兑换地址 代码： WELCOMEGIFT 游戏： 1. Ultima: Worlds of Adventure 2 - Martian Dreams 2. Worlds of Ultima: The Savage…",
+      "url": "https://keylol.com/t1058697-1-1",
+      "tag": "含兑换码",
+      "obtain": "conditional",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-20T22:48:07.000Z"
+    },
     {
       "id": "264473",
       "title": "Google Vids免费25条AI视频：至1月31日",
@@ -38,26 +58,6 @@ window.WOOL_DATA = {
       "obtain": "conditional",
       "source": "LINUX DO 福利",
       "publishedAt": "2026-12-20T16:14:53.000Z"
-    },
-    {
-      "id": "265085",
-      "title": "无限次数白嫖gpt-image2.6以及低价seedance2.0和高质量minimax-h3",
-      "summary": "我是之前那个发布首个ai图生视频公益站的站长，看了后台，这几个月下来，我的公益站l0veyou已经累计给佬们免费生成了上百万张gpt图片（数据库丢失了没统计完，可能更多），最近我给公益站从图片模型2.5升级到。了2.6…",
-      "url": "https://linux.do/t/topic/3397204",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-20T16:06:39.000Z"
-    },
-    {
-      "id": "265290",
-      "title": "Epic 喜加一：《Graveyard Keeper》游戏免费领取",
-      "summary": "IT之家 12 月 21 日消息，Epic 今日送出的游戏是《Graveyard Keeper》， 限免截至 12 月 22 日 0:00 。 领取链接： 《Graveyard Keeper》 建造并经营一座中世纪墓园…",
-      "url": "https://www.ithome.com/1/044/841.htm",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "rss ithome",
-      "publishedAt": "2026-12-20T16:05:09.000Z"
     }
   ]
 };
