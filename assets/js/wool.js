@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-20T00:00:01.678Z",
+  "updatedAt": "2026-12-20T04:50:10.120Z",
   "items": [
     {
-      "id": "260340",
-      "title": "Epic 1000xRESIST 截止于2026/12/21 00:00",
-      "summary": "Epic 圣诞限免改成每日一款了 查实：Epic 今年岁末促销 12 月 10 日开始、1 月 7 日结束，共送 16 款；12 月 17 日起每天换一款，每款只有约 24 小时窗口，北京时间次日凌晨轮换。 现在正送的…",
-      "url": "https://meta.appinn.net/t/topic/99313",
+      "id": "261706",
+      "title": "【NQ】甲骨文圣何塞VM.Standard.E2.1.Micro，免费小鸡",
+      "summary": "【NQ】甲骨文圣何塞VM.Standard.E2.1.Micro，免费小鸡",
+      "url": "https://t.me/s/nodeseekc/1090057",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "小众软件",
-      "publishedAt": "2026-12-19T20:56:29.000Z"
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-20T04:40:38.000Z"
     },
     {
-      "id": "258283",
-      "title": "Arena限免GPT-6.3 Astra：72小时免费直聊",
-      "summary": "想提前摸一摸GPT-6.3 Astra的水平，这三天有个免费窗口。Arena在12月17日官宣：GPT-6.3 Astra（Medium）进入Direct Mode限时免费直聊，12月18日10:00（太平洋时间）开始…",
-      "url": "https://post.smzdm.com/p/al34zl7o",
+      "id": "261663",
+      "title": "送一个癫影邀请，第一个Gmail优先！",
+      "summary": "送一个癫影邀请，第一个Gmail优先！",
+      "url": "https://t.me/s/nodeseekc/1090048",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-20T04:34:24.000Z"
+    },
+    {
+      "id": "261634",
+      "title": "0元拿下Gemini team 5x",
+      "summary": "焚诀就是：一个域名邮箱+一张好一点卡片就搞定了 PS:我刚开始用savo虚拟卡要10刀的授权验证，换成平安银行万事达卡0刀直接就验证过了，好一点的引用卡都能0刀验证过 记得通过后将正经卡片删除，添加虚拟卡，防止被反薅。…",
+      "url": "https://www.nodeloc.com/t/123203",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-19T19:21:50.000Z"
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-20T04:13:47.000Z"
     },
     {
-      "id": "260096",
-      "title": "《饥荒联机版》寻宝盛宴第十九天",
-      "summary": "活动网址：https://findersfeast.klei.com/ 今天皮肤为冰箱 重复点击红圈种子？蘑菇？不知道是啥东西，直到周围出现乌鸦，次数好像不固定 游戏内效果 第一天：https://keylol.com…",
-      "url": "https://keylol.com/t1058632-1-1",
+      "id": "261586",
+      "title": "epic15连送第4款:千年抵抗",
+      "summary": "epic15连送第4款:千年抵抗",
+      "url": "https://t.me/s/nodeseekc/1090013",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-20T04:13:29.000Z"
+    },
+    {
+      "id": "261576",
+      "title": "送muse20个未填码号",
+      "summary": "https://xiaobaibot.cv/gift 第三期第一波20个未填写邀请码号，换日本ip接码登录。",
+      "url": "https://www.nodeloc.com/t/123201",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-19T18:21:31.000Z"
-    },
-    {
-      "id": "260046",
-      "title": "{领鸡蛋} 蚂蚁数字科技3000积分，可调用api国模基本都有 大语言模型图片模型 视频模型",
-      "summary": "可直接点链接:https://maas.antdigital.com/invite/FG3ME3EE或者推荐码:FG3ME3EE",
-      "url": "https://www.nodeseek.com/post-1142144-1",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-19T18:04:54.000Z"
-    },
-    {
-      "id": "259842",
-      "title": "分享GLM 邀请体验卡",
-      "summary": "我在用 GLM Coding Plan 大幅提升开发效率，赠你 7 天 AI 编程体验卡，支持最新 GLM-5.4，一起试试吧： https://bigmodel.cn/activity/trial-card/NA0B…",
-      "url": "https://linux.do/t/topic/3392927",
-      "tag": "含兑换码",
-      "obtain": "conditional",
-      "source": "linuxdo domestic",
-      "publishedAt": "2026-12-19T16:43:25.000Z"
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-20T04:04:09.000Z"
     }
   ]
 };
