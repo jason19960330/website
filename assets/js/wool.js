@@ -7,7 +7,7 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-20T16:05:28.718Z",
+  "updatedAt": "2026-12-20T20:00:52.796Z",
   "items": [
     {
       "id": "264473",
@@ -20,44 +20,44 @@ window.WOOL_DATA = {
       "publishedAt": "2026-12-20T22:08:54.000Z"
     },
     {
-      "id": "265014",
-      "title": "TransferGo 新人奖励更新：£10 + 12月特别奖励£5，合计15英镑！",
-      "summary": "TransferGo 新人奖励更新：£10 + 12月特别奖励£5，合计15英镑！",
-      "url": "https://t.me/s/nodeseekc/1091215",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-20T15:52:54.000Z"
-    },
-    {
-      "id": "264977",
-      "title": "【gamesforfarm】#210 完成任务免费领取《Sad Virus Forest》",
-      "summary": "",
-      "url": "https://keylol.com/t1058685-1-1",
+      "id": "265610",
+      "title": "【🔔提醒】邊玩邊進化？Lenovo 22 小時後限量免費領取《進化之地》",
+      "summary": "[k0]限量免費領取 《Evoland》[/k0] [k2]🔍 前期提要[/k2] [k2]💬 想說的話[/k2] [/td][/tr] [/table][/td][/tr] [/table][/td][/tr] …",
+      "url": "https://keylol.com/t1058694-1-1",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "其乐 Keylol",
-      "publishedAt": "2026-12-20T15:26:31.000Z"
+      "publishedAt": "2026-12-20T19:17:33.000Z"
     },
     {
-      "id": "264762",
-      "title": "Kilo Code 免绑卡免 Key 选 kilo-auto/free 白嫖模型，注意会留日志别喂隐私代码...",
-      "summary": "省点钱哈https://kilo.ai/",
-      "url": "https://www.nodeseek.com/post-1143768-1",
+      "id": "265134",
+      "title": "注册即送 1,000 免费额度，无需绑卡：畅享 DeepSeek、Qwen 及模型训练",
+      "summary": "Adaption Labs 是一个专注于数据微调（Adapting Data）和构建可直接用于训练的高质量数据集平台。新用户在 adaptionlabs.ai 注册即可免费获得 1,000 积分额度 ，无需绑定信用卡。…",
+      "url": "https://linux.do/t/topic/3397246",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-20T14:48:19.000Z"
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-20T16:14:53.000Z"
     },
     {
-      "id": "264457",
-      "title": "免费赠送Muse AI账号给任何需要的人。",
-      "summary": "任何需要的人都可以领取，并自行修改验证码。我的账号还没有输入邀请码，所以大家都可以自己输入。如果大家支持力度足够大，我每天都会送出一个账号。 以下是相关内容： https://premail.wispbyte.app/…",
-      "url": "https://www.nodeloc.com/t/123291",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-20T13:59:23.000Z"
+      "id": "265085",
+      "title": "无限次数白嫖gpt-image2.6以及低价seedance2.0和高质量minimax-h3",
+      "summary": "我是之前那个发布首个ai图生视频公益站的站长，看了后台，这几个月下来，我的公益站l0veyou已经累计给佬们免费生成了上百万张gpt图片（数据库丢失了没统计完，可能更多），最近我给公益站从图片模型2.5升级到。了2.6…",
+      "url": "https://linux.do/t/topic/3397204",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-20T16:06:39.000Z"
+    },
+    {
+      "id": "265290",
+      "title": "Epic 喜加一：《Graveyard Keeper》游戏免费领取",
+      "summary": "IT之家 12 月 21 日消息，Epic 今日送出的游戏是《Graveyard Keeper》， 限免截至 12 月 22 日 0:00 。 领取链接： 《Graveyard Keeper》 建造并经营一座中世纪墓园…",
+      "url": "https://www.ithome.com/1/044/841.htm",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "rss ithome",
+      "publishedAt": "2026-12-20T16:05:09.000Z"
     }
   ]
 };
