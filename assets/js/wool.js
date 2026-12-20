@@ -7,37 +7,17 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-19T21:12:03.692Z",
+  "updatedAt": "2026-12-20T00:00:01.678Z",
   "items": [
     {
-      "id": "259896",
-      "title": "12月19日 iOS限免精选：20款无内购App，国区可下",
-      "summary": "只收录 App Store 本体限免、确认无内购 的 App，国区可直接下载。价格以 App Store 实际显示为准，限免随时可能结束。本期 20 款，按类目分组，每款附功能说明和官方链接。美食Dinner, Tog…",
-      "url": "https://post.smzdm.com/p/aggo9g4w",
+      "id": "260340",
+      "title": "Epic 1000xRESIST 截止于2026/12/21 00:00",
+      "summary": "Epic 圣诞限免改成每日一款了 查实：Epic 今年岁末促销 12 月 10 日开始、1 月 7 日结束，共送 16 款；12 月 17 日起每天换一款，每款只有约 24 小时窗口，北京时间次日凌晨轮换。 现在正送的…",
+      "url": "https://meta.appinn.net/t/topic/99313",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-20T00:48:08.000Z"
-    },
-    {
-      "id": "259187",
-      "title": "本周免费游戏盘点：Steam 五款限时入库，Epic 每天送一款",
-      "summary": "2026 年 12 月 19 日周六。这一周 Steam 和 Epic 的节奏完全不一样：Steam 这边五款\"限时入库\"同时开放，还有一款因为工作室要关门、索性免费开放到年底的停服游戏；Epic 这边则进入了圣诞连送…",
-      "url": "https://post.smzdm.com/p/a82wd6dn",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-19T22:19:15.000Z"
-    },
-    {
-      "id": "258579",
-      "title": "每日领京豆：12月19日 京东关注店铺领京豆",
-      "summary": "省钱从领京豆开始！每日领京豆攻略，轻松攒豆，真能省！按此攻略操作，天天坚持领，一个月轻松省下一杯奶茶钱，省钱真的不难～领取时间2026年12月 每日更新（特殊事情冲突除外）领取说明京东店铺关注/签到领京豆地址，每天京豆…",
-      "url": "https://post.smzdm.com/p/a6z5n0go",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-19T20:31:23.000Z"
+      "source": "小众软件",
+      "publishedAt": "2026-12-19T20:56:29.000Z"
     },
     {
       "id": "258283",
@@ -58,6 +38,26 @@ window.WOOL_DATA = {
       "obtain": "conditional",
       "source": "其乐 Keylol",
       "publishedAt": "2026-12-19T18:21:31.000Z"
+    },
+    {
+      "id": "260046",
+      "title": "{领鸡蛋} 蚂蚁数字科技3000积分，可调用api国模基本都有 大语言模型图片模型 视频模型",
+      "summary": "可直接点链接:https://maas.antdigital.com/invite/FG3ME3EE或者推荐码:FG3ME3EE",
+      "url": "https://www.nodeseek.com/post-1142144-1",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-19T18:04:54.000Z"
+    },
+    {
+      "id": "259842",
+      "title": "分享GLM 邀请体验卡",
+      "summary": "我在用 GLM Coding Plan 大幅提升开发效率，赠你 7 天 AI 编程体验卡，支持最新 GLM-5.4，一起试试吧： https://bigmodel.cn/activity/trial-card/NA0B…",
+      "url": "https://linux.do/t/topic/3392927",
+      "tag": "含兑换码",
+      "obtain": "conditional",
+      "source": "linuxdo domestic",
+      "publishedAt": "2026-12-19T16:43:25.000Z"
     }
   ]
 };
