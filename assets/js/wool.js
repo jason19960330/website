@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-20T23:27:18.130Z",
+  "updatedAt": "2026-12-21T02:38:06.132Z",
   "items": [
     {
-      "id": "265845",
-      "title": "喜加一｜EPIC 限免（12.21）：「守墓人」",
-      "summary": "本期限免 Graveyard Keeper「守墓人」 注：领取截止！12/22，00:00 链接： 电脑端 3 个帖子 - 3 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3397867",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-20T23:05:06.000Z"
-    },
-    {
-      "id": "265837",
-      "title": "【GOG】免费领取包含4款游戏的欢迎礼包",
-      "summary": "GOG兑换地址 代码： WELCOMEGIFT 游戏： 1. Ultima: Worlds of Adventure 2 - Martian Dreams 2. Worlds of Ultima: The Savage…",
-      "url": "https://keylol.com/t1058697-1-1",
+      "id": "266615",
+      "title": "PixAI 免费积分 我领取了16万",
+      "summary": "大头先领这几个 US338XYY 给10万，先到先得只有1000个名额，拼手速 PVHYZFTN、D8J89QF5、ZG28FMEC 各5万，三个加起来15万，到明年3月31号 小码也别落下 58PCGQE4 给5千，…",
+      "url": "https://linux.do/t/topic/3398521",
       "tag": "含兑换码",
+      "obtain": "free",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-21T02:10:00.000Z"
+    },
+    {
+      "id": "266354",
+      "title": "keyjoker12-21(8:00)新增1个Steam+愿望单任务",
+      "summary": "任务地址 8:00分新增1个Steam+愿望单任务 https://store.steampowered.com/app/5767280 任务地址：https://www.keyjoker.com/entries 兑换…",
+      "url": "https://keylol.com/t1058703-1-1",
+      "tag": "有条件领",
       "obtain": "conditional",
       "source": "其乐 Keylol",
-      "publishedAt": "2026-12-20T22:48:07.000Z"
+      "publishedAt": "2026-12-21T01:24:49.000Z"
     },
     {
-      "id": "264473",
-      "title": "Google Vids免费25条AI视频：至1月31日",
-      "summary": "圣诞羊毛又添一条，而且是能直接拿来做视频的。Google在12月16日的官方博客宣布：到2027年1月31日为止，个人Google账号和Google Workspace账号都可以在Google Vids里免费生成最多2…",
-      "url": "https://post.smzdm.com/p/a03vo6ww",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-20T22:08:54.000Z"
+      "id": "266328",
+      "title": "新注册Muse需要邀请码领1B的朋友们看过来",
+      "summary": "新注册Muse需要邀请码领1B的朋友们看过来",
+      "url": "https://t.me/s/nodeseekc/1091560",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-21T01:24:15.000Z"
     },
     {
-      "id": "265610",
-      "title": "【🔔提醒】邊玩邊進化？Lenovo 22 小時後限量免費領取《進化之地》",
-      "summary": "[k0]限量免費領取 《Evoland》[/k0] [k2]🔍 前期提要[/k2] [k2]💬 想說的話[/k2] [/td][/tr] [/table][/td][/tr] [/table][/td][/tr] …",
-      "url": "https://keylol.com/t1058694-1-1",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-20T19:17:33.000Z"
-    },
-    {
-      "id": "265134",
-      "title": "注册即送 1,000 免费额度，无需绑卡：畅享 DeepSeek、Qwen 及模型训练",
-      "summary": "Adaption Labs 是一个专注于数据微调（Adapting Data）和构建可直接用于训练的高质量数据集平台。新用户在 adaptionlabs.ai 注册即可免费获得 1,000 积分额度 ，无需绑定信用卡。…",
-      "url": "https://linux.do/t/topic/3397246",
+      "id": "266304",
+      "title": "12.21周一福利GPT生图2.6-2W张",
+      "summary": "站点地址： https://gpt4c.552500.xyz 画布地址： https://huabu.aiai.xwx.me 只需在右上角配置api地址和领取的key即可（不用带V1） 单key：额度为对话50次+50…",
+      "url": "https://linux.do/t/topic/3398161",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-20T16:14:53.000Z"
+      "publishedAt": "2026-12-21T01:21:48.000Z"
+    },
+    {
+      "id": "266267",
+      "title": "支付宝 有碰一下支付红包",
+      "summary": "",
+      "url": "https://www.nodeloc.com/t/123373",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-21T01:10:52.000Z"
     }
   ]
 };
