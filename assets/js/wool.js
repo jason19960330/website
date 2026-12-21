@@ -7,8 +7,38 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-21T10:24:55.269Z",
+  "updatedAt": "2026-12-21T19:56:45.203Z",
   "items": [
+    {
+      "id": "272130",
+      "title": "Epic 十五天连送进行到第五款：这波\"白嫖\"，值得真打开的可能就两款",
+      "summary": "Epic 十五天连送进行到第五款：这波\"白嫖\"，值得真打开的可能就两款十二月的固定节目又来了。Steam 冬促还在打折，Epic 这边照例开启年底\"送送送\"模式，今年直接排了一档\"15 连送\"：每天零点上线一款免费游戏…",
+      "url": "https://post.smzdm.com/p/aggo7x5m",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "什么值得买",
+      "publishedAt": "2026-12-22T01:31:00.000Z"
+    },
+    {
+      "id": "271423",
+      "title": "圣诞羊毛到期表：Qoder官方限免今晚截止，Arena是第三方",
+      "summary": "圣诞季的 AI 羊毛不少，但最容易踩坑的不是折扣不够大，而是没看清提供方、适用人群和截止时间。这一期把三条还在有效期内的活动按到期先后排好，每条都标明是官方活动还是第三方平台活动，方便你今晚直接决定先用哪条。**一、Q…",
+      "url": "https://post.smzdm.com/p/arzlv2ww",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "什么值得买",
+      "publishedAt": "2026-12-21T23:04:20.000Z"
+    },
+    {
+      "id": "272401",
+      "title": "小羊毛, 注册送3000积分, 蚂蚁数科大模型",
+      "summary": "小羊毛, 注册送3000积分, 蚂蚁数科大模型",
+      "url": "https://t.me/s/nodeseekc/1093731",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-21T19:11:57.000Z"
+    },
     {
       "id": "269454",
       "title": "狭间幻境周三开，借式神行不通了：5套阵容码备好了，按练度抄就行",
@@ -20,44 +50,14 @@ window.WOOL_DATA = {
       "publishedAt": "2026-12-21T18:06:43.000Z"
     },
     {
-      "id": "267914",
-      "title": "Studio One 已不归普瑞声纳，但不妨碍你白嫖一把",
-      "summary": "如果你还把普瑞声纳（PreSonus）当成\"那家便宜声卡\"，你可能错过了这两年专业音频圈最大的一次白嫖机会。先把前因后果捋清楚。Studio One 已经不以 PreSonus 的名义卖了，它改叫 Fender Stu…",
-      "url": "https://post.smzdm.com/p/az8z0940",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-21T14:08:09.000Z"
-    },
-    {
-      "id": "269438",
-      "title": "【活动】阿里旗下大模型平台-deepseek等国产模型免费使用",
-      "summary": "https://maas.antdigital.com/invite/S58896VJ通过链接注册后免费领取2000积分，点击链接再领取1000积分https://www.nodeseek.com/jump?to=ht…",
-      "url": "https://www.nodeseek.com/post-1145441-1",
+      "id": "272168",
+      "title": "Google AI Pro 6个月免费，新加坡skillsfuture 渠道 留档",
+      "summary": "Senator,I’mSingaporean😅入口https://grow.google/intl/en_sg/redeem-google-ai-pro/目前课程免费",
+      "url": "https://www.nodeseek.com/post-1146568-1",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "NodeSeek",
-      "publishedAt": "2026-12-21T10:07:01.000Z"
-    },
-    {
-      "id": "269357",
-      "title": "cf 免费Snippets又放出来了",
-      "summary": "cf 免费Snippets又放出来了",
-      "url": "https://t.me/s/nodeseekc/1092608",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-21T09:55:05.000Z"
-    },
-    {
-      "id": "269372",
-      "title": "muse免费送30个号",
-      "summary": "https://xiaobaibot.cv/gift 第四期福利，30个未填写邀请码号。 18点开始，需要的可以提前蹲点了。",
-      "url": "https://www.nodeloc.com/t/123470",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-21T09:45:06.000Z"
+      "publishedAt": "2026-12-21T17:55:52.000Z"
     }
   ]
 };
