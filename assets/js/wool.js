@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-21T02:38:06.132Z",
+  "updatedAt": "2026-12-21T10:24:55.269Z",
   "items": [
     {
-      "id": "266615",
-      "title": "PixAI 免费积分 我领取了16万",
-      "summary": "大头先领这几个 US338XYY 给10万，先到先得只有1000个名额，拼手速 PVHYZFTN、D8J89QF5、ZG28FMEC 各5万，三个加起来15万，到明年3月31号 小码也别落下 58PCGQE4 给5千，…",
-      "url": "https://linux.do/t/topic/3398521",
-      "tag": "含兑换码",
-      "obtain": "free",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-21T02:10:00.000Z"
-    },
-    {
-      "id": "266354",
-      "title": "keyjoker12-21(8:00)新增1个Steam+愿望单任务",
-      "summary": "任务地址 8:00分新增1个Steam+愿望单任务 https://store.steampowered.com/app/5767280 任务地址：https://www.keyjoker.com/entries 兑换…",
-      "url": "https://keylol.com/t1058703-1-1",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-21T01:24:49.000Z"
-    },
-    {
-      "id": "266328",
-      "title": "新注册Muse需要邀请码领1B的朋友们看过来",
-      "summary": "新注册Muse需要邀请码领1B的朋友们看过来",
-      "url": "https://t.me/s/nodeseekc/1091560",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-21T01:24:15.000Z"
-    },
-    {
-      "id": "266304",
-      "title": "12.21周一福利GPT生图2.6-2W张",
-      "summary": "站点地址： https://gpt4c.552500.xyz 画布地址： https://huabu.aiai.xwx.me 只需在右上角配置api地址和领取的key即可（不用带V1） 单key：额度为对话50次+50…",
-      "url": "https://linux.do/t/topic/3398161",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-21T01:21:48.000Z"
-    },
-    {
-      "id": "266267",
-      "title": "支付宝 有碰一下支付红包",
-      "summary": "",
-      "url": "https://www.nodeloc.com/t/123373",
+      "id": "269454",
+      "title": "狭间幻境周三开，借式神行不通了：5套阵容码备好了，按练度抄就行",
+      "summary": "狭间幻境周三开，借式神行不通了：5套阵容码备好了，按练度抄就行白嫖的羊毛又双叒回来了。这次是周三，12月23日维护后到12月29日整整7天。系统每天发3张门票，全勤下来21把，打完御魂、金币、蛇皮材料到手，属于纯白嫖活…",
+      "url": "https://post.smzdm.com/p/ak8ogpd4",
       "tag": "直接白嫖",
       "obtain": "free",
+      "source": "什么值得买",
+      "publishedAt": "2026-12-21T18:06:43.000Z"
+    },
+    {
+      "id": "267914",
+      "title": "Studio One 已不归普瑞声纳，但不妨碍你白嫖一把",
+      "summary": "如果你还把普瑞声纳（PreSonus）当成\"那家便宜声卡\"，你可能错过了这两年专业音频圈最大的一次白嫖机会。先把前因后果捋清楚。Studio One 已经不以 PreSonus 的名义卖了，它改叫 Fender Stu…",
+      "url": "https://post.smzdm.com/p/az8z0940",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "什么值得买",
+      "publishedAt": "2026-12-21T14:08:09.000Z"
+    },
+    {
+      "id": "269438",
+      "title": "【活动】阿里旗下大模型平台-deepseek等国产模型免费使用",
+      "summary": "https://maas.antdigital.com/invite/S58896VJ通过链接注册后免费领取2000积分，点击链接再领取1000积分https://www.nodeseek.com/jump?to=ht…",
+      "url": "https://www.nodeseek.com/post-1145441-1",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-21T10:07:01.000Z"
+    },
+    {
+      "id": "269357",
+      "title": "cf 免费Snippets又放出来了",
+      "summary": "cf 免费Snippets又放出来了",
+      "url": "https://t.me/s/nodeseekc/1092608",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-21T09:55:05.000Z"
+    },
+    {
+      "id": "269372",
+      "title": "muse免费送30个号",
+      "summary": "https://xiaobaibot.cv/gift 第四期福利，30个未填写邀请码号。 18点开始，需要的可以提前蹲点了。",
+      "url": "https://www.nodeloc.com/t/123470",
+      "tag": "有条件领",
+      "obtain": "conditional",
       "source": "NodeLoc",
-      "publishedAt": "2026-12-21T01:10:52.000Z"
+      "publishedAt": "2026-12-21T09:45:06.000Z"
     }
   ]
 };
