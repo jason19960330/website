@@ -7,8 +7,28 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-21T19:56:45.203Z",
+  "updatedAt": "2026-12-22T02:05:04.989Z",
   "items": [
+    {
+      "id": "273426",
+      "title": "今日移动话费口令",
+      "summary": "打开中国移动APP-下方点击“灵犀”-发送口令“数九待春来”",
+      "url": "https://www.nodeseek.com/post-1146897-1",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-22T01:58:37.000Z"
+    },
+    {
+      "id": "273265",
+      "title": "Claude年终福利，2倍用量到1月4号+重置卡一张+实体贴纸",
+      "summary": "在Claude Code里输入/letter就可以领取了。应该是只有订阅用户可以领？ 不过我这边贴纸的邮寄地点只能选择us 5 个帖子 - 5 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3404775",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-22T01:33:16.000Z"
+    },
     {
       "id": "272130",
       "title": "Epic 十五天连送进行到第五款：这波\"白嫖\"，值得真打开的可能就两款",
@@ -20,44 +40,24 @@ window.WOOL_DATA = {
       "publishedAt": "2026-12-22T01:31:00.000Z"
     },
     {
-      "id": "271423",
-      "title": "圣诞羊毛到期表：Qoder官方限免今晚截止，Arena是第三方",
-      "summary": "圣诞季的 AI 羊毛不少，但最容易踩坑的不是折扣不够大，而是没看清提供方、适用人群和截止时间。这一期把三条还在有效期内的活动按到期先后排好，每条都标明是官方活动还是第三方平台活动，方便你今晚直接决定先用哪条。**一、Q…",
-      "url": "https://post.smzdm.com/p/arzlv2ww",
+      "id": "273036",
+      "title": "epic15连免费送,第六款:我在地府打麻将,想学麻将的可以试试",
+      "summary": "epic15连免费送,第六款:我在地府打麻将,想学麻将的可以试试",
+      "url": "https://t.me/s/nodeseekc/1093841",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-21T23:04:20.000Z"
-    },
-    {
-      "id": "272401",
-      "title": "小羊毛, 注册送3000积分, 蚂蚁数科大模型",
-      "summary": "小羊毛, 注册送3000积分, 蚂蚁数科大模型",
-      "url": "https://t.me/s/nodeseekc/1093731",
-      "tag": "有条件领",
-      "obtain": "conditional",
       "source": "TG 极客好价",
-      "publishedAt": "2026-12-21T19:11:57.000Z"
+      "publishedAt": "2026-12-22T00:41:56.000Z"
     },
     {
-      "id": "269454",
-      "title": "狭间幻境周三开，借式神行不通了：5套阵容码备好了，按练度抄就行",
-      "summary": "狭间幻境周三开，借式神行不通了：5套阵容码备好了，按练度抄就行白嫖的羊毛又双叒回来了。这次是周三，12月23日维护后到12月29日整整7天。系统每天发3张门票，全勤下来21把，打完御魂、金币、蛇皮材料到手，属于纯白嫖活…",
-      "url": "https://post.smzdm.com/p/ak8ogpd4",
+      "id": "273027",
+      "title": "Claude 发圣诞礼物了",
+      "summary": "Claude 发圣诞礼物了",
+      "url": "https://t.me/s/nodeseekc/1093833",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-21T18:06:43.000Z"
-    },
-    {
-      "id": "272168",
-      "title": "Google AI Pro 6个月免费，新加坡skillsfuture 渠道 留档",
-      "summary": "Senator,I’mSingaporean😅入口https://grow.google/intl/en_sg/redeem-google-ai-pro/目前课程免费",
-      "url": "https://www.nodeseek.com/post-1146568-1",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-21T17:55:52.000Z"
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-22T00:36:36.000Z"
     }
   ]
 };
