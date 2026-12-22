@@ -7,7 +7,7 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-22T16:40:45.193Z",
+  "updatedAt": "2026-12-22T21:54:15.968Z",
   "items": [
     {
       "id": "278122",
@@ -20,44 +20,44 @@ window.WOOL_DATA = {
       "publishedAt": "2026-12-22T22:46:24.000Z"
     },
     {
-      "id": "278618",
-      "title": "Epic2026 假日特卖连送第七款神秘游戏《抓抓地牢》",
-      "summary": "登录后一键领取地址 截止时间： Thu, Dec 24, 2026 12:00 AM CST [!note] 闪现发帖（雾） 4 个帖子 - 2 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3410799",
+      "id": "279360",
+      "title": "《CyberArena》将转付费，现在还能直接免费入库",
+      "summary": "[sframe]3751810[/sframe] https://store.steampowered.com/news/app/3751810/view/759583093144160200",
+      "url": "https://keylol.com/t1058887-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-22T21:09:39.000Z"
+    },
+    {
+      "id": "279190",
+      "title": "《OneShot》十周年纪念短篇《OneShot: The Pancake Episode》现已免费推出",
+      "summary": "[sframe]5628110[/sframe] [sframe]420530[/sframe] 2024 年发布的《OneShot》原版（2014）十周年纪念短篇，Steam 版本（2016）是后来重制的，今年也是十…",
+      "url": "https://keylol.com/t1058885-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-22T19:11:24.000Z"
+    },
+    {
+      "id": "278957",
+      "title": "【🔔提醒】神秘遊戲揭曉？Lenovo 23 小時後限量免費領取《Prey》",
+      "summary": "[k0]限量免費領取 《Prey》[/k0] [k2]🔍 前期提要[/k2] [k2]💬 想說的話[/k2] [/td][/tr] [/table][/td][/tr] [/table][/td][/tr] [/t…",
+      "url": "https://keylol.com/t1058882-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-22T17:37:54.000Z"
+    },
+    {
+      "id": "278871",
+      "title": "Saily赠金补偿",
+      "summary": "Saily赠金补偿",
+      "url": "https://t.me/s/nodeseekc/1095925",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-22T16:24:34.000Z"
-    },
-    {
-      "id": "278571",
-      "title": "EPIC 第六款",
-      "summary": "EPIC 第六款",
-      "url": "https://t.me/s/nodeseekc/1095810",
-      "tag": "直接白嫖",
-      "obtain": "free",
       "source": "TG 极客好价",
-      "publishedAt": "2026-12-22T16:13:24.000Z"
-    },
-    {
-      "id": "278496",
-      "title": "Muse 。在加入后的 48 小时内通过“设置”兑现我的邀请码，我们就能分别获得 10 亿个 Muse 词元。 邀…",
-      "summary": "Muse 。在加入后的 48 小时内通过“设置”兑现我的邀请码，我们就能分别获得 10 亿个 Muse 词元。 邀请码：57SPQ0",
-      "url": "https://t.me/s/nodeseekc/1095773",
-      "tag": "含兑换码",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-22T15:51:54.000Z"
-    },
-    {
-      "id": "278488",
-      "title": "喜加一｜EPIC 限免（12.22）:「我在地府打麻将」",
-      "summary": "不好意思，末班车了！！10 分钟！！ 本期限免 Demonic Mahjong「我在地府打麻将」 注：领取截止！12/23，00:00 链接： 电脑端 3 个帖子 - 3 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3410645",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-22T15:50:15.000Z"
+      "publishedAt": "2026-12-22T17:37:17.000Z"
     }
   ]
 };
