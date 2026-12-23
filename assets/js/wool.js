@@ -7,7 +7,7 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-23T02:13:59.564Z",
+  "updatedAt": "2026-12-23T09:03:56.402Z",
   "items": [
     {
       "id": "279898",
@@ -20,44 +20,44 @@ window.WOOL_DATA = {
       "publishedAt": "2026-12-23T09:19:15.000Z"
     },
     {
-      "id": "280008",
-      "title": "LiveTerminal免费鸡",
-      "summary": "之前默认强KYC没管，现在松绑了直接绑卡可以免费1个月，欧美精选人士KYC后可以免费1年。扣卡走的whop.com（不熟），试了个不到1刀余额的没过去，保底4.99刀应该需要，安全性自己评估。Mini:2vCPUs,4…",
-      "url": "https://www.nodeseek.com/post-1149319-1",
+      "id": "282284",
+      "title": "分享一个拿一年千问AI会员的路子，还能吃10亿偷啃",
+      "summary": "全国首个“Token 自由岛”上线了！一上岛就收短信送一年 千问AI 会员，长住还能领 10 亿 Token！ 浙江舟山黄龙岛联合千问办公和阿里公益搞的活动： 登岛预约就能免费领千问办公年卡，哪怕只玩个周末，回家照样用…",
+      "url": "https://www.nodeloc.com/t/123793",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-23T01:40:45.000Z"
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-23T07:24:27.000Z"
     },
     {
-      "id": "279949",
-      "title": "速蹬grokbot",
-      "summary": "GrokBot：已将所有用户的每周使用限额提高一倍，有效期至1月4日。",
-      "url": "https://www.nodeseek.com/post-1149282-1",
+      "id": "282152",
+      "title": "国产悬疑剧情游戏《乌合之众》众筹Key已发",
+      "summary": "之前在“新集物APP”参与众筹的玩家现可在APP底部“消息”领取游戏激活码*（小程序没有消息栏，必须下载APP） 游戏将于2027年3月发售",
+      "url": "https://keylol.com/t1058915-1-1",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-23T01:26:07.000Z"
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-23T07:12:04.000Z"
     },
     {
-      "id": "279844",
-      "title": "【天津】农行五元不清楚是否为受邀",
-      "summary": "【中国农业银行】 点go.abchina.com/k/PMM 数币支付0.1元领5元微信立减金，有效期至本月底，详询95599。拒收请回复R 5 个帖子 - 5 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3411948",
+      "id": "281873",
+      "title": "【TQ】GoogleCloud免费鸡us-west1测试存档",
+      "summary": "【TQ】GoogleCloud免费鸡us-west1测试存档",
+      "url": "https://t.me/s/nodeseekc/1096916",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-23T06:33:41.000Z"
+    },
+    {
+      "id": "281861",
+      "title": "【公益推广】免费！免费！还是XX的免费！",
+      "summary": "首先对不起各位佬！ 先跟之前关注 落笔 的各位佬道个歉。 在这个关于落笔的帖子中，说后续开源8B的小模型，但是要食言了，老板暗示我不开放权重， 对不起各位佬了。 但是 落笔的网页端和API全部免费开放，不需要 LDC，…",
+      "url": "https://linux.do/t/topic/3414465",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-23T01:07:58.000Z"
-    },
-    {
-      "id": "279660",
-      "title": "万里汇羊毛，注册国区汇款支付宝＞£100得£10",
-      "summary": "万里汇羊毛，注册国区汇款支付宝＞£100得£10",
-      "url": "https://t.me/s/nodeseekc/1096118",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-23T00:23:25.000Z"
+      "publishedAt": "2026-12-23T06:30:15.000Z"
     }
   ]
 };
