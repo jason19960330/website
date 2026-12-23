@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-23T16:32:46.565Z",
+  "updatedAt": "2026-12-23T21:33:06.802Z",
   "items": [
     {
-      "id": "285647",
-      "title": "【情报】Grok Premium 4X 0$/14day——大家还不赶快薅羊毛，这不把额度蹬完vav",
-      "summary": "【情报】Grok Premium 4X 0$/14day——大家还不赶快薅羊毛，这不把额度蹬完vav",
-      "url": "https://t.me/s/nodeseekc/1098246",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-23T16:30:00.000Z"
-    },
-    {
-      "id": "285518",
-      "title": "GeeksforGeeks 印度活动一个月gpt plus，有能力的佬来领吧！",
-      "summary": "求点个赞，差不多三级了 ChatGPT 2 个帖子 - 2 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3417907",
+      "id": "286292",
+      "title": "Devin 送羊毛了 200🔪gpt 额度，只需要订阅 chatgpt 的账号即可",
+      "summary": "应该是有 chstgpt 订阅账号即可领取 Devin200 刀的 gpt 额度。 链接如下 app.devin.ai Devin | The AI Software Engineer Your reliable AI…",
+      "url": "https://linux.do/t/topic/3418312",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-23T16:05:51.000Z"
+      "publishedAt": "2026-12-23T21:03:06.000Z"
     },
     {
-      "id": "285123",
-      "title": "我爱 dmit，刚好流量即将用完，就送流量重置卡。",
-      "summary": "我爱 dmit，刚好流量即将用完，就送流量重置卡。",
-      "url": "https://t.me/s/nodeseekc/1098042",
+      "id": "286224",
+      "title": "【赶快来蹬】大肥鱼1214和glm5.3/超高速200t/s 额度200我起床后会关闭。",
+      "summary": "这次增加了审计功能，不允许渗透 攻击 逆向。不允许红队测试。 200并发。启用的是b300x5 和dxg spark 注意我可能起床后就关闭因为也要干活 https://api.wanai8.com/v1 Base64…",
+      "url": "https://linux.do/t/topic/3418291",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-23T14:54:19.000Z"
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-23T20:29:30.000Z"
     },
     {
-      "id": "285070",
-      "title": "大妈圣诞发福利了",
-      "summary": "大妈圣诞发福利了",
-      "url": "https://t.me/s/nodeseekc/1098031",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-23T14:47:58.000Z"
-    },
-    {
-      "id": "284997",
-      "title": "【重要 ‼️ 】支付宝境外消费券又有了现在10笔",
-      "summary": "【重要 ‼️ 】支付宝境外消费券又有了现在10笔",
-      "url": "https://t.me/s/nodeseekc/1098006",
+      "id": "286082",
+      "title": "《饥荒联机版》寻宝盛宴第二十三天",
+      "summary": "活动网址：https://findersfeast.klei.com/ 今天皮肤为蕨类盆栽 点击篮圈打火机，再点击红圈火把，每个火把需要重新点打火机，共五个火把 游戏内效果 第一天：https://keylol.com…",
+      "url": "https://keylol.com/t1058956-1-1",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-23T14:36:31.000Z"
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-23T18:20:03.000Z"
+    },
+    {
+      "id": "285982",
+      "title": "【2026-12-23】新闻汇总:Epic游戏商城假日特卖第8款免费领取：《算命商》",
+      "summary": "今日音乐推荐 [163]2756220602[/163] [hr] ▎新发售 [hr] ▎Steam折扣 / 其他折扣 [hr] ▎Steam页面上线 / 发售日公布 [hr] ▎慈善包 🎁 [hr] ▎汉化相关 \ud83d…",
+      "url": "https://keylol.com/t1058955-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-23T18:03:01.000Z"
+    },
+    {
+      "id": "285841",
+      "title": "RecoveryFox × WonderFox 圣诞限时免费送正版软件",
+      "summary": "圣诞活动来了，RecoveryFox和WonderFox联合推出限时赠送活动，5款正版软件可以免费领取。有需要的可以去看看，活动结束后可能就没了。活动地址：https://www.wonderfoxrecovery.c…",
+      "url": "https://www.nodeseek.com/post-1151542-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-23T17:17:52.000Z"
     }
   ]
 };
