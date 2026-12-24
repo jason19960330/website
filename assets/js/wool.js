@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-24T08:45:16.803Z",
+  "updatedAt": "2026-12-24T16:25:18.623Z",
   "items": [
     {
-      "id": "288402",
-      "title": "📱 Apple App Store 限免 | 12月24日 - 43款App免费领！",
-      "summary": "共 33 款内购限免 / 10 款本体限免 / 共 43 款（其中 9 款限量兑换），总有一款能派上用场！🔥 精选推荐⭐ Game Shelf: Rate Video Games - 游戏管理收藏架Game Shel…",
-      "url": "https://post.smzdm.com/p/a822e73l",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-24T12:52:23.000Z"
-    },
-    {
-      "id": "289907",
-      "title": "EPIC圣诞活动喜加一《Warframe》限时免费领！",
-      "summary": "https://store.epicgames.com/p/warframe 8 个帖子 - 6 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3422251",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-24T08:38:50.000Z"
-    },
-    {
-      "id": "289893",
-      "title": "白嫖 30000 积分 畅跑 Seedance 2.5！",
-      "summary": "ADC AI 电影比赛 现已开放免费报名，总奖金池高达 36,000 刀 申领与使用路径：务必先提交积分申请 审核通过后约 2 到 3 个工作日 到账 随后即可在 CapCut Video Studio 内 直接选择 …",
-      "url": "https://www.nodeloc.com/t/124015",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-24T08:32:19.000Z"
-    },
-    {
-      "id": "289406",
-      "title": "Workbuddy 接入 HY 4.1 Flash免费到 1 月底。",
-      "summary": "WorkBuddy 新上线 HY 4.1。 15 个帖子 - 12 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3421846",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-24T07:36:49.000Z"
-    },
-    {
-      "id": "289169",
-      "title": "dl.new 送羊毛了 每周1000万 DeepSeek token，免绑卡 GitHub 登录即可",
-      "summary": "佬友注意 ：免费档只有 DeepSeek V4.1 Flash 一个模型，1000万是按 95.5% 缓存命中折算的，缓存命中低的话实际能用的 token 会少一些。 应该是 GitHub 账号登录即可领取每周 100…",
-      "url": "https://linux.do/t/topic/3421598",
+      "id": "292733",
+      "title": "移动话费劵.",
+      "summary": "移动app 给灵犀发口令猜口令赢抢先，然后点跨年领好券 1 个帖子 - 1 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3424879",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-24T07:00:23.000Z"
+      "publishedAt": "2026-12-24T16:21:35.000Z"
+    },
+    {
+      "id": "292730",
+      "title": "EPIC 12.25 掉落",
+      "summary": "https://store.epicgames.com/purchase?offers=1-a148fb3564f043b7819a4fc1fb3df972-b9ce058a8b504386912a78c96b3c73…",
+      "url": "https://www.nodeseek.com/post-1154139-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-24T16:17:36.000Z"
+    },
+    {
+      "id": "292533",
+      "title": "放生三个VOXI优惠码 手慢无",
+      "summary": "放生三个VOXI优惠码 手慢无",
+      "url": "https://t.me/s/nodeseekc/1100620",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-24T15:43:32.000Z"
+    },
+    {
+      "id": "292536",
+      "title": "阿里 126 元赛博鸡蛋！千问办公 28+98 会员免费领，DeepSeek V4.1 Flash 1214 版可用",
+      "summary": "阿里千问办公现在有个 28+98 的会员白嫖活动，合计价值 126 元。里面包含最新的 DeepSeek V4.1 Flash 1214 版本，千问、智谱、Kimi、MiniMax 等模型全部通用。领取方式非常简单，全…",
+      "url": "https://linux.do/t/topic/3424745",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-24T15:43:03.000Z"
+    },
+    {
+      "id": "292598",
+      "title": "【預告】Epic 手機稍後限時免費領取《擼貓模擬器》",
+      "summary": "擼貓模擬器",
+      "url": "https://keylol.com/t1059026-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-24T15:42:34.000Z"
     }
   ]
 };
