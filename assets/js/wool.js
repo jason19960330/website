@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-24T21:29:19.084Z",
+  "updatedAt": "2026-12-25T01:45:43.546Z",
   "items": [
     {
-      "id": "293344",
-      "title": "圣诞快乐 - 所有人都可免费使用 HTTP 代理",
-      "summary": "圣诞快乐！为了感谢NL，我将为大家提供一个专属的美国IP地址轮换池——住宅和移动IP地址都可用！HTTP代理： 这部分内容仅节点成员可见 ——是的，您可以直接从中国大陆连接。",
-      "url": "https://www.nodeloc.com/t/124110",
+      "id": "294257",
+      "title": "E宝第9款开箱：年度佳作《星之海》0元领，明晚0点下架",
+      "summary": "圣诞早上还在睡的，赶紧醒醒——E宝假日十五连送第9款已经上架：《星之海：日落版》，0元领，明天0点下架。微博微博前面八天，小甜点送过，中等菜也送过，第九天直接把一道拿奖拿到手软的名菜端上桌了。这游戏什么来头《星之海》是…",
+      "url": "https://post.smzdm.com/p/az88p0lr",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "什么值得买",
+      "publishedAt": "2026-12-25T09:27:39.000Z"
+    },
+    {
+      "id": "294226",
+      "title": "epic连送游戏第九款",
+      "summary": "epic连送游戏第九款",
+      "url": "https://t.me/s/nodeseekc/1101164",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-25T01:24:01.000Z"
+    },
+    {
+      "id": "294225",
+      "title": "cue放开注册了",
+      "summary": "cue放开注册了",
+      "url": "https://t.me/s/nodeseekc/1101163",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-24T18:55:03.000Z"
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-25T01:23:09.000Z"
     },
     {
-      "id": "293219",
-      "title": "Epic 限时免费 截止于2026/12/26 00:00",
-      "summary": "神秘游戏第 9 弹 Sea of Stars: Sunset Edition： https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97 1 个帖…",
-      "url": "https://meta.appinn.net/t/topic/99907",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "小众软件",
-      "publishedAt": "2026-12-24T18:32:37.000Z"
-    },
-    {
-      "id": "293220",
-      "title": "Epic 手机喜加一 《Calico》双端限免，截止 2027-01-01",
-      "summary": "手机端 Epic 限免，Android / iOS 双端可领，原价 €4.49，截止北京时间 2027-01-01 00:00： Android： https://store.epicgames.com/p/calic…",
-      "url": "https://meta.appinn.net/t/topic/99906",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "小众软件",
-      "publishedAt": "2026-12-24T18:12:32.000Z"
-    },
-    {
-      "id": "293140",
-      "title": "【2026-12-24】新闻汇总:Epic游戏商城假日特卖第9款免费领取：《星之海》",
-      "summary": "今日音乐推荐 [163]22705459[/163] [hr] ▎Steam折扣 / 其他折扣 [hr] ▎Steam页面上线 / 发售日公布 [hr] ▎慈善包 🎁 [hr] ▎汉化相关 🔴 游戏新闻",
-      "url": "https://keylol.com/t1059038-1-1",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-24T17:38:38.000Z"
-    },
-    {
-      "id": "293015",
-      "title": "netcup EOS又可以开新机器了",
-      "summary": "rt，刚开了一台。",
-      "url": "https://www.nodeseek.com/post-1154265-1",
+      "id": "294091",
+      "title": "送一个月印度的chatgpt plus",
+      "summary": "节点和卡都有要求，有缘人拿去吧 chatgpt.com ChatGPT 5 个帖子 - 4 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3425666",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-24T17:12:45.000Z"
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-25T00:56:35.000Z"
+    },
+    {
+      "id": "293959",
+      "title": "绑定ChatGPT付费计划后，Devin AI 免费领取 $200 Cloud Credit 留档",
+      "summary": "绑定ChatGPT付费计划后，Devin AI 免费领取 $200 Cloud Credit 留档",
+      "url": "https://t.me/s/nodeseekc/1101065",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-25T00:27:04.000Z"
     }
   ]
 };
