@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-25T01:45:43.546Z",
+  "updatedAt": "2026-12-25T08:55:51.827Z",
   "items": [
     {
-      "id": "294257",
-      "title": "E宝第9款开箱：年度佳作《星之海》0元领，明晚0点下架",
-      "summary": "圣诞早上还在睡的，赶紧醒醒——E宝假日十五连送第9款已经上架：《星之海：日落版》，0元领，明天0点下架。微博微博前面八天，小甜点送过，中等菜也送过，第九天直接把一道拿奖拿到手软的名菜端上桌了。这游戏什么来头《星之海》是…",
-      "url": "https://post.smzdm.com/p/az88p0lr",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-25T09:27:39.000Z"
-    },
-    {
-      "id": "294226",
-      "title": "epic连送游戏第九款",
-      "summary": "epic连送游戏第九款",
-      "url": "https://t.me/s/nodeseekc/1101164",
+      "id": "297136",
+      "title": "反重力重置了 好久没白送重置了",
+      "summary": "反重力重置了 好久没白送重置了",
+      "url": "https://t.me/s/nodeseekc/1102223",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "TG 极客好价",
-      "publishedAt": "2026-12-25T01:24:01.000Z"
+      "publishedAt": "2026-12-25T08:35:05.000Z"
     },
     {
-      "id": "294225",
-      "title": "cue放开注册了",
-      "summary": "cue放开注册了",
-      "url": "https://t.me/s/nodeseekc/1101163",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-25T01:23:09.000Z"
-    },
-    {
-      "id": "294091",
-      "title": "送一个月印度的chatgpt plus",
-      "summary": "节点和卡都有要求，有缘人拿去吧 chatgpt.com ChatGPT 5 个帖子 - 4 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3425666",
+      "id": "297062",
+      "title": "还有20小时可用免费DeepSeek-V4.1-Flash-1214",
+      "summary": "如图在别的地方看到的 14 个帖子 - 10 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3429034",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-25T00:56:35.000Z"
+      "publishedAt": "2026-12-25T08:29:57.000Z"
     },
     {
-      "id": "293959",
-      "title": "绑定ChatGPT付费计划后，Devin AI 免费领取 $200 Cloud Credit 留档",
-      "summary": "绑定ChatGPT付费计划后，Devin AI 免费领取 $200 Cloud Credit 留档",
-      "url": "https://t.me/s/nodeseekc/1101065",
+      "id": "297057",
+      "title": "赠送2周 Grok Bot 剩余20次",
+      "summary": "赠送2周 Grok Bot 剩余20次",
+      "url": "https://t.me/s/nodeseekc/1102194",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-25T08:27:45.000Z"
+    },
+    {
+      "id": "296966",
+      "title": "送 Panstar 圣诞活动流量券，含 US/DE/JP/SG/HK/UK 等区域共 64 张",
+      "summary": "送 Panstar 圣诞活动流量券，含 US/DE/JP/SG/HK/UK 等区域共 64 张",
+      "url": "https://t.me/s/nodeseekc/1102155",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-25T08:15:01.000Z"
+    },
+    {
+      "id": "296942",
+      "title": "ChatGPT 圣诞福利，送一个月 Team 订阅(实测googlepay+bybit卡秒过)",
+      "summary": "url ChatGPT googlepay+bybit卡+美区烂ip+美区免税州地址 25 个帖子 - 16 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3428923",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-25T00:27:04.000Z"
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-25T08:14:46.000Z"
     }
   ]
 };
