@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-25T16:30:09.514Z",
+  "updatedAt": "2026-12-25T21:34:40.390Z",
   "items": [
     {
-      "id": "300185",
-      "title": "ZCode 推出 GLM-5.4 圣诞 Token 礼包，单账号可领 1 亿 Token",
-      "summary": "ZCode 推出 GLM-5.4 圣诞 Token 礼包，单账号可领 1 亿 Token",
-      "url": "https://t.me/s/nodeseekc/1103556",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-25T16:11:31.000Z"
-    },
-    {
-      "id": "300116",
-      "title": "【Epic喜加一 12/26】《死亡循环》",
-      "summary": "https://store.epicgames.com/p/deathloop E宝今日免费游戏《deathloop》，感兴趣的佬友记得领一下！ 4 个帖子 - 4 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3431193",
+      "id": "300849",
+      "title": "深夜给大家发福利，白嫖的大模型节点,API KEY直接接入",
+      "summary": "包含了很多大家喜欢的大模型,无rpm等等限制，请大家尽快薅 Sybil is free until January 1. Paid plans and per-token pricing start Jan 1. 13…",
+      "url": "https://linux.do/t/topic/3431591",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-25T16:03:10.000Z"
+      "publishedAt": "2026-12-25T19:50:38.000Z"
     },
     {
-      "id": "299889",
-      "title": "ChatGPT 插件又送积分额度了",
-      "summary": "地址：https://chatgpt.com/plugins1.2.",
-      "url": "https://www.nodeseek.com/post-1157100-1",
+      "id": "300720",
+      "title": "Gemini学生优惠（二验）还是可以通过",
+      "summary": "Gemini学生优惠（二验）还是可以通过",
+      "url": "https://t.me/s/nodeseekc/1103751",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-25T15:26:59.000Z"
-    },
-    {
-      "id": "299828",
-      "title": "# Sybil 全部模型免费至 2027 年 1 月 1 日",
-      "summary": "# Sybil 全部模型免费至 2027 年 1 月 1 日",
-      "url": "https://t.me/s/nodeseekc/1103395",
-      "tag": "直接白嫖",
-      "obtain": "free",
       "source": "TG 极客好价",
-      "publishedAt": "2026-12-25T15:15:36.000Z"
+      "publishedAt": "2026-12-25T18:34:35.000Z"
     },
     {
-      "id": "299887",
-      "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
-      "summary": "IT之家 12 月 25 日消息，Perplexity 面向付费用户推出假期限时赠送活动，为其编程智能体提供 10 万点额外额度，价值约 1,000 美元 （IT之家注：现汇率约合 6,689 元人民币） 。 这部分额…",
-      "url": "https://www.ithome.com/1/047/753.htm",
+      "id": "300715",
+      "title": "《饥荒联机版》寻宝盛宴第二十五天，今天为点数",
+      "summary": "活动网址：https://findersfeast.klei.com/ 今天为1200科雷点数，无皮肤 ①点击一下红圈斧子 ②点击左上松树，然后继续点击其他红圈斧子，一共需要点击六次斧子，点击六次松树 第一天：http…",
+      "url": "https://keylol.com/t1059126-1-1",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "rss ithome",
-      "publishedAt": "2026-12-25T14:46:30.000Z"
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-25T18:18:54.000Z"
+    },
+    {
+      "id": "300571",
+      "title": "Botkeep 圣诞福利 — 免费 3 个月，免费托管 Discord 机器人、应用或网站",
+      "summary": "3个服务器实例1.5GB内存+1GB存储无需绑定银行卡免费使用3个月兑换码：CHRISTMAS2026领取地址：https://botkeep.cloud/app/billing限前10,000个账户截止时间：2027…",
+      "url": "https://www.nodeseek.com/post-1157403-1",
+      "tag": "含兑换码",
+      "obtain": "free",
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-25T17:44:09.000Z"
+    },
+    {
+      "id": "300576",
+      "title": "Amazon Music Unlimited — 免费 3 个月",
+      "summary": "Amazon Music Unlimited — 免费 3 个月",
+      "url": "https://t.me/s/nodeseekc/1103711",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-25T17:42:53.000Z"
     }
   ]
 };
