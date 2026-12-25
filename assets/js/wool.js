@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-25T08:55:51.827Z",
+  "updatedAt": "2026-12-25T16:30:09.514Z",
   "items": [
     {
-      "id": "297136",
-      "title": "反重力重置了 好久没白送重置了",
-      "summary": "反重力重置了 好久没白送重置了",
-      "url": "https://t.me/s/nodeseekc/1102223",
+      "id": "300185",
+      "title": "ZCode 推出 GLM-5.4 圣诞 Token 礼包，单账号可领 1 亿 Token",
+      "summary": "ZCode 推出 GLM-5.4 圣诞 Token 礼包，单账号可领 1 亿 Token",
+      "url": "https://t.me/s/nodeseekc/1103556",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "TG 极客好价",
-      "publishedAt": "2026-12-25T08:35:05.000Z"
+      "publishedAt": "2026-12-25T16:11:31.000Z"
     },
     {
-      "id": "297062",
-      "title": "还有20小时可用免费DeepSeek-V4.1-Flash-1214",
-      "summary": "如图在别的地方看到的 14 个帖子 - 10 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3429034",
+      "id": "300116",
+      "title": "【Epic喜加一 12/26】《死亡循环》",
+      "summary": "https://store.epicgames.com/p/deathloop E宝今日免费游戏《deathloop》，感兴趣的佬友记得领一下！ 4 个帖子 - 4 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3431193",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-25T16:03:10.000Z"
+    },
+    {
+      "id": "299889",
+      "title": "ChatGPT 插件又送积分额度了",
+      "summary": "地址：https://chatgpt.com/plugins1.2.",
+      "url": "https://www.nodeseek.com/post-1157100-1",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-25T08:29:57.000Z"
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-25T15:26:59.000Z"
     },
     {
-      "id": "297057",
-      "title": "赠送2周 Grok Bot 剩余20次",
-      "summary": "赠送2周 Grok Bot 剩余20次",
-      "url": "https://t.me/s/nodeseekc/1102194",
+      "id": "299828",
+      "title": "# Sybil 全部模型免费至 2027 年 1 月 1 日",
+      "summary": "# Sybil 全部模型免费至 2027 年 1 月 1 日",
+      "url": "https://t.me/s/nodeseekc/1103395",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "TG 极客好价",
-      "publishedAt": "2026-12-25T08:27:45.000Z"
+      "publishedAt": "2026-12-25T15:15:36.000Z"
     },
     {
-      "id": "296966",
-      "title": "送 Panstar 圣诞活动流量券，含 US/DE/JP/SG/HK/UK 等区域共 64 张",
-      "summary": "送 Panstar 圣诞活动流量券，含 US/DE/JP/SG/HK/UK 等区域共 64 张",
-      "url": "https://t.me/s/nodeseekc/1102155",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-25T08:15:01.000Z"
-    },
-    {
-      "id": "296942",
-      "title": "ChatGPT 圣诞福利，送一个月 Team 订阅(实测googlepay+bybit卡秒过)",
-      "summary": "url ChatGPT googlepay+bybit卡+美区烂ip+美区免税州地址 25 个帖子 - 16 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3428923",
+      "id": "299887",
+      "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
+      "summary": "IT之家 12 月 25 日消息，Perplexity 面向付费用户推出假期限时赠送活动，为其编程智能体提供 10 万点额外额度，价值约 1,000 美元 （IT之家注：现汇率约合 6,689 元人民币） 。 这部分额…",
+      "url": "https://www.ithome.com/1/047/753.htm",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-25T08:14:46.000Z"
+      "source": "rss ithome",
+      "publishedAt": "2026-12-25T14:46:30.000Z"
     }
   ]
 };
