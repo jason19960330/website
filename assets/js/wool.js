@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-26T15:15:45.899Z",
+  "updatedAt": "2026-12-26T19:41:03.971Z",
   "items": [
     {
-      "id": "305757",
-      "title": "免费短信轰炸机",
-      "summary": "经常收不到验证码，分不清是运营商拦截还是网站没发。自己做了个小工具 smsbox，输入自己的手机号，一键测 190 多个网站的短信到达情况，哪些能收到、哪些被拦，结果还会发到邮箱。 免费，注册就能用，每天 2 次。只测…",
-      "url": "https://www.nodeloc.com/t/124410",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-26T14:19:26.000Z"
-    },
-    {
-      "id": "305724",
-      "title": "【26-12-26至27-01-25】《无主之地》金钥匙兑换码",
-      "summary": "[k2]兑换代码[/k2] 《无主之地》《无主之地2》《无主之地：前传》《无主之地3》《无主之地4》各5把金钥匙及《小缇娜的奇幻之地》5把骷髅钥匙。 兑换有效期截止至2027年1月25日：HXFTB-SK3RW-TJ3…",
-      "url": "https://keylol.com/t1059182-1-1",
+      "id": "306766",
+      "title": "《饥荒联机版》寻宝盛宴第二十六天",
+      "summary": "活动网址：https://findersfeast.klei.com/ 今天皮肤为战争鞍具 点击红圈五个机器人部件 游戏内效果 第一天：https://keylol.com/t1056982-1-1 之前没做过的需要从…",
+      "url": "https://keylol.com/t1059206-1-1",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "其乐 Keylol",
-      "publishedAt": "2026-12-26T13:57:55.000Z"
+      "publishedAt": "2026-12-26T18:48:54.000Z"
     },
     {
-      "id": "305298",
-      "title": "Epic游戏再加一",
-      "summary": "Epic 游戏商城正限时免费送第一人称心理恐怖游戏《The Seven Enchantments》， A first-person folk horror story about a scammer exorcist …",
-      "url": "https://linux.do/t/topic/3435023",
+      "id": "306760",
+      "title": "Epic 限时免费 5款游戏",
+      "summary": "The Seven Enchantments： https://store.epicgames.com/p/the-seven-enchantments-374db8 模拟火车世界7 Free Starter Edit…",
+      "url": "https://meta.appinn.net/t/topic/100117",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "小众软件",
+      "publishedAt": "2026-12-26T18:38:10.000Z"
+    },
+    {
+      "id": "306295",
+      "title": "移动ai回复领话费券",
+      "summary": "口令是跨年领好券 7 个帖子 - 7 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3435850",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-26T12:59:44.000Z"
+      "publishedAt": "2026-12-26T16:09:58.000Z"
     },
     {
-      "id": "305333",
-      "title": "12月26日 iOS限免精选：16款无内购App，国区可下",
-      "summary": "只收录 App Store 本体限免、确认无内购 的 App，国区可直接下载。价格以 App Store 实际显示为准，限免随时可能结束。本期 16 款，按类目分组，每款附功能说明和官方链接。生活やさしい紫微斗数原价 …",
-      "url": "https://post.smzdm.com/p/a5rrmgm3",
+      "id": "306246",
+      "title": "本周免费游戏盘点：Steam 三款限时入库，Epic 今晚零点换批",
+      "summary": "头图2026 年 12 月 26 日周六晚上。距离 2027 年只剩几天，两大商店的免费节奏却完全错开：Steam 这边挂着三款\"限时入库\"的资料片，领取后永久进库存，最晚一款要开到元旦之后；Epic 这边是假日连送的…",
+      "url": "https://post.smzdm.com/p/a822k5wl",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "什么值得买",
-      "publishedAt": "2026-12-26T12:54:29.000Z"
+      "publishedAt": "2026-12-26T15:53:50.000Z"
     },
     {
-      "id": "305066",
-      "title": "Google 开放 Antigravity Ultra 6 个月免费申请（限科研人员）",
-      "summary": "频道 • 核心权益：最高使用额度 + Gemini 4 Argon 权限 + Science 插件（含 30+ 生命科学数据库） • 面向人群：高校师生（学生/博后/PI）、非营利及国家实验室研究员 • 申请步骤： 1…",
-      "url": "https://www.nodeloc.com/t/124390",
+      "id": "306155",
+      "title": "免费的云端MacOS虚拟机，需要GitHub帐户 留档",
+      "summary": "免费的云端MacOS虚拟机，需要GitHub帐户 留档",
+      "url": "https://t.me/s/nodeseekc/1105689",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-26T12:27:07.000Z"
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-26T15:39:06.000Z"
     }
   ]
 };
