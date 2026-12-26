@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-25T21:34:40.390Z",
+  "updatedAt": "2026-12-26T01:45:14.937Z",
   "items": [
     {
-      "id": "300849",
-      "title": "深夜给大家发福利，白嫖的大模型节点,API KEY直接接入",
-      "summary": "包含了很多大家喜欢的大模型,无rpm等等限制，请大家尽快薅 Sybil is free until January 1. Paid plans and per-token pricing start Jan 1. 13…",
-      "url": "https://linux.do/t/topic/3431591",
+      "id": "301623",
+      "title": "Sybil 全部开源模型免费到 2027 年 1 月 1 日，含 API，免绑卡",
+      "summary": "Sybil 全部开源模型免费到 2027 年 1 月 1 日，含 API，免绑卡",
+      "url": "https://t.me/s/nodeseekc/1104003",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-26T01:36:25.000Z"
+    },
+    {
+      "id": "301429",
+      "title": "Itch游戏喜➕N，圣诞大礼包来了",
+      "summary": "Itch Winter Sale 2026 collected games laby hotdog 发生啥了 univocity poubelle saga roseandcross assassin maze eas…",
+      "url": "https://linux.do/t/topic/3431935",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-25T19:50:38.000Z"
+      "publishedAt": "2026-12-26T00:54:09.000Z"
     },
     {
-      "id": "300720",
-      "title": "Gemini学生优惠（二验）还是可以通过",
-      "summary": "Gemini学生优惠（二验）还是可以通过",
-      "url": "https://t.me/s/nodeseekc/1103751",
+      "id": "301422",
+      "title": "参加 ADC AI 电影制作竞赛，白嫖 30000 积分，畅跑 Seedance 2.5！",
+      "summary": "参加 ADC AI 电影制作竞赛，白嫖 30000 积分，畅跑 Seedance 2.5！",
+      "url": "https://t.me/s/nodeseekc/1103931",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "TG 极客好价",
-      "publishedAt": "2026-12-25T18:34:35.000Z"
+      "publishedAt": "2026-12-26T00:50:22.000Z"
     },
     {
-      "id": "300715",
-      "title": "《饥荒联机版》寻宝盛宴第二十五天，今天为点数",
-      "summary": "活动网址：https://findersfeast.klei.com/ 今天为1200科雷点数，无皮肤 ①点击一下红圈斧子 ②点击左上松树，然后继续点击其他红圈斧子，一共需要点击六次斧子，点击六次松树 第一天：http…",
-      "url": "https://keylol.com/t1059126-1-1",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-25T18:18:54.000Z"
-    },
-    {
-      "id": "300571",
-      "title": "Botkeep 圣诞福利 — 免费 3 个月，免费托管 Discord 机器人、应用或网站",
-      "summary": "3个服务器实例1.5GB内存+1GB存储无需绑定银行卡免费使用3个月兑换码：CHRISTMAS2026领取地址：https://botkeep.cloud/app/billing限前10,000个账户截止时间：2027…",
-      "url": "https://www.nodeseek.com/post-1157403-1",
-      "tag": "含兑换码",
+      "id": "301418",
+      "title": "VPS补货雷达：DMIT、搬瓦工、RackNerd、GreenCloud 低价套餐库存监控，免费订阅",
+      "summary": "VPS补货雷达：DMIT、搬瓦工、RackNerd、GreenCloud 低价套餐库存监控，免费订阅",
+      "url": "https://t.me/s/nodeseekc/1103927",
+      "tag": "直接白嫖",
       "obtain": "free",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-25T17:44:09.000Z"
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-26T00:48:33.000Z"
     },
     {
-      "id": "300576",
-      "title": "Amazon Music Unlimited — 免费 3 个月",
-      "summary": "Amazon Music Unlimited — 免费 3 个月",
-      "url": "https://t.me/s/nodeseekc/1103711",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-25T17:42:53.000Z"
+      "id": "301309",
+      "title": "GOG游戏喜加一",
+      "summary": "Memoria GOG领取 1 个帖子 - 1 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3431762",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-26T00:26:39.000Z"
     }
   ]
 };
