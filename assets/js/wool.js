@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-26T01:45:14.937Z",
+  "updatedAt": "2026-12-26T08:34:20.198Z",
   "items": [
     {
-      "id": "301623",
-      "title": "Sybil 全部开源模型免费到 2027 年 1 月 1 日，含 API，免绑卡",
-      "summary": "Sybil 全部开源模型免费到 2027 年 1 月 1 日，含 API，免绑卡",
-      "url": "https://t.me/s/nodeseekc/1104003",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-26T01:36:25.000Z"
+      "id": "303553",
+      "title": "赛博领鸡蛋：GOG 限时免费领取《黑暗之眼：记忆》，手绘奇幻点击解谜游戏",
+      "summary": "原始链接在： 赛博领鸡蛋：GOG 限时免费领取《黑暗之眼：记忆》，手绘奇幻点击解谜游戏 - 小众软件 GOG 冬季促销期间又来 赛博领鸡蛋 了。这次限时免费的是奇幻点击式解谜冒险游戏 《 黑暗之眼：记忆 / Memor…",
+      "url": "https://meta.appinn.net/t/topic/100068",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "小众软件",
+      "publishedAt": "2026-12-26T07:26:51.000Z"
     },
     {
-      "id": "301429",
-      "title": "Itch游戏喜➕N，圣诞大礼包来了",
-      "summary": "Itch Winter Sale 2026 collected games laby hotdog 发生啥了 univocity poubelle saga roseandcross assassin maze eas…",
-      "url": "https://linux.do/t/topic/3431935",
+      "id": "303408",
+      "title": "Google 免费提供 6 个月 Antigravity Ultra 科研渠道 留档",
+      "summary": "申请方式打开申请页面：https://antigravity.google/use-cases/science填写机构邮箱和实验室主页。提供ORCID或GoogleScholar个人主页。用3～4句话介绍自己的研究。福…",
+      "url": "https://www.nodeseek.com/post-1158389-1",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-26T07:15:45.000Z"
+    },
+    {
+      "id": "303049",
+      "title": "免费领100美刀api额度，opus5.6和astra6.3可用",
+      "summary": "把图一甩给muse，直接让它帮忙领就行了 17 个帖子 - 15 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3433362",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-26T00:54:09.000Z"
+      "publishedAt": "2026-12-26T06:16:10.000Z"
     },
     {
-      "id": "301422",
-      "title": "参加 ADC AI 电影制作竞赛，白嫖 30000 积分，畅跑 Seedance 2.5！",
-      "summary": "参加 ADC AI 电影制作竞赛，白嫖 30000 积分，畅跑 Seedance 2.5！",
-      "url": "https://t.me/s/nodeseekc/1103931",
+      "id": "302746",
+      "title": "免费.com域名拿到手",
+      "summary": "免费.com域名拿到手",
+      "url": "https://t.me/s/nodeseekc/1104390",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-26T05:10:13.000Z"
+    },
+    {
+      "id": "302475",
+      "title": "顺丰899积分兑换10天猫超市卡",
+      "summary": "路径为 顺丰小程序或者app 会员日 积分兑换 需要近一年寄过快递才可以兑换 1 个帖子 - 1 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3432927",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-26T00:50:22.000Z"
-    },
-    {
-      "id": "301418",
-      "title": "VPS补货雷达：DMIT、搬瓦工、RackNerd、GreenCloud 低价套餐库存监控，免费订阅",
-      "summary": "VPS补货雷达：DMIT、搬瓦工、RackNerd、GreenCloud 低价套餐库存监控，免费订阅",
-      "url": "https://t.me/s/nodeseekc/1103927",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-26T00:48:33.000Z"
-    },
-    {
-      "id": "301309",
-      "title": "GOG游戏喜加一",
-      "summary": "Memoria GOG领取 1 个帖子 - 1 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3431762",
-      "tag": "直接白嫖",
-      "obtain": "free",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-26T00:26:39.000Z"
+      "publishedAt": "2026-12-26T04:19:54.000Z"
     }
   ]
 };
