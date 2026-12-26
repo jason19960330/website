@@ -7,8 +7,38 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-26T19:41:03.971Z",
+  "updatedAt": "2026-12-26T23:37:15.801Z",
   "items": [
+    {
+      "id": "307064",
+      "title": "me.solare.cc 有免费新加坡机器了，快不排队。",
+      "summary": "me.solare.cc 有免费新加坡机器了，快不排队。",
+      "url": "https://www.nodeloc.com/t/124437",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-26T22:41:25.000Z"
+    },
+    {
+      "id": "307013",
+      "title": "千问办公免费送会员，到处是拉新链接：28元档和98元档先分清",
+      "summary": "这两天刷知乎、微博，很容易撞见千问办公的推广帖。文案各写各的，文末的下载链接都带着各自的小尾巴，还有帖子明说，拉一个新用户能拿 50 元。会员是真送。阿里这套桌面办公 AI 最近在做拉新，新用户完成新手任务能领一个月个…",
+      "url": "https://post.smzdm.com/p/ad775z4d",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "什么值得买",
+      "publishedAt": "2026-12-26T22:25:57.000Z"
+    },
+    {
+      "id": "306844",
+      "title": "参与活动得4个新的Minecraft披风",
+      "summary": "参与活动得4个新的Minecraft披风",
+      "url": "https://t.me/s/nodeseekc/1105947",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-26T19:55:21.000Z"
+    },
     {
       "id": "306766",
       "title": "《饥荒联机版》寻宝盛宴第二十六天",
@@ -28,36 +58,6 @@ window.WOOL_DATA = {
       "obtain": "free",
       "source": "小众软件",
       "publishedAt": "2026-12-26T18:38:10.000Z"
-    },
-    {
-      "id": "306295",
-      "title": "移动ai回复领话费券",
-      "summary": "口令是跨年领好券 7 个帖子 - 7 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3435850",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-26T16:09:58.000Z"
-    },
-    {
-      "id": "306246",
-      "title": "本周免费游戏盘点：Steam 三款限时入库，Epic 今晚零点换批",
-      "summary": "头图2026 年 12 月 26 日周六晚上。距离 2027 年只剩几天，两大商店的免费节奏却完全错开：Steam 这边挂着三款\"限时入库\"的资料片，领取后永久进库存，最晚一款要开到元旦之后；Epic 这边是假日连送的…",
-      "url": "https://post.smzdm.com/p/a822k5wl",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-26T15:53:50.000Z"
-    },
-    {
-      "id": "306155",
-      "title": "免费的云端MacOS虚拟机，需要GitHub帐户 留档",
-      "summary": "免费的云端MacOS虚拟机，需要GitHub帐户 留档",
-      "url": "https://t.me/s/nodeseekc/1105689",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-26T15:39:06.000Z"
     }
   ]
 };
