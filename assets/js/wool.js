@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-26T23:37:15.801Z",
+  "updatedAt": "2026-12-27T02:52:25.144Z",
   "items": [
     {
-      "id": "307064",
-      "title": "me.solare.cc 有免费新加坡机器了，快不排队。",
-      "summary": "me.solare.cc 有免费新加坡机器了，快不排队。",
-      "url": "https://www.nodeloc.com/t/124437",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-26T22:41:25.000Z"
-    },
-    {
-      "id": "307013",
-      "title": "千问办公免费送会员，到处是拉新链接：28元档和98元档先分清",
-      "summary": "这两天刷知乎、微博，很容易撞见千问办公的推广帖。文案各写各的，文末的下载链接都带着各自的小尾巴，还有帖子明说，拉一个新用户能拿 50 元。会员是真送。阿里这套桌面办公 AI 最近在做拉新，新用户完成新手任务能领一个月个…",
-      "url": "https://post.smzdm.com/p/ad775z4d",
+      "id": "307957",
+      "title": "Vaaya 免费 LLM API：免绑卡、GitHub 老账号领每天自动领 20 万 Token，无需额外操作，4…",
+      "summary": "注意第一行：条款明示免费模型中国大陆不可用，要海外节点；额度IST午夜重置不结转。免绑卡，不需订阅GitHub老账号：连接≥90天的GitHub账号，一号一份额度免费模型：文本DeepSeekV4.1Flash：主力，…",
+      "url": "https://www.nodeseek.com/post-1160178-1",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-26T22:25:57.000Z"
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-27T02:50:51.000Z"
     },
     {
-      "id": "306844",
-      "title": "参与活动得4个新的Minecraft披风",
-      "summary": "参与活动得4个新的Minecraft披风",
-      "url": "https://t.me/s/nodeseekc/1105947",
+      "id": "307587",
+      "title": "免费新加坡容器",
+      "summary": "分享个今天刚放位的免费新加坡容器：Solare Singapore 04（Oracle SG / 2.5G 内存 / 0 Sun） 正文 分享个刚发现的免费亚太资源，有需要的佬友可以去蹲一下： • 地址： https:…",
+      "url": "https://linux.do/t/topic/3436791",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-27T01:58:39.000Z"
+    },
+    {
+      "id": "307566",
+      "title": "千问办公送一个月免费会员，个人基础版（28一个月）",
+      "summary": "千问办公送一个月免费会员，个人基础版（28一个月）",
+      "url": "https://t.me/s/nodeseekc/1106124",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "TG 极客好价",
-      "publishedAt": "2026-12-26T19:55:21.000Z"
+      "publishedAt": "2026-12-27T01:53:41.000Z"
     },
     {
-      "id": "306766",
-      "title": "《饥荒联机版》寻宝盛宴第二十六天",
-      "summary": "活动网址：https://findersfeast.klei.com/ 今天皮肤为战争鞍具 点击红圈五个机器人部件 游戏内效果 第一天：https://keylol.com/t1056982-1-1 之前没做过的需要从…",
-      "url": "https://keylol.com/t1059206-1-1",
+      "id": "307607",
+      "title": "DIG包的Minimalism",
+      "summary": "使用之后请回复",
+      "url": "https://keylol.com/t1059213-1-1",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "其乐 Keylol",
-      "publishedAt": "2026-12-26T18:48:54.000Z"
+      "publishedAt": "2026-12-27T01:35:16.000Z"
     },
     {
-      "id": "306760",
-      "title": "Epic 限时免费 5款游戏",
-      "summary": "The Seven Enchantments： https://store.epicgames.com/p/the-seven-enchantments-374db8 模拟火车世界7 Free Starter Edit…",
-      "url": "https://meta.appinn.net/t/topic/100117",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "小众软件",
-      "publishedAt": "2026-12-26T18:38:10.000Z"
+      "id": "307479",
+      "title": "DIG包俩有卡喜加一",
+      "summary": "Kitchen Simulator 2015 Minimalism",
+      "url": "https://keylol.com/t1059210-1-1",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-27T00:59:35.000Z"
     }
   ]
 };
