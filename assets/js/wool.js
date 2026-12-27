@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-27T10:07:30.186Z",
+  "updatedAt": "2026-12-27T16:57:57.367Z",
   "items": [
     {
-      "id": "309893",
-      "title": "Discord Nitro 免费领取活动汇总",
-      "summary": "渠道免费时长截止日期参与条件领取方式《使命召唤：现代战争4》1个月2026-12-31（临期）符合条件的玩家查看绑定动视（Activision）账号的邮箱获取链接EpicGames商店1个月2027-01-07近12个…",
-      "url": "https://www.nodeseek.com/post-1160936-1",
+      "id": "312394",
+      "title": "喜加一｜EPIC 圣诞限免（12.28）:「纪念碑谷 3」",
+      "summary": "​ 本期限免 Monument Valley 3「纪念碑谷 3」 注：领取截止！12/29，00:00 链接： 电脑端 1 个帖子 - 1 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3440189",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-27T16:38:53.000Z"
+    },
+    {
+      "id": "312308",
+      "title": "EPIC今日免费",
+      "summary": "EPIC今日免费",
+      "url": "https://t.me/s/nodeseekc/1107895",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-27T16:21:58.000Z"
+    },
+    {
+      "id": "312273",
+      "title": "Epic Games 限時免費《紀念碑谷 3》只送一天，轉換視角解開立體謎題的解謎遊戲",
+      "summary": "Epic Games Store 年末假期限免活動今天送出 ustwo games 的解謎遊戲《紀念碑谷 3》 […] 這篇文章「 Epic Games 限時免費《紀念碑谷 3》只送一天，轉換視角解開立體謎題的解謎遊戲…",
+      "url": "https://free.com.tw/epic-games-monument-valley-3-free",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "rss freegroup",
+      "publishedAt": "2026-12-27T16:14:35.000Z"
+    },
+    {
+      "id": "312186",
+      "title": "发现百度搭子竟然偷偷上了 GPT-6-2-astra 模型，赶紧白嫖起来，注册就有送会员现在",
+      "summary": "今天闲着没事干我去N了一下百度搭子客户端发现她偷偷上了一些新模型GPTgpt-5-6-sol、gpt-5-6-terra、gpt-6-1-sol、gpt-6-2-astra、gpt-6-astra、gpt-6-solD…",
+      "url": "https://www.nodeseek.com/post-1161872-1",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "NodeSeek",
-      "publishedAt": "2026-12-27T08:44:47.000Z"
+      "publishedAt": "2026-12-27T15:58:13.000Z"
     },
     {
-      "id": "309684",
-      "title": "muse 邀请码 O9EW7K",
-      "summary": "muse 邀请码 O9EW7K",
-      "url": "https://t.me/s/nodeseekc/1106922",
-      "tag": "含兑换码",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-27T08:11:55.000Z"
-    },
-    {
-      "id": "309652",
-      "title": "山姆鱼油涨了78%，先别急着囤：你买的可能只有30%是EPA和DHA",
-      "summary": "山姆会员店的 Member’s Mark 鱼油，从 129 元涨到了 229.9 元。一瓶涨 100.9 元，涨幅约 78%，App 上还标着每位会员每 30 天限购 2 件。[1]有小红书用户说，自己上个月买还是 1…",
-      "url": "https://post.smzdm.com/p/apqq7drw",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-27T08:09:21.000Z"
-    },
-    {
-      "id": "309717",
-      "title": "翠鸟谋杀案 Marble Hall Murders(2026) [英国] [剧情/悬疑/犯罪] 英语8.3分【21…",
-      "summary": "![翠鸟谋杀案 Marble Hall Murders] 导演:丽贝卡·加特沃德 编剧:安东尼·霍洛维茨 主演:莱丝利·曼维尔/蒂姆·迈克穆兰/杰米·布莱克利/派翠西亚·霍吉/马克·博纳尔/鲁伯特·彭利-琼斯/哈里·劳…",
-      "url": "https://www.nodeloc.com/t/124505",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-27T08:05:14.000Z"
-    },
-    {
-      "id": "309536",
-      "title": "OpenHands送一百刀额度可用opus5.6",
-      "summary": "可用模型非常多，直接让muse去申请就行了，现在活动实测还可以报名 15 个帖子 - 9 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3438115",
+      "id": "312102",
+      "title": "PT馒头 元旦限免 发5个药 0/5",
+      "summary": "PT馒头 元旦限免 发5个药 0/5",
+      "url": "https://t.me/s/nodeseekc/1107832",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-27T07:49:32.000Z"
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-27T15:39:43.000Z"
     }
   ]
 };
