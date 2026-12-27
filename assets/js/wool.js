@@ -7,27 +7,27 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-27T16:57:57.367Z",
+  "updatedAt": "2026-12-27T21:25:35.397Z",
   "items": [
     {
-      "id": "312394",
-      "title": "喜加一｜EPIC 圣诞限免（12.28）:「纪念碑谷 3」",
-      "summary": "​ 本期限免 Monument Valley 3「纪念碑谷 3」 注：领取截止！12/29，00:00 链接： 电脑端 1 个帖子 - 1 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3440189",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-27T16:38:53.000Z"
+      "id": "312906",
+      "title": "【gamesforfarm】#228 完成任务免费领取《MEMOLOGY: GOYDA》",
+      "summary": "",
+      "url": "https://keylol.com/t1059287-1-1",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-27T21:01:29.000Z"
     },
     {
-      "id": "312308",
-      "title": "EPIC今日免费",
-      "summary": "EPIC今日免费",
-      "url": "https://t.me/s/nodeseekc/1107895",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-27T16:21:58.000Z"
+      "id": "312809",
+      "title": "【gleam.io】完成任务免费领取《Fast Taxi Driver》2500 Keys",
+      "summary": "https://gleam.io/KZ08N/free-x2500-fast-taxi-driver-steam-keys [sframe]5451030[/sframe]",
+      "url": "https://keylol.com/t1059285-1-1",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-27T20:07:17.000Z"
     },
     {
       "id": "312273",
