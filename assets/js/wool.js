@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-28T09:42:09.435Z",
+  "updatedAt": "2026-12-28T20:46:30.042Z",
   "items": [
     {
-      "id": "316692",
-      "title": "[8张]美团免费升杯劵18张",
-      "summary": "1 美团会员送您饮品升杯券*1张，长按复制后打开 美团APP​ 领取→ http://💰uwOTAxOGMyMjk💰 欢迎各位佬自取 1 个帖子 - 1 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3444230",
+      "id": "319361",
+      "title": "《饥荒联机版》寻宝盛宴第二十八天",
+      "summary": "活动网址：https://findersfeast.klei.com/ 今天皮肤为贝雷帽 点击红圈，每点一次会出一只蜘蛛，四只为上限，再点全部缩回去，凑齐十一只，最后点一下篮圈蜘蛛女王 游戏内效果 第一天：https:…",
+      "url": "https://keylol.com/t1059445-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-28T18:16:16.000Z"
+    },
+    {
+      "id": "319315",
+      "title": "德国沃达丰手机号领取2个月Google AI Pro + YouTube Premium",
+      "summary": "活动福利 · Google AI Pro：免费2个月，含 Gemini 高级 AI 功能、5TB 云存储及家庭共享，原价 €21.99/月。 · YouTube Premium：免费2个月，支持无广告观看、后台播放、离…",
+      "url": "https://linux.do/t/topic/3446148",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-28T17:55:36.000Z"
+    },
+    {
+      "id": "319219",
+      "title": "再分享点muse账号 自己注册的",
+      "summary": "Wyatt Wright--------lceudxjda@f.omail.cc------------ Olivia Ellis--------xkrgjgp0ld@f.omail.cc------------ Aa…",
+      "url": "https://www.nodeloc.com/t/124753",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-28T17:06:17.000Z"
+    },
+    {
+      "id": "319172",
+      "title": "12月29号，epic囍+1 异形：隔离 (Alien: Isolation)",
+      "summary": "epic游戏囍+1，不过貌似没中文？总之来都来了，先拿下不亏，12月30日结束，朋友们拿了完事 1 个帖子 - 1 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3446081",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-28T09:34:15.000Z"
+      "publishedAt": "2026-12-28T17:00:37.000Z"
     },
     {
-      "id": "316536",
-      "title": "德国 Vodafone 免费领取两个月 Google AI Pro（5TB），可开通即退订，附赠 YouTube …",
-      "summary": "德国Vodafone的兄弟可以冲了，CallYa预付费主卡也能领！🎁会员权益前两个月€0，原价€21.99/月5TB云盘，支持6人家庭共享Gemini4倍额度GeminiOmni、深度研究、Flow、Notebook…",
-      "url": "https://www.nodeseek.com/post-1163500-1",
+      "id": "319091",
+      "title": "【福利】支付宝 AI 福利社：Kimi 充 1 元得 16 元额度，智谱 7 天体验卡 0 元领",
+      "summary": "支付宝搜「AI福利社」，里面有几个能领的，分享一下：Kimi：首购充1元加赠15元，到手16元额度，能通过API接Codex、ClaudeCode等。智谱：7天免费体验卡，2000积分、至多6000万Tokens，当前…",
+      "url": "https://www.nodeseek.com/post-1164467-1",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "NodeSeek",
-      "publishedAt": "2026-12-28T09:06:42.000Z"
-    },
-    {
-      "id": "316515",
-      "title": "MoMa免费薅2500万Token",
-      "summary": "佬们 领token了 没领过的都可以领 https://ecloud.10086.cn/portal/product/MaaS 第一步：在移动云官网，选择【产品】>【人工智能】>【人工智能平台】>【MoMA模型服务平台…",
-      "url": "https://linux.do/t/topic/3444040",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-28T09:06:09.000Z"
-    },
-    {
-      "id": "316612",
-      "title": "免费API 速登",
-      "summary": "🔥免费AI API来了！ 地址：https://ai.bash.wang/v1 密钥：sk‑shared‑4b38bf836119f3cfb6ce9b3bf288e1cb1c48 可用模型：solar‑pro‑4 ✅…",
-      "url": "https://www.nodeloc.com/t/124681",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-28T08:56:16.000Z"
-    },
-    {
-      "id": "316423",
-      "title": "送一个plus日抛号(未接码)，需要的佬友自取把，",
-      "summary": "只能反代，不能网页版，建议无痕模式， 锁口令： 023969134686b86600a09f249de5e936 密文： U2FsdGVkX18oL2S3AdGI1+ZxMLCbhFeCLJuZmkNTptaqs28e…",
-      "url": "https://linux.do/t/topic/3443931",
-      "tag": "含兑换码",
-      "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-28T08:52:16.000Z"
+      "publishedAt": "2026-12-28T16:35:58.000Z"
     }
   ]
 };
