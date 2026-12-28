@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-27T21:25:35.397Z",
+  "updatedAt": "2026-12-28T01:40:42.207Z",
   "items": [
     {
-      "id": "312906",
-      "title": "【gamesforfarm】#228 完成任务免费领取《MEMOLOGY: GOYDA》",
-      "summary": "",
-      "url": "https://keylol.com/t1059287-1-1",
+      "id": "313358",
+      "title": "冲鸭~邮储信用卡立减金来啦",
+      "summary": "记得上次也有这个活动，用着爽歪歪，没想到这次活动又来了。 支付宝搜索支付宝立减金，会看到“邮储碰一下优惠，领6元信用卡红包”，点一下就到咱们领红包界面咯。 ps:满3.01可用哦，限邮储信用卡，限碰一碰支付，是2个红包…",
+      "url": "https://linux.do/t/topic/3440642",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-27T21:01:29.000Z"
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-28T00:53:09.000Z"
     },
     {
-      "id": "312809",
-      "title": "【gleam.io】完成任务免费领取《Fast Taxi Driver》2500 Keys",
-      "summary": "https://gleam.io/KZ08N/free-x2500-fast-taxi-driver-steam-keys [sframe]5451030[/sframe]",
-      "url": "https://keylol.com/t1059285-1-1",
+      "id": "313208",
+      "title": "美团送奶茶升杯券啦~",
+      "summary": "美团送奶茶，有佬可以试一试。1 美团会员送您饮品升杯券*1张，长按复制后打开 美团APP​ 领取→ http://💰2cYWVmMGRjODE💰 9 个帖子 - 9 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3440567",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-27T20:07:17.000Z"
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-28T00:20:00.000Z"
     },
     {
-      "id": "312273",
-      "title": "Epic Games 限時免費《紀念碑谷 3》只送一天，轉換視角解開立體謎題的解謎遊戲",
-      "summary": "Epic Games Store 年末假期限免活動今天送出 ustwo games 的解謎遊戲《紀念碑谷 3》 […] 這篇文章「 Epic Games 限時免費《紀念碑谷 3》只送一天，轉換視角解開立體謎題的解謎遊戲…",
-      "url": "https://free.com.tw/epic-games-monument-valley-3-free",
+      "id": "313192",
+      "title": "小豆的邀请码，需要的自取",
+      "summary": "有一个小豆的邀请码，需要的佬可以去使用下： 邀请你认识一下小豆：你的主动个人助理，记住你的喜好，照顾你的日常。 邀请码：2Z7HYG activity.doubao.com 小豆 小豆是懂你、能办事的个人 AI 助手。…",
+      "url": "https://linux.do/t/topic/3440551",
+      "tag": "含兑换码",
+      "obtain": "conditional",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-28T00:12:42.000Z"
+    },
+    {
+      "id": "313188",
+      "title": "守望先锋活动要收尾：免费堡垒传奇怎么薅、6900金币礼包谁该买",
+      "summary": "如果你已经半年没打开过守望先锋，现在硬盘里那个几十G的客户端大概早就凉了。但暴雪这波冬季活动刚好走到下半场：12月9日上线的「雪国谜境」，1月5日关闸。一只免费的堡垒传奇皮肤正挂在活动商店里等人来领，商城的圣诞付费礼包…",
+      "url": "https://post.smzdm.com/p/ak88em59",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "rss freegroup",
-      "publishedAt": "2026-12-27T16:14:35.000Z"
+      "source": "什么值得买",
+      "publishedAt": "2026-12-28T00:08:52.000Z"
     },
     {
-      "id": "312186",
-      "title": "发现百度搭子竟然偷偷上了 GPT-6-2-astra 模型，赶紧白嫖起来，注册就有送会员现在",
-      "summary": "今天闲着没事干我去N了一下百度搭子客户端发现她偷偷上了一些新模型GPTgpt-5-6-sol、gpt-5-6-terra、gpt-6-1-sol、gpt-6-2-astra、gpt-6-astra、gpt-6-solD…",
-      "url": "https://www.nodeseek.com/post-1161872-1",
-      "tag": "有条件领",
-      "obtain": "conditional",
+      "id": "313071",
+      "title": "EPIC 12.28 掉落，纪念碑谷 3",
+      "summary": "https://store.epicgames.com/purchase?offers=1-a5a82a0ca371468cb35a9a47e4747082-359f0e7d08a14b6db656522f016e5e…",
+      "url": "https://www.nodeseek.com/post-1162131-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
       "source": "NodeSeek",
-      "publishedAt": "2026-12-27T15:58:13.000Z"
-    },
-    {
-      "id": "312102",
-      "title": "PT馒头 元旦限免 发5个药 0/5",
-      "summary": "PT馒头 元旦限免 发5个药 0/5",
-      "url": "https://t.me/s/nodeseekc/1107832",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-27T15:39:43.000Z"
+      "publishedAt": "2026-12-27T23:25:53.000Z"
     }
   ]
 };
