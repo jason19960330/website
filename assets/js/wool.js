@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-29T03:39:14.987Z",
+  "updatedAt": "2026-12-29T12:22:56.937Z",
   "items": [
     {
-      "id": "321181",
-      "title": "免费升杯券 18张",
-      "summary": "1 美团会员送您饮品升杯券*1张，长按复制后打开 美团APP​ 领取→ http://💰3mMGE1MjYzNTk💰 1 个帖子 - 1 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3447999",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-29T03:38:00.000Z"
-    },
-    {
-      "id": "321064",
-      "title": "10刀羊毛，登不完gpt-6.3-astra,没有限制，https://api.hdzzyhyy.com/",
-      "summary": "",
-      "url": "https://www.nodeloc.com/t/124795",
+      "id": "324375",
+      "title": "这是我的 MUSE 邀请码，谢谢。😱😱😱😡😡😡🫣🫣🫣不使用我就配了你。",
+      "summary": "这是我的 MUSE 最新邀请码。 9KUGY9",
+      "url": "https://www.nodeloc.com/t/124877",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "NodeLoc",
-      "publishedAt": "2026-12-29T03:10:15.000Z"
+      "publishedAt": "2026-12-29T12:00:22.000Z"
     },
     {
-      "id": "320914",
-      "title": "做了一个归档管理X/推特的插件，送会员码",
-      "summary": "INFOLD-LINUXDO-PP5D2Z INFOLD-LINUXDO-W9Z2H3 INFOLD-LINUXDO-N98EDB INFOLD-LINUXDO-EMTXUU INFOLD-LINUXDO-FGFLV9…",
-      "url": "https://linux.do/t/topic/3447629",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-29T02:57:58.000Z"
-    },
-    {
-      "id": "320767",
-      "title": "solare免费云服务器有新的余量，新加坡的刚开的，可以抢了",
-      "summary": "me.solare.cc Solare Console Create and manage your free Solare servers. 速速 17 个帖子 - 9 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3447483",
+      "id": "324043",
+      "title": "AMD Token Factory 免费 API 实测：每天 5 pts，DeepSeek/Qwen 随便调",
+      "summary": "AMD 免费 API 薅到了，每天额度根本用不完 刚把 AMD 中国区的 Token Factory 搞通了，记录一下流程，省得你们踩坑。 这玩意不用开 GPU 实例，拿个 Key 就能调 DeepSeek-V4.1-…",
+      "url": "https://linux.do/t/topic/3450695",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-29T02:39:13.000Z"
+      "publishedAt": "2026-12-29T11:09:40.000Z"
     },
     {
-      "id": "320840",
-      "title": "20261229 移动app领话费",
-      "summary": "今天早上10点，打开中国移动 APP - 下方点击“灵犀” - 发送口令“跨年领好券”（今天 10 点开始） 今日移动口令：跨年领好券",
-      "url": "https://keylol.com/t1059454-1-1",
+      "id": "323996",
+      "title": "送Echobox苹果音乐播放器月卡，苹果商店兑换",
+      "summary": "抽到一个兑换码，先到先得，送给有缘人 3 个帖子 - 2 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3450658",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-29T02:20:09.000Z"
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-29T10:59:45.000Z"
+    },
+    {
+      "id": "323558",
+      "title": "免费AI截图软件，历经2年迭代，终于发布1.0版本",
+      "summary": "免费AI截图软件，历经2年迭代，终于发布1.0版本",
+      "url": "https://t.me/s/nodeseekc/1111746",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-29T09:52:45.000Z"
+    },
+    {
+      "id": "323468",
+      "title": "docker sbx绑卡给250刀额度一个月",
+      "summary": "有编译需求的可以去嫖一嫖https://www.docker.com/c/sbx-promo/感觉不是很多人知道docker新开发的这个东西",
+      "url": "https://www.nodeseek.com/post-1166082-1",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-29T09:37:56.000Z"
     }
   ]
 };
