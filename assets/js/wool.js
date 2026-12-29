@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-29T12:22:56.937Z",
+  "updatedAt": "2026-12-29T20:27:11.944Z",
   "items": [
     {
-      "id": "324375",
-      "title": "这是我的 MUSE 邀请码，谢谢。😱😱😱😡😡😡🫣🫣🫣不使用我就配了你。",
-      "summary": "这是我的 MUSE 最新邀请码。 9KUGY9",
-      "url": "https://www.nodeloc.com/t/124877",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-29T12:00:22.000Z"
-    },
-    {
-      "id": "324043",
-      "title": "AMD Token Factory 免费 API 实测：每天 5 pts，DeepSeek/Qwen 随便调",
-      "summary": "AMD 免费 API 薅到了，每天额度根本用不完 刚把 AMD 中国区的 Token Factory 搞通了，记录一下流程，省得你们踩坑。 这玩意不用开 GPU 实例，拿个 Key 就能调 DeepSeek-V4.1-…",
-      "url": "https://linux.do/t/topic/3450695",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-29T11:09:40.000Z"
-    },
-    {
-      "id": "323996",
-      "title": "送Echobox苹果音乐播放器月卡，苹果商店兑换",
-      "summary": "抽到一个兑换码，先到先得，送给有缘人 3 个帖子 - 2 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3450658",
+      "id": "326262",
+      "title": "《饥荒联机版》寻宝盛宴第二十九天",
+      "summary": "活动网址：https://findersfeast.klei.com/ 今天皮肤为冬帽 点击篮圈沃比，然后点击红圈怪物肉 游戏内效果 第一天：https://keylol.com/t1056982-1-1 之前没做过的…",
+      "url": "https://keylol.com/t1059538-1-1",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-29T10:59:45.000Z"
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-29T18:16:02.000Z"
     },
     {
-      "id": "323558",
-      "title": "免费AI截图软件，历经2年迭代，终于发布1.0版本",
-      "summary": "免费AI截图软件，历经2年迭代，终于发布1.0版本",
-      "url": "https://t.me/s/nodeseekc/1111746",
+      "id": "326365",
+      "title": "梗音挂件 v1.0.0",
+      "summary": "[md]# 把实体梗音钥匙扣挂到电脑桌面上 刷到过那种梗音钥匙扣吧？按一下键就出声，\\\"回答我！\\\"\\\"Look in my eyes\\\"……实体版我买了好几个，挂包上是好玩，但坐在电脑前想整活还得伸手去够。 索性自己…",
+      "url": "https://www.52pojie.cn/thread-2145128-1-1.html",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-29T09:52:45.000Z"
+      "source": "吾爱破解",
+      "publishedAt": "2026-12-29T17:39:26.000Z"
     },
     {
-      "id": "323468",
-      "title": "docker sbx绑卡给250刀额度一个月",
-      "summary": "有编译需求的可以去嫖一嫖https://www.docker.com/c/sbx-promo/感觉不是很多人知道docker新开发的这个东西",
-      "url": "https://www.nodeseek.com/post-1166082-1",
-      "tag": "有条件领",
-      "obtain": "conditional",
+      "id": "325988",
+      "title": "EPIC 12.30 掉落 The Survivalists「岛屿生存者」",
+      "summary": "先登录再点击链接领取https://store.epicgames.com/purchase?offers=1-bc05c0fbe89a44bb9ea90c7b79e06e55-2db7e2a243e844cc8361…",
+      "url": "https://www.nodeseek.com/post-1167040-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
       "source": "NodeSeek",
-      "publishedAt": "2026-12-29T09:37:56.000Z"
+      "publishedAt": "2026-12-29T16:58:09.000Z"
+    },
+    {
+      "id": "325950",
+      "title": "IGN Plus 一个月兑换码",
+      "summary": "密匙（请在 2027/1/5 之前兑换）：HUMBLE_CHB0CPQ9NWUL 激活方式参考虚空の聖眼大佬的帖子：https://keylol.com/t1057420-1-1 感谢虚空の聖眼大佬",
+      "url": "https://keylol.com/t1059532-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-29T16:18:44.000Z"
+    },
+    {
+      "id": "325900",
+      "title": "Epic 限时免费 截止于2026/12/31 0点",
+      "summary": "The Survivalists: https://store.epicgames.com/p/the-survivalists-a43bfc 1 个帖子 - 1 位参与者 阅读完整话题",
+      "url": "https://meta.appinn.net/t/topic/100527",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "小众软件",
+      "publishedAt": "2026-12-29T16:09:36.000Z"
     }
   ]
 };
