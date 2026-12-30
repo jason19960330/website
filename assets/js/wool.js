@@ -7,17 +7,47 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-29T20:27:11.944Z",
+  "updatedAt": "2026-12-30T01:35:04.261Z",
   "items": [
     {
-      "id": "326262",
-      "title": "《饥荒联机版》寻宝盛宴第二十九天",
-      "summary": "活动网址：https://findersfeast.klei.com/ 今天皮肤为冬帽 点击篮圈沃比，然后点击红圈怪物肉 游戏内效果 第一天：https://keylol.com/t1056982-1-1 之前没做过的…",
-      "url": "https://keylol.com/t1059538-1-1",
+      "id": "327110",
+      "title": "用手机号注册免费得130元额度，模型随便选。",
+      "summary": "用手机号注册免费得130元额度，模型随便选。",
+      "url": "https://t.me/s/nodeseekc/1112904",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-30T01:23:46.000Z"
+    },
+    {
+      "id": "326984",
+      "title": "Panstar 的 LAX ISP 350 GiB 流量抵扣券 有佬需要吗 免费送",
+      "summary": "Panstar 的 LAX ISP 350 GiB 流量抵扣券 有佬需要吗 免费送",
+      "url": "https://t.me/s/nodeseekc/1112860",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-29T18:16:02.000Z"
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-30T00:59:07.000Z"
+    },
+    {
+      "id": "326765",
+      "title": "免费获取美国手机号，最长可用 7 个月，Photon渠道 留档",
+      "summary": "免费获取美国手机号，最长可用 7 个月，Photon渠道 留档",
+      "url": "https://t.me/s/nodeseekc/1112798",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-30T00:05:02.000Z"
+    },
+    {
+      "id": "326557",
+      "title": "喜加一｜EPIC 圣诞限免（12.30）：「岛屿生存者」",
+      "summary": "​​​​ 本期限免 The Survivalists「岛屿生存者」 注：领取截止！12/31，00:00 链接： 电脑端 4 个帖子 - 4 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3452356",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-29T22:28:02.000Z"
     },
     {
       "id": "326365",
@@ -28,36 +58,6 @@ window.WOOL_DATA = {
       "obtain": "free",
       "source": "吾爱破解",
       "publishedAt": "2026-12-29T17:39:26.000Z"
-    },
-    {
-      "id": "325988",
-      "title": "EPIC 12.30 掉落 The Survivalists「岛屿生存者」",
-      "summary": "先登录再点击链接领取https://store.epicgames.com/purchase?offers=1-bc05c0fbe89a44bb9ea90c7b79e06e55-2db7e2a243e844cc8361…",
-      "url": "https://www.nodeseek.com/post-1167040-1",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-29T16:58:09.000Z"
-    },
-    {
-      "id": "325950",
-      "title": "IGN Plus 一个月兑换码",
-      "summary": "密匙（请在 2027/1/5 之前兑换）：HUMBLE_CHB0CPQ9NWUL 激活方式参考虚空の聖眼大佬的帖子：https://keylol.com/t1057420-1-1 感谢虚空の聖眼大佬",
-      "url": "https://keylol.com/t1059532-1-1",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-29T16:18:44.000Z"
-    },
-    {
-      "id": "325900",
-      "title": "Epic 限时免费 截止于2026/12/31 0点",
-      "summary": "The Survivalists: https://store.epicgames.com/p/the-survivalists-a43bfc 1 个帖子 - 1 位参与者 阅读完整话题",
-      "url": "https://meta.appinn.net/t/topic/100527",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "小众软件",
-      "publishedAt": "2026-12-29T16:09:36.000Z"
     }
   ]
 };
