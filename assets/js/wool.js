@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-30T08:38:59.861Z",
+  "updatedAt": "2026-12-30T19:02:18.029Z",
   "items": [
     {
-      "id": "329957",
-      "title": "免费领取喜马拉雅7天VIP卡",
-      "summary": "免费领取喜马拉雅7天VIP卡",
-      "url": "https://t.me/s/nodeseekc/1113929",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-30T08:33:32.000Z"
-    },
-    {
-      "id": "329953",
-      "title": "白拿 130 元大模型额度！SophNet 注册送 100，用邀请链接再得 30，主流国产模型随便调",
-      "summary": "白拿 130 元大模型额度！SophNet 注册送 100，用邀请链接再得 30，主流国产模型随便调",
-      "url": "https://t.me/s/nodeseekc/1113925",
+      "id": "332945",
+      "title": "lmarena api再送25刀额度",
+      "summary": "lmarena api再送25刀额度",
+      "url": "https://t.me/s/nodeseekc/1114967",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "TG 极客好价",
-      "publishedAt": "2026-12-30T08:32:25.000Z"
+      "publishedAt": "2026-12-30T18:04:47.000Z"
     },
     {
-      "id": "329893",
-      "title": "0元麦麦脆汁鸡，无需任意消费！无需任意消费！",
-      "summary": "百万份麦麦脆汁鸡无需任消先到先得，领完即止 复制 到电脑浏览器打开下载【豆包】电脑版 https://www.doubao.com/download/desktop 豆包电脑版【工作模式】输入指令:我要领取一个麦当劳鸡…",
-      "url": "https://linux.do/t/topic/3455503",
+      "id": "332722",
+      "title": "【已送】送个刚买的域名9X00.com 以后交易真的还是要问清楚了哎",
+      "summary": "",
+      "url": "https://www.nodeseek.com/post-1169502-1",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-30T08:32:16.000Z"
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-30T16:40:29.000Z"
     },
     {
-      "id": "329880",
-      "title": "昇腾算子挑战赛 S10：300 元华为云代金券申请全流程（首次申请实测）",
-      "summary": "刚把昇腾 AI 算子挑战赛 S10 的云资源代金券首次申请提交成功，把全流程记录一下，给想薅这 300 元华为云代金券的佬友参考。 先说结论 每队最多申请 5 次，每次 300 元华为云代金券， 仅队长可申请 首次申请…",
-      "url": "https://linux.do/t/topic/3455487",
+      "id": "332738",
+      "title": "2027年1月PS Plus会员免费游戏公布，《羊蹄山之魂 奇谭模式》领衔",
+      "summary": "[k1]2027年1月PS Plus会员免费游戏[/k1] [k3]欧美服[/k3] PS5《羊蹄山之魂 奇谭模式》（Ghost of Yōtei Legends）会免版本是《羊蹄山之魂》的在线多人模式，不包括单人战役…",
+      "url": "https://keylol.com/t1059634-1-1",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-30T08:30:23.000Z"
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-30T16:31:38.000Z"
     },
     {
-      "id": "329729",
-      "title": "「豆包工作年度回顾」赠送大鸡腿",
-      "summary": "在豆包工作中回复，「豆包工作年度回顾」，然后确认生成年度报告可以领取一个大鸡腿，已经拿到了 4 个帖子 - 4 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3455320",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-30T08:06:32.000Z"
+      "id": "332567",
+      "title": "【福利】锈船与藤壶等你来洗，温馨职业模拟游戏《海岸洗船》即将发售，送15个Key",
+      "summary": "大家好~这里是游戏《海岸洗船》与《湖畔酒馆》的越南开发团队BITCOVER，新年将至，祝其乐的各位玩家元旦快乐！ 值此佳节，我们带着即将于2027年1月21日发售的新游戏《海岸洗船》的CDK，来邀请大家试玩和填写简单的…",
+      "url": "https://keylol.com/t1059602-1-1",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-30T16:07:18.000Z"
+    },
+    {
+      "id": "332508",
+      "title": "oxylabs登录送5刀，可以领150国家ip，新西兰onenz卡可直连登录",
+      "summary": "oxylabs登录送5刀，可以领150国家ip，新西兰onenz卡可直连登录",
+      "url": "https://t.me/s/nodeseekc/1114809",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-30T16:01:52.000Z"
     }
   ]
 };
