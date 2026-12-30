@@ -7,8 +7,38 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-30T19:02:18.029Z",
+  "updatedAt": "2026-12-30T22:44:58.799Z",
   "items": [
+    {
+      "id": "333473",
+      "title": "刚注册，发一个Muse10亿邀请码",
+      "summary": "快來試試個人AI助理Muse！只要在加入後的48小時內至「設定」中兌換我的代碼，我們就能各自獲得10億個Muse符元。代碼：D9Z265https://muse.ai/join",
+      "url": "https://www.nodeseek.com/post-1169712-1",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-30T22:23:22.000Z"
+    },
+    {
+      "id": "333309",
+      "title": "gamesforfarm免费领取Super Clown Save Santa",
+      "summary": "",
+      "url": "https://keylol.com/t1059645-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-30T19:57:37.000Z"
+    },
+    {
+      "id": "333217",
+      "title": "白送一个大扩展还不够，Team Cherry又把2027年排上了：这回轮到玩家急着送钱",
+      "summary": "白送一个大扩展还不够，Team Cherry又把2027年排上了：这回轮到玩家急着送钱11月28号那晚的Cherry Time直播里，Team Cherry宣布：首个大型免费扩展「悲恸之海」12月11日上线，本体玩家一…",
+      "url": "https://post.smzdm.com/p/axkkpepw",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "什么值得买",
+      "publishedAt": "2026-12-30T19:17:10.000Z"
+    },
     {
       "id": "332945",
       "title": "lmarena api再送25刀额度",
@@ -28,36 +58,6 @@ window.WOOL_DATA = {
       "obtain": "conditional",
       "source": "NodeSeek",
       "publishedAt": "2026-12-30T16:40:29.000Z"
-    },
-    {
-      "id": "332738",
-      "title": "2027年1月PS Plus会员免费游戏公布，《羊蹄山之魂 奇谭模式》领衔",
-      "summary": "[k1]2027年1月PS Plus会员免费游戏[/k1] [k3]欧美服[/k3] PS5《羊蹄山之魂 奇谭模式》（Ghost of Yōtei Legends）会免版本是《羊蹄山之魂》的在线多人模式，不包括单人战役…",
-      "url": "https://keylol.com/t1059634-1-1",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-30T16:31:38.000Z"
-    },
-    {
-      "id": "332567",
-      "title": "【福利】锈船与藤壶等你来洗，温馨职业模拟游戏《海岸洗船》即将发售，送15个Key",
-      "summary": "大家好~这里是游戏《海岸洗船》与《湖畔酒馆》的越南开发团队BITCOVER，新年将至，祝其乐的各位玩家元旦快乐！ 值此佳节，我们带着即将于2027年1月21日发售的新游戏《海岸洗船》的CDK，来邀请大家试玩和填写简单的…",
-      "url": "https://keylol.com/t1059602-1-1",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-30T16:07:18.000Z"
-    },
-    {
-      "id": "332508",
-      "title": "oxylabs登录送5刀，可以领150国家ip，新西兰onenz卡可直连登录",
-      "summary": "oxylabs登录送5刀，可以领150国家ip，新西兰onenz卡可直连登录",
-      "url": "https://t.me/s/nodeseekc/1114809",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-30T16:01:52.000Z"
     }
   ]
 };
