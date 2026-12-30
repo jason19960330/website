@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-30T01:35:04.261Z",
+  "updatedAt": "2026-12-30T08:38:59.861Z",
   "items": [
     {
-      "id": "327110",
-      "title": "用手机号注册免费得130元额度，模型随便选。",
-      "summary": "用手机号注册免费得130元额度，模型随便选。",
-      "url": "https://t.me/s/nodeseekc/1112904",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-30T01:23:46.000Z"
-    },
-    {
-      "id": "326984",
-      "title": "Panstar 的 LAX ISP 350 GiB 流量抵扣券 有佬需要吗 免费送",
-      "summary": "Panstar 的 LAX ISP 350 GiB 流量抵扣券 有佬需要吗 免费送",
-      "url": "https://t.me/s/nodeseekc/1112860",
+      "id": "329957",
+      "title": "免费领取喜马拉雅7天VIP卡",
+      "summary": "免费领取喜马拉雅7天VIP卡",
+      "url": "https://t.me/s/nodeseekc/1113929",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "TG 极客好价",
-      "publishedAt": "2026-12-30T00:59:07.000Z"
+      "publishedAt": "2026-12-30T08:33:32.000Z"
     },
     {
-      "id": "326765",
-      "title": "免费获取美国手机号，最长可用 7 个月，Photon渠道 留档",
-      "summary": "免费获取美国手机号，最长可用 7 个月，Photon渠道 留档",
-      "url": "https://t.me/s/nodeseekc/1112798",
+      "id": "329953",
+      "title": "白拿 130 元大模型额度！SophNet 注册送 100，用邀请链接再得 30，主流国产模型随便调",
+      "summary": "白拿 130 元大模型额度！SophNet 注册送 100，用邀请链接再得 30，主流国产模型随便调",
+      "url": "https://t.me/s/nodeseekc/1113925",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "TG 极客好价",
-      "publishedAt": "2026-12-30T00:05:02.000Z"
+      "publishedAt": "2026-12-30T08:32:25.000Z"
     },
     {
-      "id": "326557",
-      "title": "喜加一｜EPIC 圣诞限免（12.30）：「岛屿生存者」",
-      "summary": "​​​​ 本期限免 The Survivalists「岛屿生存者」 注：领取截止！12/31，00:00 链接： 电脑端 4 个帖子 - 4 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3452356",
+      "id": "329893",
+      "title": "0元麦麦脆汁鸡，无需任意消费！无需任意消费！",
+      "summary": "百万份麦麦脆汁鸡无需任消先到先得，领完即止 复制 到电脑浏览器打开下载【豆包】电脑版 https://www.doubao.com/download/desktop 豆包电脑版【工作模式】输入指令:我要领取一个麦当劳鸡…",
+      "url": "https://linux.do/t/topic/3455503",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-30T08:32:16.000Z"
+    },
+    {
+      "id": "329880",
+      "title": "昇腾算子挑战赛 S10：300 元华为云代金券申请全流程（首次申请实测）",
+      "summary": "刚把昇腾 AI 算子挑战赛 S10 的云资源代金券首次申请提交成功，把全流程记录一下，给想薅这 300 元华为云代金券的佬友参考。 先说结论 每队最多申请 5 次，每次 300 元华为云代金券， 仅队长可申请 首次申请…",
+      "url": "https://linux.do/t/topic/3455487",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-30T08:30:23.000Z"
+    },
+    {
+      "id": "329729",
+      "title": "「豆包工作年度回顾」赠送大鸡腿",
+      "summary": "在豆包工作中回复，「豆包工作年度回顾」，然后确认生成年度报告可以领取一个大鸡腿，已经拿到了 4 个帖子 - 4 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3455320",
       "tag": "直接白嫖",
       "obtain": "free",
       "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-29T22:28:02.000Z"
-    },
-    {
-      "id": "326365",
-      "title": "梗音挂件 v1.0.0",
-      "summary": "[md]# 把实体梗音钥匙扣挂到电脑桌面上 刷到过那种梗音钥匙扣吧？按一下键就出声，\\\"回答我！\\\"\\\"Look in my eyes\\\"……实体版我买了好几个，挂包上是好玩，但坐在电脑前想整活还得伸手去够。 索性自己…",
-      "url": "https://www.52pojie.cn/thread-2145128-1-1.html",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "吾爱破解",
-      "publishedAt": "2026-12-29T17:39:26.000Z"
+      "publishedAt": "2026-12-30T08:06:32.000Z"
     }
   ]
 };
