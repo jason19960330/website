@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-31T03:40:01.762Z",
+  "updatedAt": "2026-12-31T12:11:26.284Z",
   "items": [
     {
-      "id": "334868",
-      "title": "Adaptation注册送1000刀额度",
-      "summary": "Adaptation注册送1000刀额度",
-      "url": "https://t.me/s/nodeseekc/1115507",
+      "id": "337934",
+      "title": "豆包送麦当劳免费鸡腿",
+      "summary": "豆包送麦当劳免费鸡腿",
+      "url": "https://t.me/s/nodeseekc/1116608",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "TG 极客好价",
-      "publishedAt": "2026-12-31T03:23:26.000Z"
+      "publishedAt": "2026-12-31T11:54:13.000Z"
     },
     {
-      "id": "334761",
-      "title": "[12月31]午间福利deepseek用不完了给有需要的佬友蹬",
-      "summary": "为了能让大家蹬的久一点，目前就放了deepseek-v4-1-flash-261214 给佬友们蹬，如果蹬不动了就是五小时限额无了，可以等下一波，会不定期开放，买来基本没有用过，还有4天到期。 api端点： https…",
-      "url": "https://linux.do/t/topic/3458742",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-31T03:08:10.000Z"
-    },
-    {
-      "id": "334713",
-      "title": "AMD白嫖Token",
-      "summary": "AMD国内网站，听说之前还送显卡，可惜来迟了，目前这个是白嫖token，速度只有30-70t，用来干活没啥用，可以尝试给大肥鱼做辅助 developer.amd.com.cn AMD AI 开发者计划 在这个网站，建议…",
-      "url": "https://linux.do/t/topic/3458705",
+      "id": "337701",
+      "title": "Google AI pro开出0TRY",
+      "summary": "Google AI pro开出0TRY",
+      "url": "https://t.me/s/nodeseekc/1116512",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-31T03:02:59.000Z"
-    },
-    {
-      "id": "334559",
-      "title": "GOG平台游戏喜加一",
-      "summary": "Anna’s Quest 领取地址 annas 1 个帖子 - 1 位参与者 阅读完整话题",
-      "url": "https://linux.do/t/topic/3458538",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "LINUX DO 福利",
-      "publishedAt": "2026-12-31T02:40:47.000Z"
-    },
-    {
-      "id": "334415",
-      "title": "【快讯】workbuddy限免模型增加，12月1日–1月31日，Hy、DeepSeek、GLM 最新 Flash …",
-      "summary": "【快讯】workbuddy限免模型增加，12月1日–1月31日，Hy、DeepSeek、GLM 最新 Flash 模型限时免费随心用",
-      "url": "https://t.me/s/nodeseekc/1115364",
-      "tag": "直接白嫖",
-      "obtain": "free",
       "source": "TG 极客好价",
-      "publishedAt": "2026-12-31T02:25:48.000Z"
+      "publishedAt": "2026-12-31T11:13:13.000Z"
+    },
+    {
+      "id": "337233",
+      "title": "muse注册过拍照过绑卡焚决",
+      "summary": "操作方法1.开浏览器无痕模式，手机浏览器设置电脑版，或直接用电脑打开官网muse.ai2.登录账户跳到验证界面，至少刷新两次再点返回，否则会返回浏览器首页3.网页版跳过绑卡之后，就可以登录手机端了",
+      "url": "https://www.nodeseek.com/post-1171123-1",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-31T10:01:51.000Z"
+    },
+    {
+      "id": "337436",
+      "title": "Stellio Player v7.11.2 for Android 集成专业版功能介绍 + 简体中文版 —— 一…",
+      "summary": "Stellio Player 是一款全球领先的高品质音乐…",
+      "url": "https://www.yxssp.com/27174.html",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "rss yxssp",
+      "publishedAt": "2026-12-31T09:40:11.000Z"
+    },
+    {
+      "id": "337157",
+      "title": "2026年末活动-STAR兑换码",
+      "summary": "STAR-10个兑换码：STAR-DC63-7405 仅限前50位兑换！ 兑换方法：https://www.nodeloc.com/t/121341 元旦快乐！",
+      "url": "https://www.nodeloc.com/t/125211",
+      "tag": "含兑换码",
+      "obtain": "free",
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-31T09:36:30.000Z"
     }
   ]
 };
