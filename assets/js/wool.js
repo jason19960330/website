@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-31T12:11:26.284Z",
+  "updatedAt": "2026-12-31T20:11:57.191Z",
   "items": [
     {
-      "id": "337934",
-      "title": "豆包送麦当劳免费鸡腿",
-      "summary": "豆包送麦当劳免费鸡腿",
-      "url": "https://t.me/s/nodeseekc/1116608",
+      "id": "340139",
+      "title": "白嫖 ZCode 限量发放每份 1 亿 GLM-5.4 tokens 的礼包",
+      "summary": "ZCode 推出限量 token pack，每份 1 亿 GLM-5.4 tokens，先到先得。用户登录最新版官方 ZCode 应用，在弹窗中领取，每个账号和设备限领一次。领取后在官方 ZCode 应用内将 prov…",
+      "url": "https://www.nodeloc.com/t/125358",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-31T11:54:13.000Z"
+      "source": "NodeLoc",
+      "publishedAt": "2026-12-31T19:26:16.000Z"
     },
     {
-      "id": "337701",
-      "title": "Google AI pro开出0TRY",
-      "summary": "Google AI pro开出0TRY",
-      "url": "https://t.me/s/nodeseekc/1116512",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2026-12-31T11:13:13.000Z"
-    },
-    {
-      "id": "337233",
-      "title": "muse注册过拍照过绑卡焚决",
-      "summary": "操作方法1.开浏览器无痕模式，手机浏览器设置电脑版，或直接用电脑打开官网muse.ai2.登录账户跳到验证界面，至少刷新两次再点返回，否则会返回浏览器首页3.网页版跳过绑卡之后，就可以登录手机端了",
-      "url": "https://www.nodeseek.com/post-1171123-1",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-31T10:01:51.000Z"
-    },
-    {
-      "id": "337436",
-      "title": "Stellio Player v7.11.2 for Android 集成专业版功能介绍 + 简体中文版 —— 一…",
-      "summary": "Stellio Player 是一款全球领先的高品质音乐…",
-      "url": "https://www.yxssp.com/27174.html",
+      "id": "340051",
+      "title": "Epic 限时免费游戏 2027-1-1",
+      "summary": "PC 限免： PAYDAY 3: https://store.epicgames.com/p/payday-3 手机：Mark of the Deep（Android、iOS 两版） Android：Mark of t…",
+      "url": "https://meta.appinn.net/t/topic/100820",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "rss yxssp",
-      "publishedAt": "2026-12-31T09:40:11.000Z"
+      "source": "小众软件",
+      "publishedAt": "2026-12-31T18:50:20.000Z"
     },
     {
-      "id": "337157",
-      "title": "2026年末活动-STAR兑换码",
-      "summary": "STAR-10个兑换码：STAR-DC63-7405 仅限前50位兑换！ 兑换方法：https://www.nodeloc.com/t/121341 元旦快乐！",
-      "url": "https://www.nodeloc.com/t/125211",
-      "tag": "含兑换码",
-      "obtain": "free",
+      "id": "339923",
+      "title": "恩佬们新年好，回帖领「开荒恩佬」徽章+红包，限量200个",
+      "summary": "恩佬们新年好。key 开了才一周多，成员一百多了，没想到这么快，谢谢大家捧场。跨年了，给大家准备了个定制徽章「开荒恩佬」，在这帖回个帖就能领，限量 200 个，到 1 月底。恩佬就是 NL 读出来的，恩是感恩的恩，佬是…",
+      "url": "https://www.nodeloc.com/t/125347",
+      "tag": "有条件领",
+      "obtain": "conditional",
       "source": "NodeLoc",
-      "publishedAt": "2026-12-31T09:36:30.000Z"
+      "publishedAt": "2026-12-31T17:47:56.000Z"
+    },
+    {
+      "id": "339911",
+      "title": "移动APP连续7天0.39话费券",
+      "summary": "中国移动一月，连续七天三毛九： 领完之后需要去卡券手动兑换一下，连续7天兑换7张0.39的券",
+      "url": "https://keylol.com/t1059749-1-1",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "其乐 Keylol",
+      "publishedAt": "2026-12-31T17:38:50.000Z"
+    },
+    {
+      "id": "339812",
+      "title": "Muse邀请码来了",
+      "summary": "快来看看你的个人AI智能体Muse。在加入后的48小时内通过“设置”兑现我的邀请码，我们就能分别获得10亿个Muse词元。邀请码：HB2DDKhttps://muse.ai/join",
+      "url": "https://www.nodeseek.com/post-1172306-1",
+      "tag": "含兑换码",
+      "obtain": "conditional",
+      "source": "NodeSeek",
+      "publishedAt": "2026-12-31T17:17:53.000Z"
     }
   ]
 };
