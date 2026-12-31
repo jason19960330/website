@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-30T22:44:58.799Z",
+  "updatedAt": "2026-12-31T03:40:01.762Z",
   "items": [
     {
-      "id": "333473",
-      "title": "刚注册，发一个Muse10亿邀请码",
-      "summary": "快來試試個人AI助理Muse！只要在加入後的48小時內至「設定」中兌換我的代碼，我們就能各自獲得10億個Muse符元。代碼：D9Z265https://muse.ai/join",
-      "url": "https://www.nodeseek.com/post-1169712-1",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-30T22:23:22.000Z"
-    },
-    {
-      "id": "333309",
-      "title": "gamesforfarm免费领取Super Clown Save Santa",
-      "summary": "",
-      "url": "https://keylol.com/t1059645-1-1",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "其乐 Keylol",
-      "publishedAt": "2026-12-30T19:57:37.000Z"
-    },
-    {
-      "id": "333217",
-      "title": "白送一个大扩展还不够，Team Cherry又把2027年排上了：这回轮到玩家急着送钱",
-      "summary": "白送一个大扩展还不够，Team Cherry又把2027年排上了：这回轮到玩家急着送钱11月28号那晚的Cherry Time直播里，Team Cherry宣布：首个大型免费扩展「悲恸之海」12月11日上线，本体玩家一…",
-      "url": "https://post.smzdm.com/p/axkkpepw",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "什么值得买",
-      "publishedAt": "2026-12-30T19:17:10.000Z"
-    },
-    {
-      "id": "332945",
-      "title": "lmarena api再送25刀额度",
-      "summary": "lmarena api再送25刀额度",
-      "url": "https://t.me/s/nodeseekc/1114967",
+      "id": "334868",
+      "title": "Adaptation注册送1000刀额度",
+      "summary": "Adaptation注册送1000刀额度",
+      "url": "https://t.me/s/nodeseekc/1115507",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "TG 极客好价",
-      "publishedAt": "2026-12-30T18:04:47.000Z"
+      "publishedAt": "2026-12-31T03:23:26.000Z"
     },
     {
-      "id": "332722",
-      "title": "【已送】送个刚买的域名9X00.com 以后交易真的还是要问清楚了哎",
-      "summary": "",
-      "url": "https://www.nodeseek.com/post-1169502-1",
+      "id": "334761",
+      "title": "[12月31]午间福利deepseek用不完了给有需要的佬友蹬",
+      "summary": "为了能让大家蹬的久一点，目前就放了deepseek-v4-1-flash-261214 给佬友们蹬，如果蹬不动了就是五小时限额无了，可以等下一波，会不定期开放，买来基本没有用过，还有4天到期。 api端点： https…",
+      "url": "https://linux.do/t/topic/3458742",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-31T03:08:10.000Z"
+    },
+    {
+      "id": "334713",
+      "title": "AMD白嫖Token",
+      "summary": "AMD国内网站，听说之前还送显卡，可惜来迟了，目前这个是白嫖token，速度只有30-70t，用来干活没啥用，可以尝试给大肥鱼做辅助 developer.amd.com.cn AMD AI 开发者计划 在这个网站，建议…",
+      "url": "https://linux.do/t/topic/3458705",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-30T16:40:29.000Z"
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-31T03:02:59.000Z"
+    },
+    {
+      "id": "334559",
+      "title": "GOG平台游戏喜加一",
+      "summary": "Anna’s Quest 领取地址 annas 1 个帖子 - 1 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3458538",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2026-12-31T02:40:47.000Z"
+    },
+    {
+      "id": "334415",
+      "title": "【快讯】workbuddy限免模型增加，12月1日–1月31日，Hy、DeepSeek、GLM 最新 Flash …",
+      "summary": "【快讯】workbuddy限免模型增加，12月1日–1月31日，Hy、DeepSeek、GLM 最新 Flash 模型限时免费随心用",
+      "url": "https://t.me/s/nodeseekc/1115364",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-31T02:25:48.000Z"
     }
   ]
 };
