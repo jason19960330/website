@@ -7,8 +7,18 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2026-12-31T20:11:57.191Z",
+  "updatedAt": "2027-01-01T01:38:38.188Z",
   "items": [
+    {
+      "id": "340485",
+      "title": "muse邀请码2个，速来！",
+      "summary": "muse邀请码2个，速来！",
+      "url": "https://t.me/s/nodeseekc/1117652",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "TG 极客好价",
+      "publishedAt": "2026-12-31T23:05:50.000Z"
+    },
     {
       "id": "340139",
       "title": "白嫖 ZCode 限量发放每份 1 亿 GLM-5.4 tokens 的礼包",
@@ -48,16 +58,6 @@ window.WOOL_DATA = {
       "obtain": "conditional",
       "source": "其乐 Keylol",
       "publishedAt": "2026-12-31T17:38:50.000Z"
-    },
-    {
-      "id": "339812",
-      "title": "Muse邀请码来了",
-      "summary": "快来看看你的个人AI智能体Muse。在加入后的48小时内通过“设置”兑现我的邀请码，我们就能分别获得10亿个Muse词元。邀请码：HB2DDKhttps://muse.ai/join",
-      "url": "https://www.nodeseek.com/post-1172306-1",
-      "tag": "含兑换码",
-      "obtain": "conditional",
-      "source": "NodeSeek",
-      "publishedAt": "2026-12-31T17:17:53.000Z"
     }
   ]
 };
