@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2027-01-01T01:38:38.188Z",
+  "updatedAt": "2027-01-01T09:40:08.765Z",
   "items": [
     {
-      "id": "340485",
-      "title": "muse邀请码2个，速来！",
-      "summary": "muse邀请码2个，速来！",
-      "url": "https://t.me/s/nodeseekc/1117652",
+      "id": "343206",
+      "title": "Gemini学生认证赶上末班车",
+      "summary": "Gemini学生认证赶上末班车",
+      "url": "https://t.me/s/nodeseekc/1118541",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "TG 极客好价",
-      "publishedAt": "2026-12-31T23:05:50.000Z"
+      "publishedAt": "2027-01-01T09:13:57.000Z"
     },
     {
-      "id": "340139",
-      "title": "白嫖 ZCode 限量发放每份 1 亿 GLM-5.4 tokens 的礼包",
-      "summary": "ZCode 推出限量 token pack，每份 1 亿 GLM-5.4 tokens，先到先得。用户登录最新版官方 ZCode 应用，在弹窗中领取，每个账号和设备限领一次。领取后在官方 ZCode 应用内将 prov…",
-      "url": "https://www.nodeloc.com/t/125358",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-31T19:26:16.000Z"
-    },
-    {
-      "id": "340051",
-      "title": "Epic 限时免费游戏 2027-1-1",
-      "summary": "PC 限免： PAYDAY 3: https://store.epicgames.com/p/payday-3 手机：Mark of the Deep（Android、iOS 两版） Android：Mark of t…",
-      "url": "https://meta.appinn.net/t/topic/100820",
+      "id": "343112",
+      "title": "📱 Apple App Store 限免 | 1月1日 - 33款App免费领！",
+      "summary": "共 21 款内购限免 / 12 款本体限免 / 共 33 款（其中 7 款限量兑换），总有一款能派上用场！🔥 精选推荐⭐ ID Photo: Passport Photo - 证件照制作⼯具ID Photo: Pas…",
+      "url": "https://post.smzdm.com/p/am9973xv",
       "tag": "直接白嫖",
       "obtain": "free",
-      "source": "小众软件",
-      "publishedAt": "2026-12-31T18:50:20.000Z"
+      "source": "什么值得买",
+      "publishedAt": "2027-01-01T08:52:36.000Z"
     },
     {
-      "id": "339923",
-      "title": "恩佬们新年好，回帖领「开荒恩佬」徽章+红包，限量200个",
-      "summary": "恩佬们新年好。key 开了才一周多，成员一百多了，没想到这么快，谢谢大家捧场。跨年了，给大家准备了个定制徽章「开荒恩佬」，在这帖回个帖就能领，限量 200 个，到 1 月底。恩佬就是 NL 读出来的，恩是感恩的恩，佬是…",
-      "url": "https://www.nodeloc.com/t/125347",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "NodeLoc",
-      "publishedAt": "2026-12-31T17:47:56.000Z"
-    },
-    {
-      "id": "339911",
-      "title": "移动APP连续7天0.39话费券",
-      "summary": "中国移动一月，连续七天三毛九： 领完之后需要去卡券手动兑换一下，连续7天兑换7张0.39的券",
-      "url": "https://keylol.com/t1059749-1-1",
-      "tag": "有条件领",
-      "obtain": "conditional",
+      "id": "343151",
+      "title": "愛奇藝會員*5",
+      "summary": "愛奇藝會員： https://vip.iqiyi.com/html5VIP/activity/hongbao_h5/index.html?redNo=ca5ec0ead41e4600a577172dc0a34a7f20…",
+      "url": "https://keylol.com/t1059766-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
       "source": "其乐 Keylol",
-      "publishedAt": "2026-12-31T17:38:50.000Z"
+      "publishedAt": "2027-01-01T08:37:55.000Z"
+    },
+    {
+      "id": "342814",
+      "title": "谷歌 play 开 gemini 付款取消后就弹出 3 个月免费了",
+      "summary": "谷歌 play 开 gemini 付款取消后就弹出 3 个月免费了",
+      "url": "https://t.me/s/nodeseekc/1118415",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "TG 极客好价",
+      "publishedAt": "2027-01-01T07:51:26.000Z"
+    },
+    {
+      "id": "342534",
+      "title": "Epic圣诞每日喜加一｜第16款",
+      "summary": "先把时间钉死（均为北京时间，1月1日核对）· Epic 神秘游戏第 16 款是 PAYDAY 3：北京时间 1月1日 00:00 开始免费，1月8日 00:00 截止。这是一周窗口，不是每日一款。· Epic 国区商店…",
+      "url": "https://post.smzdm.com/p/a822o33l",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "什么值得买",
+      "publishedAt": "2027-01-01T06:50:43.000Z"
     }
   ]
 };
