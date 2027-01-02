@@ -7,57 +7,57 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2027-01-02T00:06:55.424Z",
+  "updatedAt": "2027-01-02T06:09:31.447Z",
   "items": [
     {
-      "id": "345915",
-      "title": "[Steam 遊戲] Daemon X Machina: Titanic Scion",
-      "summary": "Humble Choice #77 / April 2026 key",
-      "url": "https://keylol.com/t1059803-1-1",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "其乐 Keylol",
-      "publishedAt": "2027-01-01T20:38:29.000Z"
-    },
-    {
-      "id": "345181",
-      "title": "Articul8 的 Bivia 注册送 10 亿 token 不绑卡",
-      "summary": "Articul8 的 Bivia 注册送 10 亿 token 不绑卡",
-      "url": "https://t.me/s/nodeseekc/1119281",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2027-01-01T15:45:13.000Z"
-    },
-    {
-      "id": "345038",
-      "title": "网易云音乐 随机 7 天会员",
-      "summary": "1http:/$A3iIvi36bf61ea$[復淛整段文案并咑閞「网易云音乐」，领免费会员] 黑胶邀请官 错**光 送你网易云音乐 1 月黑胶会员卡，领取享 20+会员权益。https://163cn.tv/boBE…",
-      "url": "https://www.v2ex.com/t/1269339",
-      "tag": "有条件领",
-      "obtain": "conditional",
-      "source": "v2ex free",
-      "publishedAt": "2027-01-01T15:17:41.000Z"
-    },
-    {
-      "id": "345033",
-      "title": "Munito 免费档 验个手机号就能用，每个模型单独算额度",
-      "summary": "法国的推理平台，deepseekv4.1flash每天100万token，其他聊天模型每天400万，早上8点重置跑的是闲置算力高峰会503，单次上下文最多256khttps://docs.munito.ai/rate-…",
-      "url": "https://www.nodeseek.com/post-1174199-1",
+      "id": "347682",
+      "title": "Adaption Labs 注册送 1000 刀 Credit，可白嫖 Gemma 4 / Qwen 4 / De…",
+      "summary": "偶然发现一个海外AI推理平台AdaptionLabs，目前新用户注册直接送1000刀额度（Credits），实测无需绑卡，注册就能在后台生成APIKey调用。•可用模型：支持gemma-4-26b-a4b-it、gem…",
+      "url": "https://www.nodeseek.com/post-1175060-1",
       "tag": "有条件领",
       "obtain": "conditional",
       "source": "NodeSeek",
-      "publishedAt": "2027-01-01T15:15:42.000Z"
+      "publishedAt": "2027-01-02T06:03:45.000Z"
     },
     {
-      "id": "344687",
-      "title": "【雷云】送10台机器，来拼手速",
-      "summary": "【雷云】送10台机器，来拼手速",
-      "url": "https://t.me/s/nodeseekc/1119077",
+      "id": "347495",
+      "title": "免费档 $0，不用绑信用卡，3 台免费 linux 云电脑",
+      "summary": "直接把这篇发给你的 muse / agent，它就成你的免费云电脑管家了，先领机器，再让它自己在云端折腾 这家叫 hoody，我刚去官方文档核了一遍，免费档是真的写在定价表里的，不是那种领完才发现要绑卡的套路。。 免费…",
+      "url": "https://linux.do/t/topic/3467821",
       "tag": "有条件领",
       "obtain": "conditional",
-      "source": "TG 极客好价",
-      "publishedAt": "2027-01-01T14:05:19.000Z"
+      "source": "LINUX DO 福利",
+      "publishedAt": "2027-01-02T05:19:15.000Z"
+    },
+    {
+      "id": "347205",
+      "title": "网易云音乐会员最高7/128天",
+      "summary": "领取代码：1http:/$UfueMn36c38232$【復淛整段文案并咑閞「网易云音乐」，领免费会员】 领取链接：https://163cn.tv/boDi2wXu",
+      "url": "https://keylol.com/t1059815-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "其乐 Keylol",
+      "publishedAt": "2027-01-02T04:04:24.000Z"
+    },
+    {
+      "id": "347138",
+      "title": "Steam好评游戏喜加一",
+      "summary": "Crime Scene Cleaner: Prologue Developer President Studio Publisher PlayWay S.A., President Studio Released 4 …",
+      "url": "https://linux.do/t/topic/3467614",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2027-01-02T04:01:22.000Z"
+    },
+    {
+      "id": "347058",
+      "title": "river ai没薅的可以去薅一下，只需要注册账户，能用opus5.6和6.3astra",
+      "summary": "好像需要干净的Ip,不然注册账户直接直接拒绝，我用搬瓦工vps通不过，换成住宅ip就过了。 23 个帖子 - 18 位参与者 阅读完整话题",
+      "url": "https://linux.do/t/topic/3467576",
+      "tag": "有条件领",
+      "obtain": "conditional",
+      "source": "LINUX DO 福利",
+      "publishedAt": "2027-01-02T03:45:47.000Z"
     }
   ]
 };
