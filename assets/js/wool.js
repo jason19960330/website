@@ -7,8 +7,18 @@ window.WOOL_DATA = {
   "source": "https://radar.zichuanlan.top/",
   "sourceName": "资源雷达",
   "intervalMinutes": 30,
-  "updatedAt": "2027-01-01T18:08:19.694Z",
+  "updatedAt": "2027-01-02T00:06:55.424Z",
   "items": [
+    {
+      "id": "345915",
+      "title": "[Steam 遊戲] Daemon X Machina: Titanic Scion",
+      "summary": "Humble Choice #77 / April 2026 key",
+      "url": "https://keylol.com/t1059803-1-1",
+      "tag": "直接白嫖",
+      "obtain": "free",
+      "source": "其乐 Keylol",
+      "publishedAt": "2027-01-01T20:38:29.000Z"
+    },
     {
       "id": "345181",
       "title": "Articul8 的 Bivia 注册送 10 亿 token 不绑卡",
@@ -18,16 +28,6 @@ window.WOOL_DATA = {
       "obtain": "conditional",
       "source": "TG 极客好价",
       "publishedAt": "2027-01-01T15:45:13.000Z"
-    },
-    {
-      "id": "345223",
-      "title": "本周免费游戏资讯 Epic & Steam 限时白嫖指南 · 2027年1月1日",
-      "summary": "新年第一周，Epic 压轴送出合作抢劫射击游戏《收获日3》（原价$29.99），整周免费；Steam 两款节日列车 DLC 即将下架，另有一款 1 月 12 日转收费的免费游戏值得先入库。本期 5 款可永久保留，总价值…",
-      "url": "https://post.smzdm.com/p/apqq5n8x",
-      "tag": "直接白嫖",
-      "obtain": "free",
-      "source": "什么值得买",
-      "publishedAt": "2027-01-01T15:30:51.000Z"
     },
     {
       "id": "345038",
